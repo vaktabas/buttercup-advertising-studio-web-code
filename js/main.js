@@ -1521,7 +1521,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
           <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.072-2.18-.544-1.897-.788-3.123-2.73-3.218-2.855-.095-.125-.774-1.03-.774-1.963 0-.933.489-1.39.664-1.58.175-.19.382-.238.51-.238.127 0 .254.002.366.007.118.005.277-.045.433.329.162.389.553 1.348.602 1.446.049.098.082.213.017.342-.066.129-.098.21-.195.326-.098.116-.205.259-.293.348-.098.098-.201.206-.086.403.115.197.51 0.841 1.092 1.36 0.75 0.668 1.382.875 1.579.973.197.098.328.147.377.23.049.082.049.475-.095.88z"/>
         </svg>
-        <span>Discuss Your Project</span>
+        <span>Request a Free Quote</span>
       `;
       floatPill.addEventListener('click', () => {
         markShownInSession();
@@ -2194,7 +2194,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 Explore Other Work
               </button>
               <a href="${contactUrl}" class="cs-btn cs-btn-primary" id="csModalPrimaryBtn">
-                <span>Discuss Your Project</span>
+                <span>Request a Free Quote</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <line x1="5" y1="12" x2="19" y2="12"></line>
                   <polyline points="12 5 19 12 12 19"></polyline>
