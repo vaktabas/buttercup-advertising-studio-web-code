@@ -938,12 +938,34 @@ if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
   }
 
   function updateHeaderShift() {
-    if (!web2El) return;
-    var wr = web2El.getBoundingClientRect();
-    var H_START = 180;
-    var shift = wr.top < H_START ? Math.max(-260, Math.round(wr.top - H_START)) : 0;
-    document.documentElement.style.setProperty('--header-shift', shift + 'px');
-    document.documentElement.classList.toggle('header-scrolled-away', shift <= -220);
+    var footerEl = document.querySelector('footer.rwl-footer') ||
+      document.querySelector('.section.is-footer.fy-footer') ||
+      document.querySelector('.fy-footer') ||
+      document.getElementById('contact');
+    var root = document.documentElement;
+
+    // Keep all 3 header elements (BAS logo, Buttercup wordmark, Request a Free Quote + MENU)
+    // dark-ink-on-light across the entire #web2Rest zone right up until the footer arrives
+    if (web2El) {
+      var wr = web2El.getBoundingClientRect();
+      if (wr.top <= 100) {
+        root.classList.add('brand-on-light', 'mass-on-light', 'nav-on-light');
+        root.classList.remove('brand-on-dark', 'brand-on-accent', 'mass-on-accent', 'nav-on-accent');
+      }
+    }
+
+    if (!footerEl) {
+      root.style.setProperty('--header-shift', '0px');
+      root.classList.remove('header-scrolled-away');
+      return;
+    }
+
+    var fr = footerEl.getBoundingClientRect();
+    // Smoothly scroll all 3 header elements upward & out of sight as footer arrives
+    var H_START = 140;
+    var shift = fr.top < H_START ? Math.max(-260, Math.round(fr.top - H_START)) : 0;
+    root.style.setProperty('--header-shift', shift + 'px');
+    root.classList.toggle('header-scrolled-away', shift <= -180);
   }
 
   function checkScrollState() {

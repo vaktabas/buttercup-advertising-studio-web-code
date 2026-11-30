@@ -19,6 +19,7 @@ calc(var(--kante) + var(--kugel-k,0px) - var(--kugel-r,1px)),#000 calc(var(--kug
 nav.om-nav {
   gap: 22px !important;
   height: auto !important;
+  z-index: 100001 !important;
 }
 .om-nav-quote-cta {
   display: inline-flex !important;
