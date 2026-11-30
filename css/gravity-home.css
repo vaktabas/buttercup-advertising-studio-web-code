@@ -86,7 +86,7 @@ body.mubien-open .om-nav-quote-cta {
 }
 
 /* ============================================================================
-   SEO Point #1: ( Our Work ) Metrics + Why Choose Us? (USP)
+   SEO Point #1: ( Our Work ) Key Metrics
    Opens right after the expanding white circle, BEFORE Original Brand Identity Creators.
    ============================================================================ */
 .om-section-wrap {
@@ -111,7 +111,7 @@ body.mubien-open .om-nav-quote-cta {
   color: #101010;
   display: flex;
   align-items: center;
-  padding: clamp(104px, 12.5vh, 136px) clamp(24px, 4vw, 56px) clamp(64px, 8vh, 96px);
+  padding: clamp(104px, 12.5vh, 136px) clamp(24px, 6vw, 96px) clamp(64px, 8vh, 96px);
   opacity: 0;
   pointer-events: none;
   will-change: opacity, transform;
@@ -120,189 +120,56 @@ body.mubien-open .om-nav-quote-cta {
 .btr-usp-section.is-usp-visible {
   pointer-events: auto;
 }
-.btr-usp-section svg {
-  position: static !important;
-  inset: auto !important;
-  display: block !important;
-  overflow: visible !important;
-}
 .btr-usp-container {
   width: 100%;
-  max-width: min(1440px, var(--content-max, 1920px));
+  max-width: min(1240px, var(--content-max, 1920px));
   margin: 0 auto;
 }
-.btr-eyebrow {
-  font-size: clamp(16px, 1.35vw, 22px);
+.btr-ow-eyebrow {
+  font-size: clamp(18px, 1.55vw, 24px);
   font-weight: 400;
   letter-spacing: 0.01em;
   color: #101010;
-  margin-bottom: clamp(28px, 4.2vh, 46px);
+  margin-bottom: clamp(32px, 4.8vh, 52px);
 }
-.btr-metrics-grid {
+.btr-ow-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(24px, 4vw, 64px);
+  gap: clamp(28px, 4.5vw, 72px);
   align-items: start;
 }
-.btr-metric-item {
+.btr-ow-item {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
 }
-.btr-metric-num {
-  font-size: clamp(46px, 5.4vw, 84px);
+.btr-ow-num {
+  font-size: clamp(48px, 5.2vw, 78px);
   font-weight: 800;
   letter-spacing: -0.025em;
-  line-height: 1.02;
-  color: #101010;
+  line-height: 1.05;
+  color: #000000;
   font-variant-numeric: tabular-nums;
 }
-.btr-metric-label {
-  font-size: clamp(16px, 1.45vw, 24px);
+.btr-ow-label {
+  font-size: clamp(18px, 1.6vw, 26px);
   font-weight: 400;
-  line-height: 1.32;
-  color: rgba(16, 16, 16, 0.88);
-}
-.btr-usp-divider {
-  width: 100%;
-  height: 1px;
-  background: rgba(16, 16, 16, 0.12);
-  margin: clamp(34px, 4.8vh, 56px) 0;
-}
-.btr-usp-head {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: clamp(20px, 3vw, 48px);
-  margin-bottom: clamp(26px, 3.6vh, 42px);
-}
-.btr-usp-heading {
-  margin: 0 !important;
-  font-size: clamp(28px, 3.3vw, 52px) !important;
-  font-weight: 700 !important;
-  line-height: 1.04 !important;
-  letter-spacing: -0.02em !important;
-  color: #101010 !important;
-  max-width: 16ch;
-}
-.btr-usp-head-right {
-  max-width: 440px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
-}
-.btr-usp-sub {
-  margin: 0 !important;
-  font-size: clamp(14px, 1.02vw, 16px);
-  line-height: 1.52;
-  color: rgba(16, 16, 16, 0.72);
-}
-.btr-usp-cta {
-  display: inline-flex !important;
-  align-items: center;
-  gap: 8px;
-  padding: 11px 20px;
-  border-radius: 999px;
-  background: #101010;
-  color: #ffffff !important;
-  font-size: 13.5px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  line-height: 1;
-  transition: background 0.25s ease, transform 0.2s ease;
-}
-.btr-usp-cta:hover {
-  background: #9333ea;
-  transform: translateY(-2px);
-}
-.btr-usp-cta svg {
-  width: 14px !important;
-  height: 14px !important;
-  flex-shrink: 0;
-}
-.btr-usp-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: clamp(14px, 1.5vw, 22px);
-}
-.btr-usp-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  padding: clamp(20px, 1.8vw, 26px);
-  border-radius: 18px;
-  background: #f8f7fb;
-  border: 1px solid rgba(16, 16, 16, 0.08);
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
-}
-.btr-usp-card:hover {
-  transform: translateY(-4px);
-  background: #ffffff;
-  border-color: rgba(180, 129, 248, 0.55);
-  box-shadow: 0 18px 40px rgba(16, 16, 16, 0.07);
-}
-.btr-usp-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: rgba(180, 129, 248, 0.16);
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+  text-transform: none !important;
   color: #101010;
-  display: grid;
-  place-items: center;
-  margin-bottom: 18px;
-  transition: background 0.25s ease, color 0.25s ease;
-}
-.btr-usp-card:hover .btr-usp-icon {
-  background: #B481F8;
-  color: #101010;
-}
-.btr-usp-icon svg {
-  width: 21px !important;
-  height: 21px !important;
-}
-.btr-usp-num {
-  position: absolute;
-  top: clamp(20px, 1.8vw, 26px);
-  right: clamp(18px, 1.6vw, 24px);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: rgba(16, 16, 16, 0.34);
-}
-.btr-usp-title {
-  margin: 0 0 8px !important;
-  font-size: clamp(16px, 1.15vw, 18.5px) !important;
-  font-weight: 700 !important;
-  line-height: 1.25 !important;
-  color: #101010 !important;
-}
-.btr-usp-desc {
-  margin: 0 !important;
-  font-size: clamp(13px, 0.92vw, 14.5px);
-  line-height: 1.5;
-  color: rgba(16, 16, 16, 0.68);
 }
 
-@media (max-width: 1180px) {
-  .btr-usp-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
 @media (max-width: 900px) {
-  .btr-usp-head {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .btr-usp-heading {
-    max-width: 100%;
-  }
-  .btr-metrics-grid {
+  .btr-ow-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 28px;
-  }
-  .btr-usp-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 28px;
   }
 }
 @media (max-width: 640px), (pointer: coarse) {
@@ -312,28 +179,22 @@ body.mubien-open .om-nav-quote-cta {
     opacity: 1 !important;
     transform: none !important;
     pointer-events: auto !important;
-    padding: 88px 20px 56px;
+    padding: 96px 22px 64px;
   }
 }
 @media (max-width: 640px) {
-  .btr-metrics-grid {
+  .btr-ow-eyebrow {
+    font-size: 18px;
+    margin-bottom: 28px;
+  }
+  .btr-ow-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px 16px;
+    gap: 28px 20px;
   }
-  .btr-metric-num {
-    font-size: clamp(36px, 10vw, 48px);
+  .btr-ow-num {
+    font-size: clamp(38px, 10.5vw, 50px);
   }
-  .btr-metric-label {
-    font-size: 15px;
-  }
-  .btr-usp-heading {
-    font-size: clamp(28px, 8.2vw, 38px) !important;
-  }
-  .btr-usp-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-  .btr-usp-card {
-    padding: 20px;
+  .btr-ow-label {
+    font-size: 16px;
   }
 }
