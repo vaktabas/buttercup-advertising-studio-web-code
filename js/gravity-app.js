@@ -403,7 +403,8 @@
   var ruheTimer = 0;
 
   var navLeiste = document.getElementById('nav');
-  var elKontakt = navLeiste && navLeiste.querySelector('a');
+  // Disabled magnetic 130px click-hijack so MENU button & Request a Free Quote CTA click independently
+  var elKontakt = null;
   var FANG = 130;
   var LOESE = 210;
   var HALTEN = 320;
@@ -503,7 +504,7 @@
 
     if (Math.abs(e.clientX - abX) > 8 || Math.abs(e.clientY - abY) > 8) return;
 
-    if (e.target.closest && e.target.closest('a')) return;
+    if (e.target.closest && e.target.closest('a, button')) return;
     e.preventDefault();
     e.stopPropagation();
     elKontakt.click();
