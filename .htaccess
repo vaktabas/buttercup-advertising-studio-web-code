@@ -10,6 +10,17 @@
   RewriteRule ^home/?$ / [R=301,L,NC]
   RewriteRule ^index\.php/?$ / [R=301,L,NC]
 
+  # 0b. Legacy PHP Website 301 Redirects (SEO Equity Preservation — never touches /api/*.php)
+  RewriteRule ^sitemap\.php/?$ /sitemap.xml [R=301,L,NC]
+  RewriteRule ^(career|careers|about|about-us|team|company|who-we-are)\.php/?$ /pages/about/ [R=301,L,NC]
+  RewriteRule ^(contact|contact-us|inquiry|enquiry|quote)\.php/?$ /pages/contact/ [R=301,L,NC]
+  RewriteRule ^(work|works|portfolio|projects|case-studies|case-study|clients)\.php/?$ /pages/case-studies/ [R=301,L,NC]
+  RewriteRule ^(blog|blogs)\.php/?$ /pages/blogs/ [R=301,L,NC]
+  RewriteRule ^(privacy|privacy-policy|terms|terms-and-conditions)\.php/?$ /pages/terms/ [R=301,L,NC]
+  RewriteRule ^(brochure|graphic-design|packaging|logo|visual-identity|corporate-identity|catalogue|print-design|exhibition)[^/]*\.php/?$ /pages/services/visual-identity/ [R=301,L,NC]
+  RewriteRule ^(branding|brand|advertising|creative-agency|services)[^/]*\.php/?$ /pages/services/brand-strategy/ [R=301,L,NC]
+  RewriteRule ^(marketing|digital-marketing|social-media|campaign|seo|web-design|website)[^/]*\.php/?$ /pages/services/marketing-communication/ [R=301,L,NC]
+
   # 1. Google SEO: /blog and /blog/ go to Home Page (or Blogs)
   RewriteRule ^blog/?$ https://buttercup.in/ [R=301,L,NC]
 
