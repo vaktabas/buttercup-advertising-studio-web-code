@@ -1450,20 +1450,21 @@ nav.om-nav {
   width: 100% !important;
   padding: 16px 28px !important;
   border-radius: 999px !important;
-  background: #111115 !important;
+  background: linear-gradient(135deg, #7c3aed 0%, #9333ea 100%) !important;
   color: #ffffff !important;
   font-size: 15.5px !important;
   font-weight: 600 !important;
   letter-spacing: 0.02em;
   border: none !important;
   cursor: pointer !important;
+  box-shadow: 0 10px 24px rgba(124, 58, 237, 0.24);
   transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease !important;
   margin-top: 6px;
 }
 .btr-home-lead-card .submit-btn:hover {
-  background: #7c3aed !important;
+  background: linear-gradient(135deg, #6d28d9 0%, #7e22ce 100%) !important;
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.28);
+  box-shadow: 0 16px 34px rgba(124, 58, 237, 0.36);
 }
 @media (max-width: 680px) {
   .btr-home-lead-wrap {
