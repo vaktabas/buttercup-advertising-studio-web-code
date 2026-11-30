@@ -149,6 +149,9 @@
   Header set Referrer-Policy "strict-origin-when-cross-origin"
 
   # Browser & Edge Caching for Static Assets
+  <FilesMatch "\.(html|htm)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
   <FilesMatch "\.(ico|jpg|jpeg|png|gif|webp|avif|svg|woff|woff2|ttf|otf|eot|mp4|webm)$">
     Header set Cache-Control "max-age=31536000, public, immutable"
   </FilesMatch>

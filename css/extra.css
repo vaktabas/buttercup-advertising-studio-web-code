@@ -1445,12 +1445,14 @@ nav.om-nav {
   min-height: 120px !important;
   resize: vertical !important;
 }
-.btr-home-lead-card .submit-btn {
+.btr-home-lead-card .submit-btn,
+.contact-form .submit-btn {
   grid-column: 1 / -1 !important;
   width: 100% !important;
   padding: 16px 28px !important;
   border-radius: 999px !important;
-  background: linear-gradient(135deg, #7c3aed 0%, #9333ea 100%) !important;
+  background-color: #7c3aed !important;
+  background-image: linear-gradient(135deg, #7c3aed 0%, #9333ea 100%) !important;
   color: #ffffff !important;
   font-size: 15.5px !important;
   font-weight: 600 !important;
@@ -1461,8 +1463,12 @@ nav.om-nav {
   transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease !important;
   margin-top: 6px;
 }
-.btr-home-lead-card .submit-btn:hover {
-  background: linear-gradient(135deg, #6d28d9 0%, #7e22ce 100%) !important;
+.btr-home-lead-card .submit-btn:hover,
+.contact-form .submit-btn:hover {
+  background-color: #6d28d9 !important;
+  background-image: linear-gradient(135deg, #6d28d9 0%, #7e22ce 100%) !important;
+  color: #ffffff !important;
+  border: none !important;
   transform: translateY(-2px);
   box-shadow: 0 16px 34px rgba(124, 58, 237, 0.36);
 }
