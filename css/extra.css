@@ -1332,3 +1332,11 @@ nav.om-nav {
 
 
 
+
+/* Floating WhatsApp Pill removed site-wide */
+#btrFloatingWaPill,
+.btr-floating-wa-pill {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
