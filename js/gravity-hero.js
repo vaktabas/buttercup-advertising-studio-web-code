@@ -55,6 +55,48 @@ if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
   var elHint = document.getElementById('hint');
   var elBg = document.getElementById('bg');
 
+  if (!stage || !elSmall || !elRing) {
+    // New Buttercup homepage top active — drive Original Brand Identity Creators (.om-section-wrap) cleanly
+    var c01 = function (x) { return x < 0 ? 0 : x > 1 ? 1 : x; };
+    var cEl = document.getElementById('constellation');
+    var wEl = document.querySelector('.om-section-wrap');
+    var kEl = document.getElementById('sektKasten');
+    var mEl = document.getElementById('mitteHuelle');
+    var w2El = document.getElementById('web2Rest');
+    var gEl = document.querySelector('.om-section-bg');
+
+    function updateConstellationOnly() {
+      var vh = window.innerHeight || 900;
+      if (gEl) gEl.style.opacity = '1';
+      if (cEl && wEl) {
+        var wrapRect = wEl.getBoundingClientRect();
+        var ein = c01((vh * 0.72 - wrapRect.top) / (vh * 0.45));
+        var aus = 1;
+        if (w2El) {
+          var wrTop = w2El.getBoundingClientRect().top;
+          aus = c01((wrTop - vh * 0.62) / (vh * 0.30));
+          document.documentElement.style.setProperty('--raus',
+            c01((vh * 1.05 - wrTop) / (vh * 0.50)).toFixed(3));
+          document.documentElement.style.setProperty('--gh-chrome',
+            c01((wrTop - vh * 0.28) / (vh * 0.38)).toFixed(3));
+        }
+        document.documentElement.style.setProperty('--rein',
+          c01((vh * 0.85 - wrapRect.top) / (vh * 0.65)).toFixed(3));
+        var sicht = (window.innerWidth <= 640) ? '1' : (ein * aus).toFixed(3);
+        cEl.style.opacity = sicht;
+        if (kEl) kEl.style.setProperty('--kreis-sicht', sicht);
+        if (mEl) {
+          mEl.style.opacity = sicht;
+          mEl.style.visibility = (ein * aus) > 0.05 ? 'visible' : 'hidden';
+        }
+      }
+    }
+    window.addEventListener('scroll', updateConstellationOnly, { passive: true });
+    window.addEventListener('resize', updateConstellationOnly, { passive: true });
+    updateConstellationOnly();
+    return;
+  }
+
   elSmall.style.opacity = 1;
   elRing.style.opacity = 1;
 

@@ -417,23 +417,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style"
     href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=TASA+Orbiter:wght@400;500;600;700&display=swap">
+  <link rel="preload" href="assets/newhome/fonts/Manuka-Black.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=TASA+Orbiter:wght@400;500;600;700&display=swap"
-    media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=TASA+Orbiter:wght@400;500;600;700&display=swap">
-  </noscript>
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=TASA+Orbiter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/site.css?v=39">
-  <link rel="stylesheet" href="css/extra.css?v=248">
+  <link rel="stylesheet" href="css/extra.css?v=249">
   <link rel="stylesheet" href="css/loader.css?v=9">
-  <link rel="stylesheet" href="css/gravity-home.css?v=52">
+  <link rel="stylesheet" href="css/gravity-home.css?v=53">
+  <link rel="stylesheet" href="css/newhome-top.css?v=3">
   <link rel="stylesheet" href="css/mubien-nav.css?v=164">
   <link rel="stylesheet" href="css/lenis.css">
   <link rel="stylesheet" href="css/swiper-bundle.min.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="css/editor.css?v=7" media="print" onload="this.media='all'">
-  <link rel="preload" as="image" href="images/gravity/portrait.jpg?v=p4" fetchpriority="high">
 
   <style>
     /* Brand ROI Calculator: Symmetrical Full-Width Section & Light-Grey Card */
@@ -790,216 +786,253 @@ a,
       }
     </style>
   </div>
-  <div id="gravityHome">
-    <div class="om-tiefe" aria-hidden="true"></div>
-    <div class="om-bg" id="bg"><canvas class="om-bg-tiefe" id="bgTiefe" aria-hidden="true"></canvas></div>
-    <header class="stage" id="stage">
-      <div class="scene" id="scene">
-        <div class="om-mark" id="mark">
-          <div class="om-lockup" id="lockup">
+  <!-- =====================================================================
+       BUTTERCUP SADU MEDIA PRELOADER -> SEAMLESS HERO ZOOM
+       ===================================================================== -->
+  <div class="sadu-loader" id="saduLoader" style="direction: ltr;">
+    <div class="sadu-loader__stack">
+      <div class="sadu-loader__row">
+        <span class="sadu-loader__title">We</span>
+        <div class="sadu-loader__placeholder-desktop"></div>
+        <span class="sadu-loader__title">Are</span>
+      </div>
+      <div class="sadu-loader__placeholder-mobile"></div>
+      <span class="sadu-loader__title sadu-loader__title--bottom">Buttercup</span>
+    </div>
 
-            <h1 class="om-name">Sneha Vakta Shah</h1>
-
-            <p class="om-role">Founder &amp; <span class="om-rolle-zwei">Creative Director</span></p>
+    <div class="sadu-loader__medias" style="clip-path: inset(0 round 10px)">
+      <div class="sadu-loader__media"><div class="image"><figure><img src="assets/newhome/media/parishram.jpg" alt="Parishram" /></figure></div></div>
+      <div class="sadu-loader__media"><div class="image"><figure><img src="assets/newhome/media/grabz.jpg" alt="Grabz" /></figure></div></div>
+      <div class="sadu-loader__media"><div class="image"><figure><img src="assets/newhome/media/vilasa-ambrosia.jpg" alt="Vilasa Ambrosia" /></figure></div></div>
+      <div class="sadu-loader__media"><div class="image"><figure><img src="assets/newhome/media/food-and-faith.jpg" alt="Food &amp; Faith" /></figure></div></div>
+      <div class="sadu-loader__media"><div class="image"><figure><img src="assets/newhome/media/spont.jpg" alt="Spont" /></figure></div></div>
+      <div class="sadu-loader__media"><div class="image"><figure><img src="assets/newhome/media/sunflex.jpg" alt="Sunflex" /></figure></div></div>
+      <div class="sadu-loader__media sadu-loader__media--final">
+        <div class="sadu-loader__hero-preview">
+          <img src="assets/newhome/media/hero-bg.png" alt="Buttercup Hero" />
+          <div class="sadu-loader__hero-preview-text">
+            <div>We make</div>
+            <span class="sadu-loader__hero-preview-pill">Creative Things.</span>
           </div>
-
-          <p class="om-claim" id="claim">Brand Strategy · Brand Identity · Brand Communication · Ahmedabad</p>
         </div>
       </div>
+      <div class="sadu-loader__tint" id="saduLoaderTint"></div>
+    </div>
 
-      <svg id="svg" width="1920" height="1080" viewBox="0 0 1920 1080">
-        <defs>
-          <!-- BAS shape masks: 1.png (B), 2.png (A), 3.png (S) with generous bounds to prevent clipping -->
-          <mask id="shapeMaskA" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="-300" y="-300"
-            width="600" height="600">
-            <image href="images/gravity/2.png" xlink:href="images/gravity/2.png" x="-146.97" y="-136.18" width="293.93"
-              height="272.36"></image>
-          </mask>
-          <mask id="shapeMaskB" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="-300" y="-300"
-            width="600" height="600">
-            <image href="images/gravity/1.png" xlink:href="images/gravity/1.png" x="-136.18" y="-136.45" width="272.36"
-              height="272.90"></image>
-          </mask>
-          <mask id="shapeMaskS" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="-300" y="-300"
-            width="600" height="600">
-            <image href="images/gravity/3.png" xlink:href="images/gravity/3.png" x="-136.45" y="-136.18" width="272.90"
-              height="272.36"></image>
-          </mask>
-        </defs>
+    <div class="sadu-loader__mark" aria-hidden="true">
+      <img src="images/gravity/bas.png" alt="Buttercup Advertising Studio" class="sadu-loader__mark-img" />
+    </div>
+  </div>
+  <div class="sadu-fade" id="saduFade"></div>
 
-        <ellipse id="guide-small" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0"></ellipse>
-        <ellipse id="guide-ring" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0"></ellipse>
-        <circle id="focus-small" r="5" fill="var(--accent)" opacity="0"></circle>
-        <circle id="focus-ring" r="5" fill="var(--accent)" opacity="0"></circle>
-        <text font-size="16" font-family="monospace" fill="var(--accent)" opacity="0" id="coord-small">
-          <tspan id="coord-small-xy">0, 0</tspan>
-          <tspan id="coord-small-a">a 0.0</tspan>
-        </text>
-        <text font-size="16" font-family="monospace" fill="var(--accent)" opacity="0" id="coord-ring">
-          <tspan id="coord-ring-xy">0, 0</tspan>
-          <tspan id="coord-ring-a">a 0.0</tspan>
-        </text>
-        <circle id="attractor" r="9" fill="var(--accent)" opacity="0"></circle>
-
-        <!-- A (centre, triangle) · B (squircle, orbits) · S (circle, orbits) -->
-        <g id="mass" fill="var(--accent)">
-          <rect x="-300" y="-300" width="600" height="600" mask="url(#shapeMaskA)"></rect>
-        </g>
-        <g id="small" fill="var(--fg)">
-          <rect x="-300" y="-300" width="600" height="600" mask="url(#shapeMaskB)"></rect>
-        </g>
-        <g id="ring" fill="var(--fg)">
-          <rect x="-300" y="-300" width="600" height="600" mask="url(#shapeMaskS)"></rect>
-        </g>
-      </svg>
-
-      <a class="om-brand-heim" href="#" aria-label="Buttercup Advertising Studio">
-        <img class="om-brand" id="brand" src="images/gravity/BAS%20Sign%20Board%201.png"
-          alt="Buttercup Advertising Studio" />
-        <svg style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none;" aria-hidden="true"><text
-            id="brandText">BAS</text></svg>
+  <!-- =====================================================================
+       NEW HOMEPAGE FIXED NAVBAR (SITEWIDE ON REAL HOMEPAGE)
+       ===================================================================== -->
+  <div class="ox-nav-wrap at-top" id="oxNavWrap">
+    <nav class="ox-nav" aria-label="Main Navigation">
+      <a href="#top" class="ox-brand" data-ox-scroll-top aria-label="Buttercup Advertising Studio">
+        <img class="ox-brand__mark" src="images/gravity/bas.png" alt="" />
+        <img class="ox-brand__word" src="images/gravity/bas-sign-board.png" alt="Buttercup Advertising Studio" />
       </a>
 
-      <div class="om-hint" id="hint">click to gravitize</div>
-    </header>
+      <ul class="ox-nav-links">
+        <li><a href="#top" data-ox-scroll-top>Home</a></li>
+        <li><a href="pages/about/index.html">About</a></li>
+        <li><a href="pages/industries/product-base/index.html">Industries</a></li>
+        <li><a href="pages/services/brand-strategy/index.html">Services</a></li>
+        <li><a href="pages/blogs/index.html">Blog</a></li>
+        <li><button type="button" onclick="window.toggleButtercupMenu ? window.toggleButtercupMenu(event) : null">More</button></li>
+      </ul>
 
-    <div class="mobile-header-blur" aria-hidden="true"></div>
-    <nav class="om-nav" id="nav">
-      <a href="pages/contact/index.html" class="om-nav-quote-cta" id="headerQuoteBtn">
-        <span>Request a Free Quote</span>
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="7" y1="17" x2="17" y2="7"></line>
-          <polyline points="7 7 17 7 17 17"></polyline>
-        </svg>
-      </a>
-      <button type="button" class="om-nav-menu-link" id="headerMenuBtn" aria-label="Toggle Navigation Menu"
-        onclick="window.toggleButtercupMenu ? window.toggleButtercupMenu(event) : null">
-        <span class="om-menu-text">MENU</span>
-        <span class="om-menu-bars" aria-hidden="true">
-          <span class="om-bar"></span>
-          <span class="om-bar"></span>
-          <span class="om-bar"></span>
-        </span>
-      </button>
+      <div class="ox-nav-actions">
+        <a href="pages/contact/index.html" class="ox-btn">
+          <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
+        </a>
+        <button type="button" class="ox-burger" id="oxBurger" aria-label="Toggle Menu">
+          <span></span><span></span>
+        </button>
+      </div>
     </nav>
+  </div>
 
-    <svg class="om-bold-curve" id="boldCurve" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true">
-      <path id="boldCurvePath" d="M0,0 Q500,-140 1000,0 L1000,160 L0,160 Z" fill="var(--accent)"></path>
-    </svg>
-    <div class="orbit-layer" id="orbitBack" aria-hidden="true">
-      <div class="orbit-stage">
-        <div class="orbit-world" id="orbitWorldBack"></div>
+  <div class="ox-mobile-drawer" id="oxMobileDrawer">
+    <a href="#top" data-ox-scroll-top>Home</a>
+    <a href="pages/about/index.html">About</a>
+    <a href="pages/industries/product-base/index.html">Industries</a>
+    <a href="pages/services/brand-strategy/index.html">Services</a>
+    <a href="pages/blogs/index.html">Blog</a>
+    <button type="button" class="ox-mobile-link" onclick="window.toggleButtercupMenu ? window.toggleButtercupMenu(event) : null">More</button>
+    <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">
+      <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       NEW HOMEPAGE TOP SECTIONS: HERO -> OUR CLIENTS -> WHY CHOOSE US
+       ===================================================================== -->
+  <div class="ox-top-shell" id="top">
+    <section class="ox-hero-shell">
+      <div class="ox-hero">
+        <img class="ox-hero__bg" src="assets/newhome/media/hero-bg.png" alt="" />
+
+        <div class="ox-hero__light-wrap" aria-hidden="true">
+          <video id="oxHeroLightVideo" class="ox-hero__light-video" src="videos/rocket-bg-light.mp4" autoplay loop muted playsinline preload="auto"></video>
+          <div class="ox-hero__light-aurora"></div>
+          <div class="ox-hero__light-veil"></div>
+        </div>
+
+        <div class="ox-hero__center">
+          <h1 class="ox-hero__title">
+            <div>We make</div>
+            <span class="ox-hero__highlight">Creative Things.</span>
+          </h1>
+        </div>
+
+        <div class="ox-hero-marquee" aria-label="Core Studio Disciplines">
+          <div class="ox-hero-marquee__viewport">
+            <div class="ox-hero-marquee__track">
+              <div class="ox-hero-marquee__group">
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">01</span><span class="ox-hero-marquee__word">Brand Strategy</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">02</span><span class="ox-hero-marquee__word is-italic">Visual Identity</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">03</span><span class="ox-hero-marquee__word">Social Media Marketing</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">04</span><span class="ox-hero-marquee__word is-italic">Packaging Design</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">05</span><span class="ox-hero-marquee__word">Digital Campaigns</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">06</span><span class="ox-hero-marquee__word is-italic">UI/UX &amp; Web Design</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">07</span><span class="ox-hero-marquee__word">Art Direction</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">08</span><span class="ox-hero-marquee__word is-italic">Performance Creative</span></span>
+              </div>
+              <div class="ox-hero-marquee__group" aria-hidden="true">
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">01</span><span class="ox-hero-marquee__word">Brand Strategy</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">02</span><span class="ox-hero-marquee__word is-italic">Visual Identity</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">03</span><span class="ox-hero-marquee__word">Social Media Marketing</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">04</span><span class="ox-hero-marquee__word is-italic">Packaging Design</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">05</span><span class="ox-hero-marquee__word">Digital Campaigns</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">06</span><span class="ox-hero-marquee__word is-italic">UI/UX &amp; Web Design</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">07</span><span class="ox-hero-marquee__word">Art Direction</span></span>
+                <span class="ox-hero-marquee__item"><span class="ox-hero-marquee__num">08</span><span class="ox-hero-marquee__word is-italic">Performance Creative</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ox-hero__bottom">
+          <div class="ox-hero__clock">GMT-7 <strong id="oxClock">--:--</strong></div>
+          <p class="ox-hero__tagline">Designing brands, products, and campaigns<br />built for a digital-first world.</p>
+          <div class="ox-hero__email-wrap" id="oxCopyWrap">
+            <span class="ox-copy-tip" id="oxCopyTip">Copy to Clipboard</span>
+            <button type="button" class="ox-hero__email" id="oxCopyEmail">info@<strong>buttercup.in</strong></button>
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="orbit-layer" id="orbitFront" aria-hidden="true">
-      <div class="orbit-stage">
-        <div class="orbit-world" id="orbitWorldFront"></div>
-      </div>
-    </div>
+    </section>
 
-    <div class="om-karte-bu om-bu" id="karteBu" aria-hidden="true"></div>
-
-    <div class="om-karte-aufl" id="karteAufl" aria-hidden="true"></div>
-
-    <div class="om-film-tasten-fest" id="filmTasten"></div>
-
-    <button class="om-galerie-schalter" id="galerieSchalter" type="button" aria-pressed="false"
-      aria-label="Zur Reihenansicht wechseln">
-
-      <svg class="zeichen-reihe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path
-          d="M6 10V14M18 10V14M2 8.2L2 15.8C2 16.9201 2 17.4802 2.21799 17.908C2.40973 18.2843 2.71569 18.5903 3.09202 18.782C3.51984 19 4.07989 19 5.2 19L18.8 19C19.9201 19 20.4802 19 20.908 18.782C21.2843 18.5903 21.5903 18.2843 21.782 17.908C22 17.4802 22 16.9201 22 15.8V8.2C22 7.0799 22 6.51984 21.782 6.09202C21.5903 5.7157 21.2843 5.40974 20.908 5.21799C20.4802 5 19.9201 5 18.8 5L5.2 5C4.0799 5 3.51984 5 3.09202 5.21799C2.7157 5.40973 2.40973 5.71569 2.21799 6.09202C2 6.51984 2 7.07989 2 8.2ZM14.5 12C14.5 13.3807 13.3807 14.5 12 14.5C10.6193 14.5 9.5 13.3807 9.5 12C9.5 10.6193 10.6193 9.5 12 9.5C13.3807 9.5 14.5 10.6193 14.5 12Z">
-        </path>
-      </svg>
-      <svg class="zeichen-orbit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path
-          d="M17.1153 15.3582C16.8446 15.6642 16.5606 15.9665 16.2635 16.2635C11.9678 20.5593 6.58585 22.1422 4.2427 19.7991C2.6363 18.1926 2.8752 15.158 4.56847 12.0242M6.88967 8.72526C7.17138 8.40495 7.46772 8.08875 7.77824 7.77824C12.074 3.48247 17.4559 1.89956 19.7991 4.2427C21.4066 5.85021 21.1662 8.88795 19.4698 12.024M16.2635 7.77824C20.5593 12.074 22.1422 17.4559 19.7991 19.7991C17.4559 22.1422 12.074 20.5593 7.77824 16.2635C3.48247 11.9678 1.89956 6.58585 4.2427 4.2427C6.58585 1.89956 11.9678 3.48247 16.2635 7.77824ZM13.0001 12C13.0001 12.5523 12.5523 13 12.0001 13C11.4478 13 11.0001 12.5523 11.0001 12C11.0001 11.4477 11.4478 11 12.0001 11C12.5523 11 13.0001 11.4477 13.0001 12Z">
-        </path>
-      </svg>
-    </button>
-
-    <div class="om-galerie" id="galerie" aria-hidden="true"></div>
-
-    <div class="om-bold-scroll" id="boldScroll">
-      <section class="om-bold" id="boldSection">
-        <div class="mf-ring-feld" id="mfRing" aria-hidden="true">
-          <div class="mf-ring"></div>
-          <div class="mf-ring-kreisel">
-            <div class="mf-ring-bahn"><i class="mf-punkt"></i></div>
-          </div>
-        </div>
-        <div class="mf-label">Manifesto</div>
-        <div class="om-manifesto">
-
-          <div class="mf-main-grid">
-            <div class="mf-headline-stack">
-              <div class="mf-line"><span>We</span> <span>walk</span> <span>the</span></div>
-              <div class="mf-line"><span>whole</span> <span>journey</span></div>
-              <div class="mf-line"><span>with</span> <span>a</span> <span>brand.</span></div>
-            </div>
-
-            <div class="mf-stapel">
-              <p class="mf-copy">Often from the first word of its name to the first creative that introduces it to the
-                market.</p>
-              <p class="mf-copy">Along the way, every brand meets trouble. Market disruption. Thin marketing support.
-                Copycats and cheaper look-alikes. Communication that changes every quarter. Some of it is in our
-                control, some is not. We do everything in our power to keep the brand on track.</p>
-              <p class="mf-copy">Is there a formula? No. Is there a template? No.<br>Every brand has its own challenges.
-                We meet them with experience from many categories, B2B and B2C.</p>
-              <p class="mf-copy">Check your brand’s health.<br>Is every campaign true to the brand’s personality?<br>Is
-                the brand story built on a strategic vision?</p>
-              <p class="mf-copy">We do all this, and much more, so your marketing investment works harder.</p>
-            </div>
+    <section class="ox-clients-section" id="clients">
+      <div class="ox-container">
+        <div class="ox-clients-split">
+          <div class="ox-clients-left ox-reveal">
+            <span class="ox-pill">Our Clients</span>
+            <h2 class="ox-h2">Trusted by world-<br />leading enterprises</h2>
           </div>
 
-          <div class="mf-line mf-line--ende">
-            <span class="mf-phrase mf-schluss">Just <span class="om-bold-underline">bold</span> ideas.</span>
-
-            <span class="mf-anhang">
-              <span class="mf-strich" aria-hidden="true"></span>
-              <span class="mf-nachsatz">for brands, reports and digital worlds</span>
-            </span>
-          </div>
-        </div>
-        <div class="orbit-hint" id="orbitHint" aria-hidden="true">
-          <span>Drag</span>
-          <span>to</span>
-          <span>orbit</span>
-        </div>
-      </section>
-    </div>
-
-    <div class="om-streifen" id="streifen" aria-label="Arbeiten" data-lenis-prevent-horizontal></div>
-
-    <!-- SEO Point #1: Key Metrics -->
-    <section class="btr-usp-section" id="why-choose-us" aria-label="Key Studio Metrics">
-      <div class="btr-usp-container">
-        <div class="btr-work-metrics">
-          <div class="btr-ow-grid">
-            <div class="btr-ow-item">
-              <div class="btr-ow-num" data-usp-target="400" data-usp-suffix="+">400+</div>
-              <div class="btr-ow-label">Projects<br>Completed</div>
-            </div>
-            <div class="btr-ow-item">
-              <div class="btr-ow-num" data-usp-target="30" data-usp-suffix="+">30+</div>
-              <div class="btr-ow-label">Services<br>Industries</div>
-            </div>
-            <div class="btr-ow-item">
-              <div class="btr-ow-num" data-usp-target="50" data-usp-suffix="+">50+</div>
-              <div class="btr-ow-label">Products<br>Categories</div>
-            </div>
-            <div class="btr-ow-item">
-              <div class="btr-ow-num" data-usp-target="150" data-usp-suffix="+">150+</div>
-              <div class="btr-ow-label">Happy Clients</div>
+          <div class="ox-clients-wall-outer">
+            <div class="ox-clients-wall">
+              <div class="ox-clients-row ox-clients-row--1">
+                <img src="images/clients/client-01.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-02.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-03.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-04.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-05.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-06.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-07.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-08.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-09.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-10.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-11.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-12.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-01.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-02.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-03.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-04.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-05.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-06.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-07.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-08.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-09.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-10.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-11.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-12.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+              </div>
+              <div class="ox-clients-row ox-clients-row--2">
+                <img src="images/clients/client-13.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-14.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-15.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-16.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-17.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-18.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-19.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-20.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-21.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-22.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-23.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-24.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-13.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-14.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-15.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-16.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-17.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-18.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-19.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-20.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-21.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-22.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-23.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-24.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+              </div>
+              <div class="ox-clients-row ox-clients-row--3">
+                <img src="images/clients/client-25.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-26.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-27.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-28.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-29.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-30.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-31.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-32.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-33.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-34.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-35.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-36.png" alt="Client Logo" loading="lazy" decoding="async" />
+                <img src="images/clients/client-25.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-26.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-27.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-28.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-29.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-30.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-31.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-32.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-33.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-34.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-35.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+                <img src="images/clients/client-36.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <section class="ox-impact-section" id="impact">
+      <div class="ox-impact-sticky">
+        <div class="ox-container">
+          <div class="ox-impact-single">
+            <span class="ox-pill">Why Choose Us</span>
+            <p class="ox-impact-statement" id="oxImpactStatement">With 400+ projects completed across 30+ services industries and 50+ products categories, Buttercup Advertising Studio crafts strategy-led brands and campaigns trusted by 95% happy clients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="gravityHome">
     <div class="om-section-wrap">
       <div class="om-section-bg"></div>
 
@@ -1211,47 +1244,6 @@ a,
       </section>
       <div class="om-section-tail" aria-hidden="true"></div>
     </div>
-
-    <footer class="om-fuss" id="fuss">
-      <div class="om-fuss-innen">
-        <div class="om-fuss-tick" aria-hidden="true"><i></i></div>
-        <div class="om-fuss-zeile">
-          <p>&copy; <span class="om-marke">Buttercup</span> 2026<span class="om-fuss-lang"> &mdash; Strategic Branding,
-              Packaging &amp; Design Studio.</span></p>
-          <p><a href="utilities/licenses.html">Privacy Policy</a> &bull; <a href="pages/terms/index.html">Terms of
-              Service</a></p>
-          <p class="om-fuss-sozial">
-            <a href="https://www.linkedin.com/company/buttercup-advertising-studio/?originalSubdomain=in"
-              target="_blank" rel="noopener" aria-label="Buttercup on LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0h3.83v1.64h.05c.53-1 1.84-2.06 3.78-2.06 4.04 0 4.79 2.66 4.79 6.12V21h-4v-5.6c0-1.33-.02-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95V21h-4V9Z" />
-              </svg>
-            </a>
-            <a href="https://wa.me/919925034404" target="_blank" rel="noopener" aria-label="Buttercup on WhatsApp">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.41a8.212 8.212 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.23c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.14-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44s-.56-1.36-.77-1.86c-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.29" />
-              </svg>
-            </a>
-            <a href="https://www.instagram.com/buttercupadvertisingstudio/" target="_blank" rel="noopener"
-              aria-label="Buttercup on Instagram">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4" />
-                <circle cx="12" cy="12" r="4.5" />
-                <circle cx="17.5" cy="6.5" r="1.25" fill="currentColor" stroke="none" />
-              </svg>
-            </a>
-          </p>
-        </div>
-      </div>
-    </footer>
-
-    <div class="om-drehen" aria-hidden="true">
-      <div class="om-drehen-reif"><i class="om-drehen-punkt"></i><span>Rotate</span></div>
-    </div>
-
-
 
   </div>
   <div id="web2Rest" class="wrapper">
@@ -2404,10 +2396,12 @@ a,
       </div>
     </div>
   </div>
-  <script src="js/gravity-hero.js?v=22" defer></script>
+  <script src="js/gravity-hero.js?v=23" defer></script>
   <script src="js/rocket-footer.js?v=4" defer></script>
   <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/CustomEase.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/newhome-top.js?v=1" defer></script>
   <script src="js/vendor/SplitText.min.js" defer></script>
   <script src="js/vendor/lenis.min.js" defer></script>
   <script src="js/vendor/swiper-bundle.min.js" defer></script>
