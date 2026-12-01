@@ -336,8 +336,8 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-nav {
   width: 100%;
-  max-width: 1440px;
-  padding: 0 72px;
+  max-width: none;
+  padding: 0 clamp(24px, 4vw, 72px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -564,9 +564,9 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-top-shell .ox-container {
   width: 100%;
-  max-width: 1440px;
+  max-width: 1840px;
   margin: 0 auto;
-  padding: 0 72px;
+  padding: 0 clamp(24px, 4vw, 72px);
 }
 
 .ox-top-shell .ox-pill {
@@ -598,10 +598,10 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-top-shell .ox-h2 {
   font-family: "Fraunces", Georgia, serif !important;
-  font-size: 56px !important;
+  font-size: clamp(44px, 3.6vw, 72px) !important;
   font-weight: 400 !important;
-  line-height: 60px !important;
-  letter-spacing: -2.24px !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.04em !important;
   text-transform: none !important;
   color: #141414 !important;
   margin: 0 !important;
@@ -626,7 +626,7 @@ html.mubien-modal-open .ox-nav-wrap {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 132px 64px 28px;
+  padding: clamp(118px, 13vh, 168px) clamp(24px, 4vw, 72px) clamp(24px, 3vh, 40px);
   background-color: #f6f6f4;
 }
 
@@ -658,9 +658,9 @@ html.mubien-modal-open .ox-nav-wrap {
   object-fit: cover;
   object-position: center;
   display: block;
-  filter: invert(1) hue-rotate(180deg) saturate(1.95) contrast(1.06) brightness(1.02);
+  filter: invert(1) hue-rotate(180deg) saturate(2.1) contrast(1.08) brightness(1.01);
   mix-blend-mode: multiply;
-  opacity: 0.46;
+  opacity: 0.56;
   transform: scale(1.04);
 }
 
@@ -668,26 +668,26 @@ html.mubien-modal-open .ox-nav-wrap {
   position: absolute;
   inset: -18%;
   background:
-    radial-gradient(46% 42% at 24% 62%, rgba(28, 196, 148, 0.24) 0%, rgba(28, 196, 148, 0.06) 48%, rgba(28, 196, 148, 0) 74%),
-    radial-gradient(44% 40% at 76% 46%, rgba(56, 212, 168, 0.22) 0%, rgba(82, 196, 178, 0.05) 50%, rgba(56, 212, 168, 0) 74%),
-    radial-gradient(36% 34% at 52% 84%, rgba(16, 185, 129, 0.16) 0%, rgba(16, 185, 129, 0) 70%);
+    radial-gradient(48% 44% at 24% 62%, rgba(28, 196, 148, 0.28) 0%, rgba(28, 196, 148, 0.08) 48%, rgba(28, 196, 148, 0) 74%),
+    radial-gradient(46% 42% at 76% 46%, rgba(56, 212, 168, 0.25) 0%, rgba(82, 196, 178, 0.07) 50%, rgba(56, 212, 168, 0) 74%),
+    radial-gradient(38% 36% at 52% 84%, rgba(16, 185, 129, 0.20) 0%, rgba(16, 185, 129, 0) 70%);
   filter: blur(36px);
   animation: oxGreenAuraDrift 13s ease-in-out infinite alternate;
   will-change: transform, opacity;
 }
 
 @keyframes oxGreenAuraDrift {
-  0% { transform: translate3d(-3%, 2%, 0) scale(1); opacity: 0.78; }
+  0% { transform: translate3d(-3%, 2%, 0) scale(1); opacity: 0.82; }
   50% { transform: translate3d(3%, -2%, 0) scale(1.06); opacity: 1; }
-  100% { transform: translate3d(-1.5%, -3%, 0) scale(1.02); opacity: 0.85; }
+  100% { transform: translate3d(-1.5%, -3%, 0) scale(1.02); opacity: 0.88; }
 }
 
 .ox-hero__light-veil {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(62% 38% at 50% 28%, rgba(249, 248, 246, 0.56) 0%, rgba(249, 248, 246, 0) 78%),
-    linear-gradient(180deg, rgba(249, 248, 246, 0.58) 0%, rgba(249, 248, 246, 0.06) 24%, rgba(249, 248, 246, 0.06) 76%, rgba(249, 248, 246, 0.62) 100%);
+    radial-gradient(62% 38% at 50% 28%, rgba(249, 248, 246, 0.42) 0%, rgba(249, 248, 246, 0) 78%),
+    linear-gradient(180deg, rgba(249, 248, 246, 0.44) 0%, rgba(249, 248, 246, 0.04) 24%, rgba(249, 248, 246, 0.04) 76%, rgba(249, 248, 246, 0.48) 100%);
 }
 
 .ox-hero__center {
@@ -701,7 +701,7 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-hero__title {
   font-family: "Fraunces", Georgia, serif !important;
-  font-size: clamp(66px, 6.8vw, 98px) !important;
+  font-size: clamp(66px, 6.4vw, 130px) !important;
   font-weight: 400 !important;
   line-height: 1.04 !important;
   letter-spacing: -0.042em !important;
@@ -712,8 +712,8 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-hero__highlight {
   display: inline-block;
-  padding: 2px 16px 6px;
-  border-radius: 14px;
+  padding: 2px clamp(16px, 1.3vw, 26px) 6px;
+  border-radius: 16px;
   color: #0b7a57 !important;
   background: rgba(11, 122, 87, 0.09);
   font-family: "Fraunces", Georgia, serif !important;
@@ -724,8 +724,8 @@ html.mubien-modal-open .ox-nav-wrap {
 .ox-hero-marquee {
   position: relative;
   z-index: 3;
-  margin: auto -64px;
-  width: calc(100% + 128px);
+  margin: auto calc(-1 * clamp(24px, 4vw, 72px));
+  width: calc(100% + 2 * clamp(24px, 4vw, 72px));
   padding: 18px 0 24px;
   background: transparent;
   border: none;
@@ -763,14 +763,14 @@ html.mubien-modal-open .ox-nav-wrap {
 .ox-hero-marquee__item {
   display: inline-flex;
   align-items: baseline;
-  gap: 14px;
-  padding: 0 48px;
+  gap: clamp(14px, 1.1vw, 20px);
+  padding: 0 clamp(36px, 3.4vw, 64px);
   white-space: nowrap;
 }
 
 .ox-hero-marquee__num {
   font-family: "Geist Mono", "DM Mono", ui-monospace, SFMono-Regular, monospace !important;
-  font-size: 14px !important;
+  font-size: clamp(13px, 0.92vw, 17px) !important;
   font-weight: 500 !important;
   letter-spacing: 0.08em !important;
   color: #0b7a57 !important;
@@ -779,7 +779,7 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-hero-marquee__word {
   font-family: "Fraunces", Georgia, serif !important;
-  font-size: clamp(54px, 6.2vw, 90px) !important;
+  font-size: clamp(54px, 5.6vw, 114px) !important;
   font-weight: 400 !important;
   line-height: 1.3 !important;
   letter-spacing: -0.042em !important;
@@ -808,8 +808,8 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-hero__clock {
   font-family: "Geist Mono", "DM Mono", ui-monospace, SFMono-Regular, monospace;
-  font-size: 12px;
-  line-height: 16px;
+  font-size: clamp(12px, 0.78vw, 14px);
+  line-height: 1.4;
   letter-spacing: 0.36px;
   color: #4b5563;
 }
@@ -822,11 +822,11 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-hero__tagline {
   text-align: center;
-  font-size: 16px;
-  line-height: 24px;
+  font-size: clamp(15px, 1vw, 18px);
+  line-height: 1.5;
   letter-spacing: -0.32px;
   color: #2f353d;
-  max-width: 340px;
+  max-width: clamp(340px, 24vw, 440px);
   margin: 0;
 }
 
@@ -840,8 +840,8 @@ html.mubien-modal-open .ox-nav-wrap {
   border: none;
   padding: 0;
   font-family: "Geist Mono", "DM Mono", ui-monospace, SFMono-Regular, monospace;
-  font-size: 12px;
-  line-height: 16px;
+  font-size: clamp(12px, 0.78vw, 14px);
+  line-height: 1.4;
   letter-spacing: 0.36px;
   text-transform: uppercase;
   color: #4b5563;
@@ -879,8 +879,8 @@ html.mubien-modal-open .ox-nav-wrap {
 
 /* SECTION 2: OUR CLIENTS (36 Official Enterprise Logos) */
 .ox-clients-section {
-  padding: 80px 0 64px;
-  min-height: 520px;
+  padding: clamp(96px, 10vh, 148px) 0;
+  min-height: clamp(560px, 68vh, 780px);
   display: flex;
   align-items: center;
   background: #f9f8f6;
@@ -888,9 +888,9 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-clients-split {
   display: grid;
-  grid-template-columns: 520px minmax(0, 1fr);
-  gap: 64px;
-  align-items: start;
+  grid-template-columns: minmax(420px, 38%) minmax(0, 1fr);
+  gap: clamp(48px, 5vw, 96px);
+  align-items: center;
 }
 
 .ox-clients-left {
@@ -903,7 +903,7 @@ html.mubien-modal-open .ox-nav-wrap {
 .ox-clients-wall-outer {
   position: relative;
   overflow: hidden;
-  padding: 18px 0;
+  padding: 20px 0;
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
   mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
 }
@@ -911,15 +911,15 @@ html.mubien-modal-open .ox-nav-wrap {
 .ox-clients-wall {
   display: flex;
   flex-direction: column;
-  gap: 48px;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+  gap: clamp(44px, 3.6vw, 60px);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
 }
 
 .ox-clients-row {
   display: flex;
   align-items: center;
-  gap: 64px;
+  gap: clamp(56px, 4.4vw, 82px);
   width: max-content;
 }
 
@@ -928,8 +928,8 @@ html.mubien-modal-open .ox-nav-wrap {
 .ox-clients-row--3 { opacity: 0.6; animation: oxRowLeft 60s linear infinite; }
 
 .ox-clients-row img {
-  height: 44px;
-  max-width: 148px;
+  height: clamp(44px, 2.9vw, 58px);
+  max-width: clamp(148px, 9.8vw, 196px);
   width: auto;
   object-fit: contain;
   flex-shrink: 0;
@@ -965,18 +965,18 @@ html.mubien-modal-open .ox-nav-wrap {
 }
 
 .ox-impact-single {
-  max-width: 1180px;
+  max-width: min(1420px, 84vw);
   margin: 0 auto;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 32px;
+  gap: clamp(28px, 2.4vw, 40px);
 }
 
 .ox-impact-statement {
   font-family: "Fraunces", Georgia, serif !important;
-  font-size: clamp(34px, 4.3vw, 62px) !important;
+  font-size: clamp(34px, 4.1vw, 78px) !important;
   font-weight: 400 !important;
   line-height: 1.24 !important;
   letter-spacing: -0.035em !important;
@@ -1029,12 +1029,48 @@ html.mubien-modal-open .ox-nav-wrap {
   fill: #0b7a57 !important;
 }
 
-#gravityHome .om-kasten {
+#gravityHome .om-kasten,
+#gravityHome .om-kasten p,
+#gravityHome .om-kasten .om-section-copy,
+#gravityHome .om-kasten .om-section-claim {
   color: #ffffff !important;
 }
 
 #gravityHome .om-kasten::before {
-  background: rgba(11, 122, 87, 0.90) !important;
+  background: rgba(11, 122, 87, 0.92) !important;
+}
+
+/* Prevent offscreen CMS editor toolbar drop-shadow from bleeding into top center of viewport */
+#buttercupEditorBar:not(.is-visible) {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  box-shadow: none !important;
+}
+
+@media (min-width: 1600px) {
+  .ox-nav-wrap {
+    height: 104px;
+  }
+  .ox-brand__mark {
+    height: 34px;
+  }
+  .ox-brand__word {
+    height: 27px;
+  }
+  .ox-nav-links {
+    gap: 10px;
+  }
+  .ox-nav-links a,
+  .ox-nav-links button {
+    font-size: 15px;
+    padding: 0 22px;
+  }
+  .ox-btn {
+    height: 44px;
+    padding: 0 26px;
+    font-size: 15px;
+  }
 }
 
 #gravityHome .om-kasten .om-accent {
