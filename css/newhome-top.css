@@ -749,10 +749,6 @@ html.mubien-modal-open .ox-nav-wrap {
   animation: oxHeroMarqueeScroll 46s linear infinite;
 }
 
-.ox-hero-marquee:hover .ox-hero-marquee__track {
-  animation-play-state: paused;
-}
-
 @keyframes oxHeroMarqueeScroll {
   0% { transform: translate3d(0, 0, 0); }
   100% { transform: translate3d(-50%, 0, 0); }
