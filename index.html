@@ -424,7 +424,7 @@
   <link rel="stylesheet" href="css/extra.css?v=250">
   <link rel="stylesheet" href="css/loader.css?v=9">
   <link rel="stylesheet" href="css/gravity-home.css?v=53">
-  <link rel="stylesheet" href="css/newhome-top.css?v=7">
+  <link rel="stylesheet" href="css/newhome-top.css?v=8">
   <link rel="stylesheet" href="css/mubien-nav.css?v=164">
   <link rel="stylesheet" href="css/lenis.css">
   <link rel="stylesheet" href="css/swiper-bundle.min.css" media="print" onload="this.media='all'">
@@ -1154,7 +1154,104 @@ a,
         </li>
 
         <li><a href="pages/blogs/index.html">Blog</a></li>
-        <li><button type="button" onclick="window.toggleButtercupMenu ? window.toggleButtercupMenu(event) : null">More</button></li>
+        <li class="nav-dropdown-wrapper nav-more-wrapper">
+          <button type="button" class="nav-dropdown-trigger" id="oxMoreTrigger" aria-expanded="false" aria-haspopup="true">
+            <span>More</span>
+            <span class="dropdown-chevron" aria-hidden="true">
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+          <div class="industry-dropdown-popup more-popup" id="oxMorePopup">
+            <div class="more-popup-top">
+              <span class="industry-popup-tag">EXPLORE MORE PAGES</span>
+              <span class="more-popup-badge">7 SPECIALIZED PAGES + AI</span>
+            </div>
+            <div class="more-popup-grid">
+              <a href="branding-agency-ahmedabad.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Branding Agency Ahmedabad</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Brand strategy, identity &amp; local Ahmedabad studio</div>
+                </div>
+              </a>
+              <a href="packaging-design-services-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Packaging Design Services</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">FMCG, 3D die-lines &amp; shelf-dominance packaging</div>
+                </div>
+              </a>
+              <a href="brochure-design-company-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Brochure Design Company</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Corporate profiles, product catalogues &amp; lookbooks</div>
+                </div>
+              </a>
+              <a href="graphic-design-company-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Graphic Design Company</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Dedicated full-service brand &amp; print design company</div>
+                </div>
+              </a>
+              <a href="graphic-design-services-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Graphic Design Services</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Brand collateral, pitch decks, print &amp; digital ads</div>
+                </div>
+              </a>
+              <a href="career.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Careers at Buttercup</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Open branding, design &amp; web roles in Ahmedabad</div>
+                </div>
+              </a>
+              <a href="sitemap.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>HTML Sitemap</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Complete crawlable directory of buttercup.in pages</div>
+                </div>
+              </a>
+              <button type="button" class="more-popup-card is-ai-card" data-action="open-ai">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Ask Buttercup AI ✦</span><span style="color:#34d399;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Interactive AI advisor for pricing, timelines &amp; case studies</div>
+                </div>
+              </button>
+            </div>
+            <div class="more-popup-footer">
+              <span>Buttercup Advertising Studio · Ahmedabad, India</span>
+              <div class="more-popup-footer-links">
+                <a href="pages/case-studies/index.html">Case Studies →</a>
+                <a href="pages/pricing/index.html">Pricing →</a>
+                <a href="pages/contact/index.html">Contact →</a>
+              </div>
+            </div>
+          </div>
+        </li>
       </ul>
 
       <div class="ox-nav-actions">
@@ -1168,13 +1265,20 @@ a,
     </nav>
   </div>
 
-  <div class="ox-mobile-drawer" id="oxMobileDrawer">
+  <div class="ox-mobile-drawer" id="oxMobileDrawer" style="overflow-y:auto;">
     <a href="#top" data-ox-scroll-top>Home</a>
     <a href="pages/about/index.html">About</a>
     <a href="pages/industries/product-base/index.html">Industries</a>
     <a href="pages/services/brand-strategy/index.html">Services</a>
     <a href="pages/blogs/index.html">Blog</a>
-    <button type="button" class="ox-mobile-link" onclick="window.toggleButtercupMenu ? window.toggleButtercupMenu(event) : null">More</button>
+    <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
+    <a href="packaging-design-services-india.php">Packaging Design Services</a>
+    <a href="brochure-design-company-india.php">Brochure Design Company</a>
+    <a href="graphic-design-company-india.php">Graphic Design Company</a>
+    <a href="graphic-design-services-india.php">Graphic Design Services</a>
+    <a href="career.php">Careers</a>
+    <a href="sitemap.php">Sitemap</a>
+    <button type="button" class="ox-mobile-link" data-action="open-ai" style="color:#0b7a57;">Ask Buttercup AI ✦</button>
     <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">
       <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
     </a>
@@ -2596,7 +2700,7 @@ a,
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/CustomEase.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
-  <script src="js/newhome-top.js?v=1" defer></script>
+  <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/vendor/SplitText.min.js" defer></script>
   <script src="js/vendor/lenis.min.js" defer></script>
   <script src="js/vendor/swiper-bundle.min.js" defer></script>

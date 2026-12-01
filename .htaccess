@@ -10,7 +10,11 @@
   RewriteRule ^home/?$ / [R=301,L,NC]
   RewriteRule ^index\.php/?$ / [R=301,L,NC]
 
-  # 0b. Legacy PHP Website 301 Redirects (SEO Equity Preservation — never touches /api/*.php)
+  # 0a2. Serve real SEO/GEO PHP landing pages directly when the file exists on disk
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule \.php$ - [L]
+
+  # 0b. Legacy PHP Website 301 Redirects (SEO Equity Preservation — never touches existing .php files)
   RewriteRule ^sitemap\.php/?$ /sitemap.xml [R=301,L,NC]
   RewriteRule ^(career|careers|about|about-us|team|company|who-we-are)\.php/?$ /pages/about/ [R=301,L,NC]
   RewriteRule ^(contact|contact-us|inquiry|enquiry|quote)\.php/?$ /pages/contact/ [R=301,L,NC]

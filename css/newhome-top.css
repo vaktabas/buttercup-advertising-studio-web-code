@@ -328,7 +328,8 @@
   pointer-events: none !important;
 }
 
-html.mubien-modal-open .ox-nav-wrap {
+html.mubien-modal-open .ox-nav-wrap,
+html.em-modal-open .ox-nav-wrap {
   opacity: 0 !important;
   visibility: hidden !important;
   pointer-events: none !important;
@@ -414,12 +415,14 @@ html.mubien-modal-open .ox-nav-wrap {
 
 .ox-nav-links > li > a:hover,
 .ox-nav-links > li > button:hover,
-.ox-nav-links > li.is-open > a {
+.ox-nav-links > li.is-open > a,
+.ox-nav-links > li.is-open > button {
   color: #000000;
   background: rgba(0, 0, 0, 0.04);
 }
 
-.ox-nav-links > li > a .dropdown-chevron {
+.ox-nav-links > li > a .dropdown-chevron,
+.ox-nav-links > li > button .dropdown-chevron {
   display: inline-flex;
   align-items: center;
   margin-left: 2px;
@@ -428,12 +431,14 @@ html.mubien-modal-open .ox-nav-wrap {
 }
 
 .ox-nav-links > li:hover > a .dropdown-chevron,
-.ox-nav-links > li.is-open > a .dropdown-chevron {
+.ox-nav-links > li.is-open > a .dropdown-chevron,
+.ox-nav-links > li:hover > button .dropdown-chevron,
+.ox-nav-links > li.is-open > button .dropdown-chevron {
   transform: rotate(180deg);
   opacity: 1;
 }
 
-/* Mega Hover Popups (Industries & Services) inside #oxNavWrap */
+/* Mega Hover Popups (Industries, Services & More) inside #oxNavWrap */
 #oxNavWrap .industry-dropdown-popup {
   position: absolute !important;
   top: calc(100% + 12px) !important;
@@ -452,6 +457,153 @@ html.mubien-modal-open .ox-nav-wrap {
 #oxNavWrap .industry-dropdown-popup.services-popup {
   left: -180px !important;
   right: auto !important;
+}
+
+#oxNavWrap .industry-dropdown-popup.more-popup {
+  left: auto !important;
+  right: -110px !important;
+  width: 720px !important;
+  max-width: 92vw !important;
+  padding: 1.35rem 1.45rem !important;
+}
+
+#oxNavWrap .more-popup-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+#oxNavWrap .more-popup-badge {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+#oxNavWrap .more-popup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+#oxNavWrap .more-popup-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.72rem 0.82rem;
+  border-radius: 12px;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  text-align: left;
+  width: 100%;
+  cursor: pointer !important;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+#oxNavWrap .more-popup-card:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+}
+
+#oxNavWrap .more-popup-card__icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  flex-shrink: 0;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+#oxNavWrap .more-popup-card:hover .more-popup-card__icon {
+  background: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
+}
+
+#oxNavWrap .more-popup-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+#oxNavWrap .more-popup-card__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.25;
+  margin-bottom: 0.2rem;
+}
+
+#oxNavWrap .more-popup-card__desc {
+  font-size: 0.74rem;
+  line-height: 1.38;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+#oxNavWrap .more-popup-card.is-ai-card {
+  background: linear-gradient(135deg, rgba(11, 122, 87, 0.34) 0%, rgba(16, 185, 129, 0.2) 100%);
+  border: 1px solid rgba(52, 211, 153, 0.42);
+}
+
+#oxNavWrap .more-popup-card.is-ai-card:hover {
+  background: linear-gradient(135deg, rgba(11, 122, 87, 0.52) 0%, rgba(16, 185, 129, 0.34) 100%);
+  border-color: rgba(52, 211, 153, 0.78);
+}
+
+#oxNavWrap .more-popup-card.is-ai-card .more-popup-card__icon {
+  background: linear-gradient(135deg, #0b7a57 0%, #10b981 100%);
+  border-color: rgba(52, 211, 153, 0.5);
+  color: #ffffff;
+}
+
+#oxNavWrap .more-popup-card.is-ai-card .more-popup-card__desc {
+  color: rgba(209, 250, 229, 0.85);
+}
+
+#oxNavWrap .more-popup-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.52);
+}
+
+#oxNavWrap .more-popup-footer-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#oxNavWrap .more-popup-footer-links a {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.18s ease;
+}
+
+#oxNavWrap .more-popup-footer-links a:hover {
+  color: #34d399;
 }
 
 #oxNavWrap .industry-dropdown-popup::before {

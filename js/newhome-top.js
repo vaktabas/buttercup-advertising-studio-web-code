@@ -313,10 +313,36 @@
     // Smooth top scroll on Home / Logo click
     document.querySelectorAll("[data-ox-scroll-top]").forEach(function (link) {
       link.addEventListener("click", function (e) {
-        e.preventDefault();
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        if (window.location.pathname === "/" || window.location.pathname.endsWith("/index.html") || window.location.pathname === "") {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
       });
     });
+
+    // Dedicated click-to-toggle + Ask AI wiring for More Popup (.nav-more-wrapper)
+    var moreWrap = document.querySelector("#oxNavWrap .nav-more-wrapper");
+    var moreTrigger = document.getElementById("oxMoreTrigger");
+    if (moreWrap && moreTrigger) {
+      moreWrap.querySelectorAll("[data-action='open-ai']").forEach(function (aiBtn) {
+        aiBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          moreWrap.classList.remove("is-open");
+          moreTrigger.setAttribute("aria-expanded", "false");
+          if (typeof window.openButtercupAi === "function") {
+            window.openButtercupAi();
+          }
+        });
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && moreWrap.classList.contains("is-open")) {
+          moreWrap.classList.remove("is-open");
+          moreTrigger.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
 
     // GSAP ScrollTrigger: Why Choose Us sticky 360vh green (#0b7a57) -> black (#141414)
     if (window.gsap && window.ScrollTrigger) {
