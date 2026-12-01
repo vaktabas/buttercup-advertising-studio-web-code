@@ -385,15 +385,17 @@ html.mubien-modal-open .ox-nav-wrap {
   padding: 0;
 }
 
-.ox-nav-links li {
+.ox-nav-links > li {
   margin: 0;
   padding: 0;
+  position: relative;
 }
 
-.ox-nav-links a,
-.ox-nav-links button {
+.ox-nav-links > li > a,
+.ox-nav-links > li > button {
   display: inline-flex;
   align-items: center;
+  gap: 5px;
   height: 40px;
   padding: 0 20px;
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -410,19 +412,80 @@ html.mubien-modal-open .ox-nav-wrap {
   transition: color 0.2s ease, background 0.2s ease;
 }
 
-.ox-nav-links a:hover,
-.ox-nav-links button:hover {
+.ox-nav-links > li > a:hover,
+.ox-nav-links > li > button:hover,
+.ox-nav-links > li.is-open > a {
   color: #000000;
   background: rgba(0, 0, 0, 0.04);
 }
 
-.ox-nav-wrap.is-over-dark .ox-nav-links a,
-.ox-nav-wrap.is-over-dark .ox-nav-links button {
+.ox-nav-links > li > a .dropdown-chevron {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 2px;
+  opacity: 0.65;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.ox-nav-links > li:hover > a .dropdown-chevron,
+.ox-nav-links > li.is-open > a .dropdown-chevron {
+  transform: rotate(180deg);
+  opacity: 1;
+}
+
+/* Mega Hover Popups (Industries & Services) inside #oxNavWrap */
+#oxNavWrap .industry-dropdown-popup {
+  position: absolute !important;
+  top: calc(100% + 12px) !important;
+  left: -140px !important;
+  right: auto !important;
+  width: 660px !important;
+  max-width: 92vw !important;
+  display: block !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transform: translateY(10px) scale(0.98) !important;
+  z-index: 10010 !important;
+}
+
+#oxNavWrap .industry-dropdown-popup.services-popup {
+  left: -180px !important;
+  right: auto !important;
+}
+
+#oxNavWrap .industry-dropdown-popup::before {
+  top: -18px !important;
+  height: 18px !important;
+}
+
+#oxNavWrap .nav-dropdown-wrapper:hover .industry-dropdown-popup,
+#oxNavWrap .nav-dropdown-wrapper.is-open .industry-dropdown-popup {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  transform: translateY(0) scale(1) !important;
+}
+
+#oxNavWrap .subpopup-badge {
+  color: #34d399 !important;
+}
+
+#oxNavWrap .subpopup-link:hover .subpopup-dot {
+  background: #34d399 !important;
+}
+
+#oxNavWrap .subpopup-cta:hover {
+  color: #34d399 !important;
+}
+
+.ox-nav-wrap.is-over-dark .ox-nav-links > li > a,
+.ox-nav-wrap.is-over-dark .ox-nav-links > li > button {
   color: rgba(255, 255, 255, 0.85);
 }
 
-.ox-nav-wrap.is-over-dark .ox-nav-links a:hover,
-.ox-nav-wrap.is-over-dark .ox-nav-links button:hover {
+.ox-nav-wrap.is-over-dark .ox-nav-links > li > a:hover,
+.ox-nav-wrap.is-over-dark .ox-nav-links > li > button:hover {
   color: #ffffff;
   background: rgba(255, 255, 255, 0.1);
 }
@@ -749,6 +812,10 @@ html.mubien-modal-open .ox-nav-wrap {
   animation: oxHeroMarqueeScroll 46s linear infinite;
 }
 
+.ox-hero-marquee:hover .ox-hero-marquee__track {
+  animation-play-state: paused;
+}
+
 @keyframes oxHeroMarqueeScroll {
   0% { transform: translate3d(0, 0, 0); }
   100% { transform: translate3d(-50%, 0, 0); }
@@ -1061,8 +1128,8 @@ html.mubien-modal-open .ox-nav-wrap {
   .ox-nav-links {
     gap: 10px;
   }
-  .ox-nav-links a,
-  .ox-nav-links button {
+  .ox-nav-links > li > a,
+  .ox-nav-links > li > button {
     font-size: 15px;
     padding: 0 22px;
   }
