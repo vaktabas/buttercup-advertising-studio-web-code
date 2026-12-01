@@ -524,7 +524,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Branding Agency Ahmedabad</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Brand strategy, identity & local Ahmedabad studio</div>
+                  <div class="more-popup-card__desc">Brand strategy, identity &amp; local Ahmedabad studio</div>
                 </div>
               </a>
               <a href="packaging-design-services-india.php" class="more-popup-card">
@@ -533,7 +533,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Packaging Design Services</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">FMCG, 3D die-lines & shelf-dominance packaging</div>
+                  <div class="more-popup-card__desc">FMCG, 3D die-lines &amp; shelf-dominance packaging</div>
                 </div>
               </a>
               <a href="brochure-design-company-india.php" class="more-popup-card">
@@ -542,7 +542,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Brochure Design Company</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Corporate profiles, product catalogues & lookbooks</div>
+                  <div class="more-popup-card__desc">Corporate profiles, product catalogues &amp; lookbooks</div>
                 </div>
               </a>
               <a href="graphic-design-company-india.php" class="more-popup-card">
@@ -551,7 +551,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Graphic Design Company</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Dedicated full-service brand & print design company</div>
+                  <div class="more-popup-card__desc">Dedicated full-service brand &amp; print design company</div>
                 </div>
               </a>
               <a href="graphic-design-services-india.php" class="more-popup-card">
@@ -560,7 +560,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Graphic Design Services</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Brand collateral, pitch decks, print & digital ads</div>
+                  <div class="more-popup-card__desc">Brand collateral, pitch decks, print &amp; digital ads</div>
                 </div>
               </a>
               <a href="career.php" class="more-popup-card">
@@ -569,7 +569,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Careers at Buttercup</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Open branding, design & web roles in Ahmedabad</div>
+                  <div class="more-popup-card__desc">Studio culture &amp; future talent pool at Buttercup</div>
                 </div>
               </a>
               <a href="sitemap.php" class="more-popup-card">
@@ -583,9 +583,7 @@
               </a>
               <button type="button" class="more-popup-card is-ai-card" data-action="open-ai">
                 <div class="more-popup-card__icon">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path>
-                  </svg>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path></svg>
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Ask Buttercup AI ✦</span><span style="color:#34d399;font-size:.8rem;">↗</span></div>
@@ -616,20 +614,20 @@
     </nav>
   </div>
 
-  <div class="ox-mobile-drawer" id="oxMobileDrawer">
+  <div class="ox-mobile-drawer" id="oxMobileDrawer" style="overflow-y:auto;">
     <a href="index.html" data-ox-scroll-top>Home</a>
     <a href="pages/about/index.html">About</a>
     <a href="pages/industries/product-base/index.html">Industries</a>
     <a href="pages/services/brand-strategy/index.html">Services</a>
     <a href="pages/blogs/index.html">Blog</a>
-        <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
+    <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
     <a href="packaging-design-services-india.php">Packaging Design Services</a>
     <a href="brochure-design-company-india.php">Brochure Design Company</a>
     <a href="graphic-design-company-india.php">Graphic Design Company</a>
     <a href="graphic-design-services-india.php">Graphic Design Services</a>
-    <a href="career.php">Careers at Buttercup</a>
-    <a href="sitemap.php">HTML Sitemap</a>
-    <button type="button" class="ox-mobile-link" data-action="open-ai">Ask Buttercup AI ✦</button>
+    <a href="career.php">Careers</a>
+    <a href="sitemap.php">Sitemap</a>
+    <button type="button" class="ox-mobile-link" data-action="open-ai" style="color:#0b7a57;">Ask Buttercup AI ✦</button>
     <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">
       <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
     </a>

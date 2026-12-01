@@ -12,9 +12,9 @@
 
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Careers at Buttercup Advertising Studio | Design, Branding & Web Jobs in Ahmedabad</title>
-  <meta name="description" content="Join Buttercup Advertising Studio in Ahmedabad, Gujarat. Explore open careers for Brand Designers, Packaging Specialists, Copywriters, Social Media Strategists & Web Developers." />
-  <meta name="keywords" content="buttercup advertising studio careers, graphic design jobs ahmedabad, branding agency jobs gujarat, packaging designer job ahmedabad, copywriter job ahmedabad, web developer jobs ahmedabad" />
+  <title>Careers at Buttercup Advertising Studio | Studio Culture & Talent Pool</title>
+  <meta name="description" content="Explore careers and creative culture at Buttercup Advertising Studio. While there are no active job openings right now, talented designers, strategists, copywriters & developers can submit their portfolio for future roles." />
+  <meta name="keywords" content="buttercup advertising studio careers, careers at buttercup, graphic design careers ahmedabad, branding studio jobs gujarat, buttercup talent pool" />
   <link rel="canonical" href="https://buttercup.in/career.php" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Buttercup Advertising Studio" />
@@ -26,16 +26,16 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Buttercup Advertising Studio" />
-  <meta property="og:title" content="Careers at Buttercup Advertising Studio | Design, Branding & Web Jobs in Ahmedabad" />
-  <meta property="og:description" content="Join Buttercup Advertising Studio in Ahmedabad, Gujarat. Explore open careers for Brand Designers, Packaging Specialists, Copywriters, Social Media Strategists & Web Developers." />
+  <meta property="og:title" content="Careers at Buttercup Advertising Studio | Studio Culture & Talent Pool" />
+  <meta property="og:description" content="Explore careers and creative culture at Buttercup Advertising Studio. While there are no active job openings right now, talented designers, strategists, copywriters & developers can submit their portfolio for future roles." />
   <meta property="og:url" content="https://buttercup.in/career.php" />
   <meta property="og:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
   <meta property="og:locale" content="en_IN" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Careers at Buttercup Advertising Studio | Design, Branding & Web Jobs in Ahmedabad" />
-  <meta name="twitter:description" content="Join Buttercup Advertising Studio in Ahmedabad, Gujarat. Explore open careers for Brand Designers, Packaging Specialists, Copywriters, Social Media Strategists & Web Developers." />
+  <meta name="twitter:title" content="Careers at Buttercup Advertising Studio | Studio Culture & Talent Pool" />
+  <meta name="twitter:description" content="Explore careers and creative culture at Buttercup Advertising Studio. While there are no active job openings right now, talented designers, strategists, copywriters & developers can submit their portfolio for future roles." />
   <meta name="twitter:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
 
   <!-- Favicons -->
@@ -164,83 +164,13 @@
       ]
     },
     {
-      "@type": "JobPosting",
-      "title": "Senior Brand & Packaging Designer",
-      "description": "Lead end-to-end visual identity, logo systems, and 3D retail packaging design projects across FMCG, luxury, and enterprise sectors at Buttercup Advertising Studio in Ahmedabad.",
-      "datePosted": "2026-12-01",
-      "validThrough": "2027-06-01",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
+      "@type": "WebPage",
+      "@id": "https://buttercup.in/career.php#webpage",
+      "name": "Careers at Buttercup Advertising Studio",
+      "url": "https://buttercup.in/career.php",
+      "description": "Careers, studio culture, and future talent pool at Buttercup Advertising Studio.",
+      "isPartOf": {
         "@id": "https://buttercup.in/#organization"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Ahmedabad",
-          "addressRegion": "GJ",
-          "addressCountry": "IN"
-        }
-      }
-    },
-    {
-      "@type": "JobPosting",
-      "title": "Graphic Designer (Print, Brochures & Digital Campaigns)",
-      "description": "Design high-craft corporate brochures, catalogues, exhibition graphics, and performance ad creatives for leading Indian and international brands.",
-      "datePosted": "2026-12-01",
-      "validThrough": "2027-06-01",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@id": "https://buttercup.in/#organization"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Ahmedabad",
-          "addressRegion": "GJ",
-          "addressCountry": "IN"
-        }
-      }
-    },
-    {
-      "@type": "JobPosting",
-      "title": "Brand Copywriter & Content Strategist",
-      "description": "Craft brand stories, naming explorations, taglines, ad campaign concepts, brochure narratives, and high-converting web copy.",
-      "datePosted": "2026-12-01",
-      "validThrough": "2027-06-01",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@id": "https://buttercup.in/#organization"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Ahmedabad",
-          "addressRegion": "GJ",
-          "addressCountry": "IN"
-        }
-      }
-    },
-    {
-      "@type": "JobPosting",
-      "title": "Creative Frontend & Website Developer",
-      "description": "Build custom responsive brand websites, interactive GSAP/WebGL experiences, Shopify stores, and SEO/GEO-optimized digital platforms.",
-      "datePosted": "2026-12-01",
-      "validThrough": "2027-06-01",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@id": "https://buttercup.in/#organization"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Ahmedabad",
-          "addressRegion": "GJ",
-          "addressCountry": "IN"
-        }
       }
     },
     {
@@ -249,26 +179,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I apply for a design or branding job at Buttercup Advertising Studio?",
+          "name": "Are there any current job openings at Buttercup Advertising Studio?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Fill out the application form below with a link to your Behance, Dribbble, GitHub, or Google Drive portfolio, or email your resume and work samples directly to info@buttercup.in with the role title in the subject line."
+            "text": "Currently, there are no active job openings at Buttercup Advertising Studio. Our team is at full capacity right now, and we update this page immediately whenever a new role opens."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you accept applications from freshers and design interns in Ahmedabad?",
+          "name": "Can I still share my resume and portfolio for future opportunities at Buttercup?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! We run structured 3 to 6-month paid studio internships for graphic design, packaging design, copywriting, and web development students/freshers, with strong conversion to full-time roles."
+            "text": "Yes! We warmly welcome speculative portfolio submissions via the Talent Pool form below or at info@buttercup.in. Whenever we hire for branding, packaging, graphic design, copywriting, or web development, we reach out to our saved talent pool first."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the hiring process like?",
+          "name": "What qualities does Buttercup look for when hiring?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We review every portfolio personally within 5 business days, followed by a portfolio walkthrough conversation with our Creative Director and a short paid/scoped craft exercise (never free speculative client work)."
+            "text": "We look for original taste, strong visual or strategic fundamentals, curiosity across industries, and portfolio depth rather than just degrees or generic certificates."
           }
         }
       ]
@@ -625,7 +555,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Branding Agency Ahmedabad</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Brand strategy, identity & local Ahmedabad studio</div>
+                  <div class="more-popup-card__desc">Brand strategy, identity &amp; local Ahmedabad studio</div>
                 </div>
               </a>
               <a href="packaging-design-services-india.php" class="more-popup-card">
@@ -634,7 +564,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Packaging Design Services</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">FMCG, 3D die-lines & shelf-dominance packaging</div>
+                  <div class="more-popup-card__desc">FMCG, 3D die-lines &amp; shelf-dominance packaging</div>
                 </div>
               </a>
               <a href="brochure-design-company-india.php" class="more-popup-card">
@@ -643,7 +573,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Brochure Design Company</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Corporate profiles, product catalogues & lookbooks</div>
+                  <div class="more-popup-card__desc">Corporate profiles, product catalogues &amp; lookbooks</div>
                 </div>
               </a>
               <a href="graphic-design-company-india.php" class="more-popup-card">
@@ -652,7 +582,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Graphic Design Company</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Dedicated full-service brand & print design company</div>
+                  <div class="more-popup-card__desc">Dedicated full-service brand &amp; print design company</div>
                 </div>
               </a>
               <a href="graphic-design-services-india.php" class="more-popup-card">
@@ -661,7 +591,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Graphic Design Services</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Brand collateral, pitch decks, print & digital ads</div>
+                  <div class="more-popup-card__desc">Brand collateral, pitch decks, print &amp; digital ads</div>
                 </div>
               </a>
               <a href="career.php" class="more-popup-card">
@@ -670,7 +600,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Careers at Buttercup</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Open branding, design & web roles in Ahmedabad</div>
+                  <div class="more-popup-card__desc">Studio culture &amp; future talent pool at Buttercup</div>
                 </div>
               </a>
               <a href="sitemap.php" class="more-popup-card">
@@ -684,9 +614,7 @@
               </a>
               <button type="button" class="more-popup-card is-ai-card" data-action="open-ai">
                 <div class="more-popup-card__icon">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path>
-                  </svg>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path></svg>
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Ask Buttercup AI ✦</span><span style="color:#34d399;font-size:.8rem;">↗</span></div>
@@ -717,20 +645,20 @@
     </nav>
   </div>
 
-  <div class="ox-mobile-drawer" id="oxMobileDrawer">
+  <div class="ox-mobile-drawer" id="oxMobileDrawer" style="overflow-y:auto;">
     <a href="index.html" data-ox-scroll-top>Home</a>
     <a href="pages/about/index.html">About</a>
     <a href="pages/industries/product-base/index.html">Industries</a>
     <a href="pages/services/brand-strategy/index.html">Services</a>
     <a href="pages/blogs/index.html">Blog</a>
-        <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
+    <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
     <a href="packaging-design-services-india.php">Packaging Design Services</a>
     <a href="brochure-design-company-india.php">Brochure Design Company</a>
     <a href="graphic-design-company-india.php">Graphic Design Company</a>
     <a href="graphic-design-services-india.php">Graphic Design Services</a>
-    <a href="career.php">Careers at Buttercup</a>
-    <a href="sitemap.php">HTML Sitemap</a>
-    <button type="button" class="ox-mobile-link" data-action="open-ai">Ask Buttercup AI ✦</button>
+    <a href="career.php">Careers</a>
+    <a href="sitemap.php">Sitemap</a>
+    <button type="button" class="ox-mobile-link" data-action="open-ai" style="color:#0b7a57;">Ask Buttercup AI ✦</button>
     <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">
       <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
     </a>
@@ -747,11 +675,11 @@
           <span class="sep">/</span>
           <span>Careers</span>
         </nav>
-        <div><span class="seo-eyebrow">Join Our Studio · Ahmedabad, Gujarat</span></div>
+        <div><span class="seo-eyebrow">Careers · Buttercup Advertising Studio</span></div>
         <h1 class="seo-hero-title">Build <em>Iconic Brands</em> With People Who Care About Craft</h1>
         <p class="seo-hero-lead">At Buttercup Advertising Studio, human intelligence leads and AI assists. We are a tight-knit team of brand strategists, visual designers, packaging artisans, copywriters, and creative developers working directly with ambitious founders across India and worldwide.</p>
         <div class="seo-hero-actions">
-          <a href="#career-apply-form" class="seo-btn-primary">Apply Now <span>→</span></a>
+          <a href="#career-apply-form" class="seo-btn-primary">Join Talent Pool <span>→</span></a>
           <button type="button" class="seo-btn-secondary" data-action="open-ai">Ask Buttercup AI ✦</button>
           <a href="pages/case-studies/index.html" class="seo-btn-ghost">Explore Case Studies</a>
         </div>
@@ -759,12 +687,12 @@
         <!-- GEO Direct-Answer Summary Box -->
         <div class="seo-geo-summary" role="region" aria-label="Key Facts Summary">
           <div class="seo-geo-summary__label">✦ Quick Overview — Verified Studio Facts</div>
-          <p>Buttercup Advertising Studio hires talented branding, graphic design, packaging, copywriting, social media, and web development professionals in Ahmedabad, Gujarat. Team members collaborate directly with Founder & Creative Director Sneha Vakta Shah on 400+ client brand worlds across 30+ industries, combining mentorship, real portfolio ownership, and modern AI-assisted creative workflows.</p>
+          <p>Buttercup Advertising Studio is an independent branding, packaging, and creative advertising studio led by Founder & Creative Director Sneha Vakta Shah in Ahmedabad, Gujarat. While Buttercup currently has no active open job vacancies, exceptional brand designers, packaging specialists, copywriters, and web developers are welcome to submit their portfolios to our talent pool for upcoming studio opportunities.</p>
           <div class="seo-geo-facts">
-            <div class="seo-geo-fact"><strong>Studio Location</strong>Ahmedabad, Gujarat (On-Site & Hybrid Roles)</div>
+            <div class="seo-geo-fact"><strong>Current Hiring Status</strong>No active openings right now · Talent pool open</div>
             <div class="seo-geo-fact"><strong>Work Culture</strong>Direct Founder Mentorship · High Creative Ownership</div>
-            <div class="seo-geo-fact"><strong>Teams Hiring</strong>Brand & Packaging Design, Copy, Social Media & Web Dev</div>
-            <div class="seo-geo-fact"><strong>How to Apply</strong>Submit form below or email portfolio to info@buttercup.in</div>
+            <div class="seo-geo-fact"><strong>Disciplines We Hire For</strong>Brand & Packaging Design, Copy, Social Media & Web Dev</div>
+            <div class="seo-geo-fact"><strong>Future Applications</strong>Drop your portfolio below or email info@buttercup.in</div>
           </div>
         </div>
 
@@ -782,46 +710,23 @@
     <section class="seo-section seo-section--white">
       <div class="seo-container">
         <div class="seo-section-head">
-          <div class="seo-eyebrow">Open Positions · 2026</div>
-          <h2 class="seo-h2">Current <em>Career Opportunities</em> in Ahmedabad</h2>
-          <p class="seo-section-sub">We care far more about taste, curiosity, and portfolio depth than rigid degrees. Explore our active roles below.</p>
+          <div class="seo-eyebrow">Career Status · Buttercup</div>
+          <h2 class="seo-h2">Current <em>Career Opportunities</em> at Buttercup</h2>
+          <p class="seo-section-sub">We care deeply about craft, taste, and long-term creative growth — and we keep this page honestly updated whenever new roles open.</p>
         </div>
-        <div class="seo-grid-2">
-          <div class="seo-job-card">
-            <div class="seo-job-meta"><span class="seo-job-pill is-green">Full-Time</span><span class="seo-job-pill">Ahmedabad</span><span class="seo-job-pill">2–5 Years Exp.</span></div>
-            <h3 style="margin:0;font-size:21px;font-weight:600;">Senior Brand &amp; Packaging Designer</h3>
-            <p style="margin:0;font-size:14.5px;line-height:1.6;color:#4b5563;">Own brand identity systems, structural packaging die-lines, typography craft, and 3D mockups across FMCG, wellness, and luxury D2C brands. Mastery of Adobe Illustrator, Photoshop, and InDesign required.</p>
-            <div style="margin-top:8px;"><a href="#career-apply-form" class="seo-btn-ghost" style="padding:9px 18px;font-size:13.5px;">Apply for this role →</a></div>
-          </div>
-          <div class="seo-job-card">
-            <div class="seo-job-meta"><span class="seo-job-pill is-green">Full-Time</span><span class="seo-job-pill">Ahmedabad</span><span class="seo-job-pill">1–3 Years Exp.</span></div>
-            <h3 style="margin:0;font-size:21px;font-weight:600;">Visual &amp; Graphic Designer</h3>
-            <p style="margin:0;font-size:14.5px;line-height:1.6;color:#4b5563;">Craft sharp corporate brochures, catalogues, digital campaign visuals, pitch decks, and social media design systems with keen typographic and grid discipline.</p>
-            <div style="margin-top:8px;"><a href="#career-apply-form" class="seo-btn-ghost" style="padding:9px 18px;font-size:13.5px;">Apply for this role →</a></div>
-          </div>
-          <div class="seo-job-card">
-            <div class="seo-job-meta"><span class="seo-job-pill is-green">Full-Time</span><span class="seo-job-pill">Ahmedabad / Hybrid</span><span class="seo-job-pill">2–4 Years Exp.</span></div>
-            <h3 style="margin:0;font-size:21px;font-weight:600;">Brand Copywriter &amp; Strategist</h3>
-            <p style="margin:0;font-size:14.5px;line-height:1.6;color:#4b5563;">Write unforgettable brand names, taglines, positioning statements, campaign scripts, brochure narratives, and SEO-friendly editorial storytelling.</p>
-            <div style="margin-top:8px;"><a href="#career-apply-form" class="seo-btn-ghost" style="padding:9px 18px;font-size:13.5px;">Apply for this role →</a></div>
-          </div>
-          <div class="seo-job-card">
-            <div class="seo-job-meta"><span class="seo-job-pill is-green">Full-Time</span><span class="seo-job-pill">Ahmedabad / Hybrid</span><span class="seo-job-pill">1–4 Years Exp.</span></div>
-            <h3 style="margin:0;font-size:21px;font-weight:600;">Creative Frontend &amp; Web Developer</h3>
-            <p style="margin:0;font-size:14.5px;line-height:1.6;color:#4b5563;">Translate bespoke Figma designs into responsive, lightning-fast HTML/CSS/JS, Next.js, Shopify, and GSAP/Three.js interactive brand websites.</p>
-            <div style="margin-top:8px;"><a href="#career-apply-form" class="seo-btn-ghost" style="padding:9px 18px;font-size:13.5px;">Apply for this role →</a></div>
-          </div>
-          <div class="seo-job-card">
-            <div class="seo-job-meta"><span class="seo-job-pill is-green">Full-Time</span><span class="seo-job-pill">Ahmedabad</span><span class="seo-job-pill">1–3 Years Exp.</span></div>
-            <h3 style="margin:0;font-size:21px;font-weight:600;">Social Media &amp; Performance Strategist</h3>
-            <p style="margin:0;font-size:14.5px;line-height:1.6;color:#4b5563;">Direct monthly content calendars, Reels creative concepts, Meta/Google ad campaigns, and brand growth analytics across D2C and B2B retainers.</p>
-            <div style="margin-top:8px;"><a href="#career-apply-form" class="seo-btn-ghost" style="padding:9px 18px;font-size:13.5px;">Apply for this role →</a></div>
-          </div>
-          <div class="seo-job-card">
-            <div class="seo-job-meta"><span class="seo-job-pill is-green">Internship</span><span class="seo-job-pill">Ahmedabad</span><span class="seo-job-pill">3–6 Months · Paid</span></div>
-            <h3 style="margin:0;font-size:21px;font-weight:600;">Design &amp; Branding Studio Intern</h3>
-            <p style="margin:0;font-size:14.5px;line-height:1.6;color:#4b5563;">Work alongside senior designers on live national &amp; global client briefs — ideal for NID, Karnavati, GLS, or self-taught design graduates with strong craft fundamentals.</p>
-            <div style="margin-top:8px;"><a href="#career-apply-form" class="seo-btn-ghost" style="padding:9px 18px;font-size:13.5px;">Apply for Internship →</a></div>
+
+        <div class="seo-geo-summary" style="max-width: 920px; margin-bottom: 0;">
+          <div class="seo-geo-summary__label">● NO CURRENT OPENINGS RIGHT NOW</div>
+          <h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; color: #141414;">Our studio team is currently full — no active openings at the moment.</h3>
+          <p>
+            Thank you for your interest in joining <strong>Buttercup Advertising Studio</strong>! We do not have any open positions right now. However, we are always happy to discover passionate brand designers, packaging artists, copywriters, social media strategists, and creative web developers.
+          </p>
+          <p style="margin-bottom: 18px !important;">
+            Share your portfolio in our <strong>Talent Pool</strong> below — whenever a matching role opens at Buttercup, we review our talent pool first before posting publicly.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="#career-apply-form" class="seo-btn-primary" style="padding: 12px 24px; font-size: 14.5px;">Submit Portfolio for Future Roles →</a>
+            <a href="mailto:info@buttercup.in?subject=Portfolio%20for%20Future%20Opportunities%20-%20Buttercup" class="seo-btn-ghost" style="padding: 11px 20px; font-size: 14px;">Email info@buttercup.in</a>
           </div>
         </div>
       </div>
@@ -832,7 +737,7 @@
       <div class="seo-container">
         <div class="seo-section-head">
           <div class="seo-eyebrow" style="background:rgba(255,255,255,0.06);border-color:rgba(52,211,153,0.3);color:#34d399;">Life at Buttercup</div>
-          <h2 class="seo-h2">Why Creative People <em>Thrive Here</em></h2>
+          <h2 class="seo-h2">Why Creative People <em>Love Working at Buttercup</em></h2>
         </div>
         <div class="seo-process-grid">
           <div class="seo-process-step">
@@ -853,7 +758,7 @@
           <div class="seo-process-step">
             <span class="seo-step-num">STEP 04</span>
             <h3>Respect for Craft & Time</h3>
-            <p>Zero toxic agency politics — clear project sprints, creative credit, and rapid career progression.</p>
+            <p>Zero toxic agency politics — clear project sprints, creative credit, and meaningful growth.</p>
           </div>
         </div>
       </div>
@@ -869,16 +774,16 @@
         </div>
         <div class="seo-faq-list">
           <details class="seo-faq-item" open>
-            <summary>How do I apply for a design or branding job at Buttercup Advertising Studio?</summary>
-            <div class="seo-faq-answer">Fill out the application form below with a link to your Behance, Dribbble, GitHub, or Google Drive portfolio, or email your resume and work samples directly to info@buttercup.in with the role title in the subject line.</div>
+            <summary>Are there any current job openings at Buttercup Advertising Studio?</summary>
+            <div class="seo-faq-answer">Currently, there are no active job openings at Buttercup Advertising Studio. Our team is at full capacity right now, and we update this page immediately whenever a new role opens.</div>
           </details>
           <details class="seo-faq-item">
-            <summary>Do you accept applications from freshers and design interns in Ahmedabad?</summary>
-            <div class="seo-faq-answer">Yes! We run structured 3 to 6-month paid studio internships for graphic design, packaging design, copywriting, and web development students/freshers, with strong conversion to full-time roles.</div>
+            <summary>Can I still share my resume and portfolio for future opportunities at Buttercup?</summary>
+            <div class="seo-faq-answer">Yes! We warmly welcome speculative portfolio submissions via the Talent Pool form below or at info@buttercup.in. Whenever we hire for branding, packaging, graphic design, copywriting, or web development, we reach out to our saved talent pool first.</div>
           </details>
           <details class="seo-faq-item">
-            <summary>What is the hiring process like?</summary>
-            <div class="seo-faq-answer">We review every portfolio personally within 5 business days, followed by a portfolio walkthrough conversation with our Creative Director and a short paid/scoped craft exercise (never free speculative client work).</div>
+            <summary>What qualities does Buttercup look for when hiring?</summary>
+            <div class="seo-faq-answer">We look for original taste, strong visual or strategic fundamentals, curiosity across industries, and portfolio depth rather than just degrees or generic certificates.</div>
           </details>
         </div>
       </div>
@@ -888,14 +793,14 @@
     <section class="seo-section" id="career-apply-form">
       <div class="seo-container">
         <div class="seo-section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
-          <div class="seo-eyebrow">Apply Now</div>
-          <h2 class="seo-h2">Send Us Your <em>Portfolio</em></h2>
-          <p class="seo-section-sub">Don’t see your exact title listed? Pitch us your superpower anyway — we always make room for rare talent.</p>
+          <div class="seo-eyebrow">Future Talent Pool</div>
+          <h2 class="seo-h2">Drop Your Portfolio for <em>Future Roles</em></h2>
+          <p class="seo-section-sub">No active openings today — leave your portfolio with us so we can reach out first when a matching role opens at Buttercup.</p>
         </div>
         <div class="seo-form-card">
           <form action="https://api.web3forms.com/submit" method="POST" class="seo-form-grid">
             <input type="hidden" name="access_key" value="ba5be8bf-4ec9-4044-83fa-e29e82e12a4d" />
-            <input type="hidden" name="_subject" value="Career Application — Buttercup Advertising Studio" />
+            <input type="hidden" name="_subject" value="Future Talent Pool Submission — Buttercup Advertising Studio" />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="text" name="_honey" style="display:none" />
@@ -912,15 +817,14 @@
               <input id="candPhone" name="Phone" type="tel" required placeholder="+91 98250 00000" />
             </div>
             <div class="seo-field">
-              <label for="candRole">Role Applying For *</label>
-              <select id="candRole" name="Role" required>
-                <option value="Senior Brand & Packaging Designer">Senior Brand &amp; Packaging Designer</option>
-                <option value="Visual & Graphic Designer">Visual &amp; Graphic Designer</option>
-                <option value="Brand Copywriter & Strategist">Brand Copywriter &amp; Strategist</option>
-                <option value="Creative Frontend & Web Developer">Creative Frontend &amp; Web Developer</option>
-                <option value="Social Media & Performance Strategist">Social Media &amp; Performance Strategist</option>
-                <option value="Design & Branding Studio Intern">Design &amp; Branding Studio Intern</option>
-                <option value="General / Open Application">Other / Open Application</option>
+              <label for="candRole">Area of Craft / Interest *</label>
+              <select id="candRole" name="Area of Interest" required>
+                <option value="Brand & Packaging Design">Brand &amp; Packaging Design</option>
+                <option value="Visual & Graphic Design">Visual &amp; Graphic Design</option>
+                <option value="Brand Copywriting & Strategy">Brand Copywriting &amp; Strategy</option>
+                <option value="Website Design & Development">Website Design &amp; Development</option>
+                <option value="Social Media & Campaigns">Social Media &amp; Campaigns</option>
+                <option value="Studio Internship">Studio Internship</option>
               </select>
             </div>
             <div class="seo-field is-full">
@@ -928,11 +832,11 @@
               <input id="candPortfolio" name="Portfolio URL" type="url" required placeholder="https://behance.net/yourname or Google Drive link" />
             </div>
             <div class="seo-field is-full">
-              <label for="candNote">Why Buttercup &amp; Your Favorite Project *</label>
-              <textarea id="candNote" name="Cover Note" required placeholder="Tell us about a piece of work you’re proud of and what excites you about joining our team..."></textarea>
+              <label for="candNote">Tell Us About Your Work *</label>
+              <textarea id="candNote" name="Note" required placeholder="Share a link or short note about your favorite projects so we remember you when a role opens..."></textarea>
             </div>
             <div class="seo-field is-full">
-              <button type="submit" class="seo-submit-btn">Submit Career Application →</button>
+              <button type="submit" class="seo-submit-btn">Join Buttercup Talent Pool →</button>
             </div>
           </form>
         </div>
