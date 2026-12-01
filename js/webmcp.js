@@ -38,7 +38,7 @@
             properties: {
               service: {
                 type: "string",
-                enum: ["brand-strategy", "visual-identity", "marketing-communication", "all"],
+                enum: ["brand-strategy", "visual-identity", "marketing-communication", "web-development", "all"],
                 description: "Service category"
               }
             }
@@ -52,7 +52,8 @@
               packages: [
                 { name: "Brand Strategy", startingPrice: "₹49,999", url: "https://buttercup.in/pages/services/brand-strategy/" },
                 { name: "Visual Identity", startingPrice: "₹74,999", url: "https://buttercup.in/pages/services/visual-identity/" },
-                { name: "Brand Communication", startingPrice: "₹99,999", url: "https://buttercup.in/pages/services/marketing-communication/" }
+                { name: "Brand Communication", startingPrice: "₹99,999", url: "https://buttercup.in/pages/services/marketing-communication/" },
+                { name: "Website Development", startingPrice: "₹69,999", url: "https://buttercup.in/pages/services/web-development/" }
               ]
             };
           }

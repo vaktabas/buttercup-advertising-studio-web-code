@@ -1380,22 +1380,40 @@ html body .navbar .nav-dropdown-wrapper:hover .underline svg path {
   display: block !important
 }
 
+.services-popup:has([data-category="web-development"]:hover) #subpopup-web-development,
+.services-popup:has(#subpopup-web-development:hover) #subpopup-web-development,
+.services-subpopup.show-webdev #subpopup-web-development {
+  display: block !important
+}
+
 .services-popup:has([data-category="brand-strategy"]:hover) #subpopup-visual-identity,
 .services-popup:has([data-category="brand-strategy"]:hover) #subpopup-marketing-comm,
+.services-popup:has([data-category="brand-strategy"]:hover) #subpopup-web-development,
 .services-popup:has(#subpopup-brand-strategy:hover) #subpopup-visual-identity,
 .services-popup:has(#subpopup-brand-strategy:hover) #subpopup-marketing-comm,
+.services-popup:has(#subpopup-brand-strategy:hover) #subpopup-web-development,
 .services-popup:has([data-category="visual-identity"]:hover) #subpopup-brand-strategy,
 .services-popup:has([data-category="visual-identity"]:hover) #subpopup-marketing-comm,
+.services-popup:has([data-category="visual-identity"]:hover) #subpopup-web-development,
 .services-popup:has(#subpopup-visual-identity:hover) #subpopup-brand-strategy,
 .services-popup:has(#subpopup-visual-identity:hover) #subpopup-marketing-comm,
+.services-popup:has(#subpopup-visual-identity:hover) #subpopup-web-development,
 .services-popup:has([data-category="marketing-comm"]:hover) #subpopup-brand-strategy,
 .services-popup:has([data-category="marketing-comm"]:hover) #subpopup-visual-identity,
+.services-popup:has([data-category="marketing-comm"]:hover) #subpopup-web-development,
 .services-popup:has(#subpopup-marketing-comm:hover) #subpopup-brand-strategy,
-.services-popup:has(#subpopup-marketing-comm:hover) #subpopup-visual-identity {
+.services-popup:has(#subpopup-marketing-comm:hover) #subpopup-visual-identity,
+.services-popup:has(#subpopup-marketing-comm:hover) #subpopup-web-development,
+.services-popup:has([data-category="web-development"]:hover) #subpopup-brand-strategy,
+.services-popup:has([data-category="web-development"]:hover) #subpopup-visual-identity,
+.services-popup:has([data-category="web-development"]:hover) #subpopup-marketing-comm,
+.services-popup:has(#subpopup-web-development:hover) #subpopup-brand-strategy,
+.services-popup:has(#subpopup-web-development:hover) #subpopup-visual-identity,
+.services-popup:has(#subpopup-web-development:hover) #subpopup-marketing-comm {
   display: none !important
 }
 
-.services-popup:has(.services-subpopup:hover):not(:has([data-category="visual-identity"]:hover)):not(:has([data-category="marketing-comm"]:hover)):not(:has(#subpopup-visual-identity:hover)):not(:has(#subpopup-marketing-comm:hover)) #subpopup-brand-strategy {
+.services-popup:has(.services-subpopup:hover):not(:has([data-category="visual-identity"]:hover)):not(:has([data-category="marketing-comm"]:hover)):not(:has([data-category="web-development"]:hover)):not(:has(#subpopup-visual-identity:hover)):not(:has(#subpopup-marketing-comm:hover)):not(:has(#subpopup-web-development:hover)) #subpopup-brand-strategy {
   display: block
 }
 
@@ -1404,7 +1422,9 @@ html body .navbar .nav-dropdown-wrapper:hover .underline svg path {
 .services-popup:has([data-category="visual-identity"]:hover) [data-category="visual-identity"],
 .services-popup:has(#subpopup-visual-identity:hover) [data-category="visual-identity"],
 .services-popup:has([data-category="marketing-comm"]:hover) [data-category="marketing-comm"],
-.services-popup:has(#subpopup-marketing-comm:hover) [data-category="marketing-comm"] {
+.services-popup:has(#subpopup-marketing-comm:hover) [data-category="marketing-comm"],
+.services-popup:has([data-category="web-development"]:hover) [data-category="web-development"],
+.services-popup:has(#subpopup-web-development:hover) [data-category="web-development"] {
   background: rgba(255, 255, 255, 0.12) !important;
   border-color: rgba(255, 255, 255, 0.22) !important
 }
@@ -1414,7 +1434,9 @@ html body .navbar .nav-dropdown-wrapper:hover .underline svg path {
 .services-popup:has([data-category="visual-identity"]:hover) [data-category="visual-identity"] .industry-cat-icon,
 .services-popup:has(#subpopup-visual-identity:hover) [data-category="visual-identity"] .industry-cat-icon,
 .services-popup:has([data-category="marketing-comm"]:hover) [data-category="marketing-comm"] .industry-cat-icon,
-.services-popup:has(#subpopup-marketing-comm:hover) [data-category="marketing-comm"] .industry-cat-icon {
+.services-popup:has(#subpopup-marketing-comm:hover) [data-category="marketing-comm"] .industry-cat-icon,
+.services-popup:has([data-category="web-development"]:hover) [data-category="web-development"] .industry-cat-icon,
+.services-popup:has(#subpopup-web-development:hover) [data-category="web-development"] .industry-cat-icon {
   background: #ffffff !important;
   color: #111111 !important
 }
@@ -1424,14 +1446,16 @@ html body .navbar .nav-dropdown-wrapper:hover .underline svg path {
 .services-popup:has([data-category="visual-identity"]:hover) [data-category="visual-identity"] .cat-arrow,
 .services-popup:has(#subpopup-visual-identity:hover) [data-category="visual-identity"] .cat-arrow,
 .services-popup:has([data-category="marketing-comm"]:hover) [data-category="marketing-comm"] .cat-arrow,
-.services-popup:has(#subpopup-marketing-comm:hover) [data-category="marketing-comm"] .cat-arrow {
+.services-popup:has(#subpopup-marketing-comm:hover) [data-category="marketing-comm"] .cat-arrow,
+.services-popup:has([data-category="web-development"]:hover) [data-category="web-development"] .cat-arrow,
+.services-popup:has(#subpopup-web-development:hover) [data-category="web-development"] .cat-arrow {
   opacity: 1 !important;
   transform: translate(3px, -3px) !important
 }
 
 .services-popup .industry-cat-card {
-  padding: 0.62rem 0.8rem;
-  gap: 0.75rem
+  padding: 0.52rem 0.78rem;
+  gap: 0.72rem
 }
 
 .services-popup .industry-cat-title {

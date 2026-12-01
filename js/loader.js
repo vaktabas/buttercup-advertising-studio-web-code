@@ -205,6 +205,7 @@
       fullHref.includes('brand-strategy') ||
       fullHref.includes('visual-identity') ||
       fullHref.includes('marketing-communication') ||
+      fullHref.includes('web-development') ||
       fullHref.includes('services.html') ||
       fullHref.includes('#services')
     ) {

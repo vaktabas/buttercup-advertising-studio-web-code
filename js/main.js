@@ -713,7 +713,8 @@ document.addEventListener("DOMContentLoaded", () => {
         (card.innerText.includes("Product") ? "product" :
           card.innerText.includes("Strategy") ? "brand-strategy" :
             card.innerText.includes("Visual") ? "visual-identity" :
-              card.innerText.includes("Marketing") ? "marketing-comm" : "service");
+              card.innerText.includes("Marketing") ? "marketing-comm" :
+                card.innerText.includes("Website") ? "web-development" : "service");
 
       const handleEnter = () => {
         clearTimeout(subTimer);
