@@ -776,7 +776,7 @@
     <section class="bcp-band bcp-band--white">
       <div class="bcp-wrap">
         <div style="max-width:740px;margin-bottom:52px;">
-          <div class="bcp-kicker">Plain-English Guide for Founders</div>
+          <div class="bcp-kicker">Founder's Strategy Guide</div>
           <h2 class="bcp-h2">How Strong Branding Turns an Ahmedabad Business Into a <em>Category Leader</em></h2>
           <p class="bcp-lead" style="margin-bottom:0 !important;">Many businesses think branding only means making a logo. In reality, branding is the complete trust architecture that makes customers choose you over cheaper competitors.</p>
         </div>
