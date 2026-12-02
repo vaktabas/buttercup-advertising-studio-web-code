@@ -38,7 +38,7 @@
   <link rel="stylesheet" href="css/site.css?v=39" />
   <link rel="stylesheet" href="css/extra.css?v=252" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
-  <link rel="stylesheet" href="css/newhome-top.css?v=10" />
+  <link rel="stylesheet" href="css/newhome-top.css?v=11" />
   <link rel="stylesheet" href="css/locomotive-scroll.css?v=1" />
   <link rel="stylesheet" href="css/seo-pages.css?v=4" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
@@ -538,7 +538,7 @@
           <div class="industry-dropdown-popup more-popup" id="oxMorePopup">
             <div class="more-popup-top">
               <span class="industry-popup-tag">EXPLORE MORE PAGES</span>
-              <span class="more-popup-badge">10 SOLUTIONS · WORK · AI</span>
+              <span class="more-popup-badge">9 PAGES · WORK · AI</span>
             </div>
             <div class="more-popup-grid">
               <a href="branding-agency-ahmedabad.php" class="more-popup-card">
@@ -622,15 +622,6 @@
                   <div class="more-popup-card__desc">Studio culture &amp; future talent pool at Buttercup</div>
                 </div>
               </a>
-              <a href="sitemap.php" class="more-popup-card">
-                <div class="more-popup-card__icon">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
-                </div>
-                <div class="more-popup-card__body">
-                  <div class="more-popup-card__title"><span>Sitemap</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Complete categorized directory of buttercup.in pages</div>
-                </div>
-              </a>
               <a href="pages/case-studies/index.html" class="more-popup-card">
                 <div class="more-popup-card__icon">
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
@@ -687,7 +678,6 @@
     <a href="graphic-design-company-india.php">Graphic Design Company India</a>
     <a href="graphic-design-services-india.php">Graphic Design Services India</a>
     <a href="career.php">Career</a>
-    <a href="sitemap.php">Sitemap</a>
     <a href="pages/case-studies/index.html">Case Studies</a>
     <button type="button" class="ox-mobile-link" data-action="open-ai" style="color:#0b7a57;">Ask Buttercup AI ✦</button>
     <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">

@@ -566,8 +566,15 @@ html.em-modal-open .ox-nav-wrap {
 }
 
 #oxNavWrap .more-popup-card.is-ai-card {
+  grid-column: span 2;
   background: linear-gradient(135deg, rgba(11, 122, 87, 0.34) 0%, rgba(16, 185, 129, 0.2) 100%);
   border: 1px solid rgba(52, 211, 153, 0.42);
+}
+
+@media (max-width: 1020px) {
+  #oxNavWrap .more-popup-card.is-ai-card {
+    grid-column: auto;
+  }
 }
 
 #oxNavWrap .more-popup-card.is-ai-card:hover {
