@@ -3932,8 +3932,8 @@ body.cs-modal-active .project-cursor-wrp {
 
 .rwl-nav-cols {
   display: grid;
-  grid-template-columns: repeat(4, minmax(120px, auto));
-  gap: clamp(22px, 3vw, 52px);
+  grid-template-columns: repeat(3, minmax(130px, auto));
+  gap: clamp(32px, 4.2vw, 76px);
   align-items: start
 }
 
