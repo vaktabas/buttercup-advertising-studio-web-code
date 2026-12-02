@@ -49,7 +49,7 @@
   <link rel="stylesheet" href="css/site.css?v=39" />
   <link rel="stylesheet" href="css/extra.css?v=250" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
-  <link rel="stylesheet" href="css/newhome-top.css?v=8" />
+  <link rel="stylesheet" href="css/newhome-top.css?v=9" />
   <link rel="stylesheet" href="css/seo-pages.css?v=1" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />

@@ -919,7 +919,8 @@ html.em-modal-open .ox-nav-wrap {
   font-size: clamp(66px, 6.4vw, 130px) !important;
   font-weight: 400 !important;
   line-height: 1.04 !important;
-  letter-spacing: -0.042em !important;
+  letter-spacing: -0.024em !important;
+  word-spacing: 0.14em !important;
   text-transform: none !important;
   color: #141414 !important;
   margin: 0 !important;
@@ -932,6 +933,7 @@ html.em-modal-open .ox-nav-wrap {
   color: #0b7a57 !important;
   background: rgba(11, 122, 87, 0.09);
   font-family: "Fraunces", Georgia, serif !important;
+  word-spacing: 0.14em !important;
   text-transform: none !important;
 }
 
@@ -956,16 +958,14 @@ html.em-modal-open .ox-nav-wrap {
   mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
 }
 
-.ox-hero-marquee__track {
+.ox-hero-marquee__track,
+.ox-hero-marquee:hover .ox-hero-marquee__track {
   display: flex;
   align-items: center;
   width: max-content;
   will-change: transform;
   animation: oxHeroMarqueeScroll 46s linear infinite;
-}
-
-.ox-hero-marquee:hover .ox-hero-marquee__track {
-  animation-play-state: paused;
+  animation-play-state: running !important;
 }
 
 @keyframes oxHeroMarqueeScroll {
@@ -1001,7 +1001,8 @@ html.em-modal-open .ox-nav-wrap {
   font-size: clamp(54px, 5.6vw, 114px) !important;
   font-weight: 400 !important;
   line-height: 1.3 !important;
-  letter-spacing: -0.042em !important;
+  letter-spacing: -0.024em !important;
+  word-spacing: 0.14em !important;
   text-transform: none !important;
   color: #141414 !important;
   transition: color 0.25s ease;
