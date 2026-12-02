@@ -1,20 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B0TJGH67H7"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-B0TJGH67H7');
-  </script>
-
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B0TJGH67H7');</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Graphic Design Company in India | Creative Brand & Print Studio — Buttercup</title>
-  <meta name="description" content="Buttercup Advertising Studio is a top graphic design company in India delivering strategic brand identities, corporate collateral, exhibition graphics, packaging & monthly design retainers." />
-  <meta name="keywords" content="graphic design company india, best graphic design company in india, creative graphic design agency india, corporate graphic design company ahmedabad, graphic design studio india" />
+  <title>Graphic Design Company in India | Dedicated Agency Partner — Buttercup Studio</title>
+  <meta name="description" content="Full-service graphic design company in India &amp; Ahmedabad. Dedicated creative retainers, corporate brand systems, packaging, exhibition graphics &amp; marketing collateral for scaling businesses." />
+  <meta name="keywords" content="graphic design company india, best graphic design company in ahmedabad, creative design agency india, corporate graphic design studio, design retainer agency india" />
   <link rel="canonical" href="https://buttercup.in/graphic-design-company-india.php" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Buttercup Advertising Studio" />
@@ -23,38 +16,33 @@
   <meta name="geo.position" content="23.022505;72.571362" />
   <meta name="ICBM" content="23.022505, 72.571362" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Buttercup Advertising Studio" />
-  <meta property="og:title" content="Graphic Design Company in India | Creative Brand & Print Studio — Buttercup" />
-  <meta property="og:description" content="Buttercup Advertising Studio is a top graphic design company in India delivering strategic brand identities, corporate collateral, exhibition graphics, packaging & monthly design retainers." />
+  <meta property="og:title" content="Graphic Design Company in India | Dedicated Agency Partner — Buttercup Studio" />
+  <meta property="og:description" content="Full-service graphic design company in India &amp; Ahmedabad. Dedicated creative retainers, corporate brand systems, packaging, exhibition graphics &amp; marketing collateral for scaling businesses." />
   <meta property="og:url" content="https://buttercup.in/graphic-design-company-india.php" />
   <meta property="og:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
   <meta property="og:locale" content="en_IN" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Graphic Design Company in India | Creative Brand & Print Studio — Buttercup" />
-  <meta name="twitter:description" content="Buttercup Advertising Studio is a top graphic design company in India delivering strategic brand identities, corporate collateral, exhibition graphics, packaging & monthly design retainers." />
+  <meta name="twitter:title" content="Graphic Design Company in India | Dedicated Agency Partner — Buttercup Studio" />
+  <meta name="twitter:description" content="Full-service graphic design company in India &amp; Ahmedabad. Dedicated creative retainers, corporate brand systems, packaging, exhibition graphics &amp; marketing collateral for scaling businesses." />
   <meta name="twitter:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
 
-  <!-- Favicons -->
   <link rel="icon" type="image/x-icon" href="https://buttercup.in/favicon.ico?v=202611" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://buttercup.in/apple-touch-icon.png?v=202611" />
 
-  <!-- Fonts & Core Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" />
   <link rel="stylesheet" href="css/site.css?v=39" />
-  <link rel="stylesheet" href="css/extra.css?v=250" />
+  <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=1" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
-  <!-- Structured Data (SEO + GEO Knowledge Graph) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -118,14 +106,6 @@
           "name": "Bengaluru"
         },
         {
-          "@type": "City",
-          "name": "Pune"
-        },
-        {
-          "@type": "City",
-          "name": "Hyderabad"
-        },
-        {
           "@type": "Country",
           "name": "India"
         },
@@ -144,7 +124,7 @@
       ],
       "sameAs": [
         "https://www.instagram.com/buttercupadvertisingstudio/",
-        "https://www.linkedin.com/company/buttercup-advertising-studio/?originalSubdomain=in"
+        "https://www.linkedin.com/company/buttercup-advertising-studio/"
       ]
     },
     {
@@ -160,23 +140,21 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Graphic Design Company India",
+          "name": "Graphic Design Company",
           "item": "https://buttercup.in/graphic-design-company-india.php"
         }
       ]
     },
     {
-      "@type": "Service",
-      "@id": "https://buttercup.in/graphic-design-company-india.php#service",
-      "name": "Graphic Design Company in India",
-      "serviceType": "Corporate Graphic Design, Brand Visual Systems & Creative Retainers",
+      "@type": "ProfessionalService",
+      "@id": "https://buttercup.in/graphic-design-company-india.php#primary",
+      "name": "Graphic Design Company in India — Brand Systems, Print & Retainers",
+      "description": "Full-service graphic design company in India & Ahmedabad. Dedicated creative retainers, corporate brand systems, packaging, exhibition graphics & marketing collateral for scaling businesses.",
+      "url": "https://buttercup.in/graphic-design-company-india.php",
       "provider": {
         "@id": "https://buttercup.in/#organization"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      }
+      "serviceType": "Graphic Design Company"
     },
     {
       "@type": "FAQPage",
@@ -184,34 +162,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What makes Buttercup Advertising Studio different from other graphic design companies in India?",
+          "name": "How is hiring Buttercup as a Graphic Design Company better than managing multiple freelancers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every design at Buttercup begins with brand strategy and commercial clarity — never generic templates. You work directly with our senior creative leadership (led by Founder Sneha Vakta Shah), receiving original vector artwork, print-engineering accuracy, and cross-channel brand consistency."
+            "text": "Instead of coordinating separate logo freelancers, print designers, and social media editors who drift off-brand, you get a cohesive studio team led by a Senior Creative Director enforcing one strict visual standard across everything."
           }
         },
         {
           "@type": "Question",
-          "name": "Do we get full ownership and editable source files after project completion?",
+          "name": "Do you offer ongoing monthly graphic design retainers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, 100%. Upon project completion, clients receive full commercial copyright along with organized editable source files (Adobe Illustrator .AI, EPS, SVG, InDesign/Figma) and press-ready PDF/X-4 & digital PNG/WebP assets."
+            "text": "Yes. High-growth consumer and B2B companies partner with us on monthly retainers covering campaign banners, dealer kits, packaging line extensions, pitch decks, and exhibition booths."
           }
         },
         {
           "@type": "Question",
-          "name": "Can we hire Buttercup on a monthly graphic design retainer?",
+          "name": "Can our in-house team edit templates after handover?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Many Indian and global brands partner with us on monthly creative retainers covering social media graphics, paid performance ad creatives, sales presentations, brochures, and seasonal campaign rollouts."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you work with international clients outside India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — we actively work with businesses in the USA, UK, UAE, Canada, and Singapore with clear milestone schedules and seamless remote collaboration."
+            "text": "Yes. Beyond Adobe Illustrator/InDesign/Photoshop master files, we can supply locked editable Figma or Canva brand templates for routine internal social/sales updates."
           }
         }
       ]
@@ -220,7 +190,7 @@
 }
   </script>
 </head>
-<body class="seo-page-body" data-page="graphic-design-company-india">
+<body class="bcp-page-body" data-page="graphic-design-company-india">
   <div class="ox-nav-wrap at-top" id="oxNavWrap">
     <nav class="ox-nav" aria-label="Main Navigation">
       <a href="index.html" class="ox-brand" data-ox-scroll-top aria-label="Buttercup Advertising Studio">
@@ -677,252 +647,215 @@
     </a>
   </div>
 
-  
-
-  <main id="seoPageRoot">
-    <!-- Hero -->
-    <section class="seo-hero">
-      <div class="seo-container">
-        <nav class="seo-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span class="sep">/</span>
-          <span>Graphic Design Company India</span>
-        </nav>
-        <div><span class="seo-eyebrow">Full-Service Creative Company · India</span></div>
-        <h1 class="seo-hero-title">A Strategic <em>Graphic Design</em> Company in India</h1>
-        <p class="seo-hero-lead">Good design looks pretty. Strategic graphic design builds category authority, speeds up sales cycles, and creates unmistakable consistency across every print, retail, and digital touchpoint your customers encounter.</p>
-        <div class="seo-hero-actions">
-          <a href="#quote-form" class="seo-btn-primary">Request a Free Quote <span>→</span></a>
-          <button type="button" class="seo-btn-secondary" data-action="open-ai">Ask Buttercup AI ✦</button>
-          <a href="pages/case-studies/index.html" class="seo-btn-ghost">Explore Case Studies</a>
-        </div>
-
-        <!-- GEO Direct-Answer Summary Box -->
-        <div class="seo-geo-summary" role="region" aria-label="Key Facts Summary">
-          <div class="seo-geo-summary__label">✦ Quick Overview — Verified Studio Facts</div>
-          <p>Buttercup Advertising Studio is an established graphic design company in India operating from Ahmedabad, Gujarat, with 400+ completed brand and visual communication projects. Businesses partner with Buttercup as either a dedicated project design company or an ongoing monthly creative retainer partner covering corporate identity, print collateral, exhibition booths, packaging, and digital marketing visuals.</p>
-          <div class="seo-geo-facts">
-            <div class="seo-geo-fact"><strong>Engagement Models</strong>Fixed-Scope Project Sprints & Monthly Creative Retainers</div>
-            <div class="seo-geo-fact"><strong>Quality Standard</strong>100% Original Vector Systems · Zero Generic Stock Templates</div>
-            <div class="seo-geo-fact"><strong>Sector Experience</strong>30+ B2B Service Industries & 50+ Product Categories</div>
-            <div class="seo-geo-fact"><strong>Client Retention</strong>95% Happy Clients with Multi-Year Brand Partnerships</div>
+  <main id="bcpMain">
+    <section class="bcp-bento-hero">
+        <div class="bcp-wrap bcp-hero-split__grid">
+          <div>
+            <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Graphic Design Company India</span></nav>
+            <div class="bcp-kicker">Full-Service Creative Studio · Est. Ahmedabad</div>
+            <h1 class="bcp-h1">A <em>Graphic Design Company</em> Built as Your Long-Term Visual Department</h1>
+            <p class="bcp-lead">
+              Consistency compounds trust. Buttercup Advertising Studio replaces fragmented freelance workflows with one strategic design partner handling your corporate identity, packaging extensions, trade show walls, investor decks, and daily digital creative velocity across India.
+            </p>
+            <div class="bcp-btn-row">
+              <a href="#engagement-models" class="bcp-btn-emerald">See Retainer &amp; Project Models ↓</a>
+              <a href="#quote-form" class="bcp-btn-dark">Request Studio Proposal</a>
+            </div>
+          </div>
+          <div class="bcp-bento-mosaic">
+            <div class="bcp-bento-photo"><img src="images/blogs/blog-3.jpg" alt="Corporate Brand Identity System" /><span>Brand Systems</span></div>
+            <div class="bcp-bento-photo"><img src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="FMCG Packaging Architecture" /><span>FMCG Packaging</span></div>
+            <div class="bcp-bento-photo"><img src="images/case-studies/spont/Spont-1.jpg" alt="Brand Collateral & Stationery" /><span>Print &amp; Collateral</span></div>
+            <div class="bcp-bento-photo"><img src="images/case-studies/sunflex/Sunflex-3.jpg" alt="Product Catalogue & Exhibition Graphics" /><span>Trade &amp; Catalogues</span></div>
           </div>
         </div>
+      </section>
 
-        <!-- Studio Proof Strip -->
-        <div class="seo-stats-bar">
-          <div class="seo-stat-item"><span class="seo-stat-num">400+</span><span class="seo-stat-label">Projects Completed</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">30+</span><span class="seo-stat-label">Service Industries</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">50+</span><span class="seo-stat-label">Product Categories</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">95%</span><span class="seo-stat-label">Happy Clients</span></div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Why Partner With a Dedicated Company</div>
-          <h2 class="seo-h2">Built for Growing Brands &amp; <em>Enterprise Teams</em></h2>
-          <p class="seo-section-sub">Unlike solo freelancers who disappear mid-launch, a structured graphic design company gives you art direction, print production mastery, copy alignment, and dependable turnaround under one roof.</p>
-        </div>
-        <div class="seo-grid-3">
-          <div class="seo-card">
-            <span class="seo-card__num">01 · IDENTITY</span>
-            <h3>Brand &amp; Corporate Identity</h3>
-            <p>Logos, brand marks, visual guidelines, business cards, letterheads, envelopes, ID kits, and cohesive internal branding systems.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Vector Masters</span><span class="seo-tag-chip">Brand Books</span></div>
+      <!-- Architectural Edge Bento (Replaced Boring Comparison Table!) -->
+      <section class="bcp-band bcp-band--cream">
+        <div class="bcp-wrap">
+          <div style="max-width:740px;margin-bottom:36px;">
+            <div class="bcp-kicker">The Agency Advantage</div>
+            <h2 class="bcp-h2">Why Scaling Brands Upgrade to a <em>Dedicated Design Company</em></h2>
           </div>
-          <div class="seo-card">
-            <span class="seo-card__num">02 · PRINT &amp; BTL</span>
-            <h3>Print, Outdoor &amp; Exhibition Graphics</h3>
-            <p>Large-format trade show booths, hoardings, standees, retail POS displays, newspaper print ads, and vehicle branding built to print razor-sharp.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Trade Booths</span><span class="seo-tag-chip">Hoardings</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">03 · EXECUTIVE DECKS</span>
-            <h3>Investor &amp; Corporate Presentations</h3>
-            <p>Series-A pitch decks, sales keynote templates, custom infographics, and boardroom visual storytelling that make complex business models effortless to grasp.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Pitch Decks</span><span class="seo-tag-chip">Infographics</span></div>
+          <div class="bcp-edge-bento">
+            <div class="bcp-edge-card bcp-edge-card--dark">
+              <span class="bcp-mono" style="color:#34d399;font-size:11.5px;display:block;margin-bottom:10px;">01 · SINGLE BRAND GUARDIAN</span>
+              <h3>Every Touchpoint Speaks the Same Language</h3>
+              <p>From a 40-foot exhibition pavilion to a 1080×1080 Instagram carousel or a dealer price book, every asset pulls from one rigorous brand architecture — eliminating amateur visual drift.</p>
+            </div>
+            <div class="bcp-edge-card bcp-edge-card--emerald">
+              <span class="bcp-mono" style="color:rgba(255,255,255,0.8);font-size:11.5px;display:block;margin-bottom:10px;">02 · MULTI-DISCIPLINARY POD</span>
+              <h3>Brand, Print, 3D &amp; Motion Together</h3>
+              <p>Strategy, illustration, typography, 3D packaging CGI, and web UI specialists sit in one studio — saving months of vendor coordination.</p>
+            </div>
+            <div class="bcp-edge-card">
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;display:block;margin-bottom:10px;">03 · ZERO CONTRACTOR GHOSTING</span>
+              <h3>Predictable 48–72 Hour Sprint Cadence</h3>
+              <p>Dedicated project ownership with structured milestone reviews, backup continuity, and reliable delivery before major trade shows or launches.</p>
+            </div>
+            <div class="bcp-edge-card">
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;display:block;margin-bottom:10px;">04 · COMMERCIAL OWNERSHIP</span>
+              <h3>Full Native Copyright &amp; Source Library</h3>
+              <p>100% organized cloud repository with open AI/EPS/INDD/Figma master files, Pantone codes, and print vendor specs owned outright by your company.</p>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Flexible Engagement Models</div>
-          <h2 class="seo-h2">How Indian &amp; Global Companies <em>Work With Us</em></h2>
-        </div>
-        <div class="seo-table-wrap">
-          <table class="seo-table">
-            <thead>
-              <tr><th>Engagement Model</th><th>Best Suited For</th><th>What’s Included</th><th>Ideal Duration</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Project-Based Design Sprint</strong></td><td>New launches, rebrands, catalogues, exhibitions</td><td>Dedicated creative director + senior designer, fixed milestones &amp; open source files</td><td>2–6 Weeks</td></tr>
-              <tr><td><strong>Monthly Creative Retainer</strong></td><td>Active brands needing continuous marketing &amp; ad design</td><td>Social creatives, performance ads, emailers, sales decks, and priority turnaround</td><td>Quarterly / Annual</td></tr>
-              <tr><td><strong>Enterprise Brand Partner</strong></td><td>Multi-brand groups &amp; export manufacturers</td><td>Full omnichannel brand governance across packaging, print, web &amp; trade shows</td><td>Ongoing Partnership</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Selected Portfolio</div>
-          <h2 class="seo-h2">Visual Systems Engineered by <em>Buttercup</em></h2>
-          <p class="seo-section-sub">Consistent, high-craft brand and graphic ecosystems built across retail, luxury, and industrial sectors.</p>
-        </div>
-        <div class="seo-work-grid">
-          <a href="projects/spont.html" class="seo-work-card">
-            <img src="assets/newhome/media/spont.jpg" alt="Spont Stationery Graphic Design & Brand System" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Stationery · Visual System</div>
-              <h3 class="seo-work-card__title">Spont</h3>
-              <p class="seo-work-card__desc">Vibrant visual identity, retail collateral, and SKU-scalable graphic system.</p>
+      <!-- Engagement Tiers -->
+      <section class="bcp-band bcp-band--white" id="engagement-models">
+        <div class="bcp-wrap">
+          <div style="text-align:center;max-width:700px;margin:0 auto 44px;">
+            <div class="bcp-kicker">Flexible Engagement Models</div>
+            <h2 class="bcp-h2">Built Around Your <em>Growth Stage</em></h2>
+            <p class="bcp-lead" style="margin-bottom:0 !important;">Engage us for a high-stakes launch sprint or plug our studio directly into your monthly marketing operations.</p>
+          </div>
+          <div class="bcp-tiers-grid">
+            <div class="bcp-tier-card">
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;">OPTION 01 · FIXED SCOPE</span>
+              <h3>Launch Sprint</h3>
+              <p>Ideal for startups or product lines needing complete identity, packaging, or a flagship corporate brochure on a defined deadline.</p>
+              <ul class="bcp-tier-list">
+                <li>2–4 week focused creative execution</li>
+                <li>Concept exploration + refinement rounds</li>
+                <li>Print-ready &amp; digital master files</li>
+                <li>Direct creative director sign-off</li>
+              </ul>
+              <a href="#quote-form" class="bcp-btn-outline" style="margin-top:auto;justify-content:center;">Scope a Sprint →</a>
             </div>
-          </a>
-          <a href="projects/studio-verra.html" class="seo-work-card">
-            <img src="assets/newhome/media/vilasa-ambrosia.jpg" alt="Vilasa Ambrosia Luxury Graphic Design" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Luxury Lifestyle · Print & Identity</div>
-              <h3 class="seo-work-card__title">Vilasa Ambrosia</h3>
-              <p class="seo-work-card__desc">Refined editorial typography, luxury boxes, and gilded print brand collateral.</p>
-            </div>
-          </a>
-          <a href="projects/food-and-faith.html" class="seo-work-card">
-            <img src="assets/newhome/media/food-and-faith.jpg" alt="Food & Faith Brand Communication Graphics" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Food & FMCG · Visual Language</div>
-              <h3 class="seo-work-card__title">Food & Faith</h3>
-              <p class="seo-work-card__desc">Warm, unmistakable retail visual language unifying packaging, print, and social.</p>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
 
+            <div class="bcp-tier-card is-featured">
+              <span class="bcp-mono" style="color:#34d399;font-size:11.5px;">MOST POPULAR · ONGOING POD</span>
+              <h3>Monthly Creative Retainer</h3>
+              <p>Your always-on creative department handling paid ad creatives, dealer catalogues, packaging rollouts, and social launches.</p>
+              <ul class="bcp-tier-list" style="color:rgba(255,255,255,0.88);">
+                <li>Priority 48–72 hr asset turnaround</li>
+                <li>Dedicated designer + art director oversight</li>
+                <li>Consistent brand book enforcement</li>
+                <li>Cross-channel digital + print output</li>
+              </ul>
+              <a href="#quote-form" class="bcp-btn-emerald" style="margin-top:auto;justify-content:center;">Book Monthly Retainer →</a>
+            </div>
 
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Geographic Coverage (India &amp; Global)</div>
-          <h2 class="seo-h2">Trusted Graphic Design Company Across <em>India &amp; Worldwide</em></h2>
-          <p class="seo-section-sub">Headquartered in Ahmedabad with clients across every Indian metro and international time zones.</p>
+            <div class="bcp-tier-card">
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;">OPTION 03 · ENTERPRISE</span>
+              <h3>Multi-Brand Transformation</h3>
+              <p>Built for corporate conglomerates, legacy industrial groups, and funded scale-ups re-architecting subsidiaries across India &amp; exports.</p>
+              <ul class="bcp-tier-list">
+                <li>Portfolio &amp; sub-brand architecture</li>
+                <li>Full digital + packaging ecosystem</li>
+                <li>Trade exhibition &amp; HQ signage systems</li>
+                <li>In-house team governance playbooks</li>
+              </ul>
+              <a href="pages/pricing/index.html" class="bcp-btn-dark" style="margin-top:auto;justify-content:center;">View Full Pricing Guide →</a>
+            </div>
+          </div>
         </div>
-        <div class="seo-geo-chips">
-          <span class="seo-geo-chip is-primary">Ahmedabad</span>
-          <span class="seo-geo-chip is-primary">Mumbai</span>
-          <span class="seo-geo-chip is-primary">Delhi NCR</span>
-          <span class="seo-geo-chip is-primary">Bengaluru</span>
-          <span class="seo-geo-chip is-primary">Pune</span>
-          <span class="seo-geo-chip is-primary">Hyderabad</span>
-          <span class="seo-geo-chip is-primary">Chennai</span>
-          <span class="seo-geo-chip is-primary">Kolkata</span>
-          <span class="seo-geo-chip is-primary">Surat</span>
-          <span class="seo-geo-chip is-primary">Vadodara</span>
-          <span class="seo-geo-chip">United States</span>
-          <span class="seo-geo-chip">United Kingdom</span>
-          <span class="seo-geo-chip">UAE (Dubai)</span>
-          <span class="seo-geo-chip">Canada</span>
-          <span class="seo-geo-chip">Singapore</span>
-          <span class="seo-geo-chip">Australia</span>
+      </section>
+
+      
+    <section class="bcp-band bcp-band--white" id="faq">
+      <div class="bcp-wrap bcp-faq-split">
+        <div class="bcp-faq-sticky">
+          <div class="bcp-kicker">Agency Partnership FAQs</div>
+          <h2 class="bcp-h2">Working with Our <em>Graphic Design</em> Company</h2>
+          <p class="bcp-lead">Clear operational answers for founders, brand managers, and procurement heads.</p>
+          <div class="bcp-btn-row" style="margin-top:24px;">
+            <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
+            <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
+          </div>
+        </div>
+        <div class="bcp-faq-items">
+          
+            <details class="bcp-faq-item" open>
+              <summary>How is hiring Buttercup as a Graphic Design Company better than managing multiple freelancers?</summary>
+              <div class="bcp-faq-item__ans">Instead of coordinating separate logo freelancers, print designers, and social media editors who drift off-brand, you get a cohesive studio team led by a Senior Creative Director enforcing one strict visual standard across everything.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Do you offer ongoing monthly graphic design retainers?</summary>
+              <div class="bcp-faq-item__ans">Yes. High-growth consumer and B2B companies partner with us on monthly retainers covering campaign banners, dealer kits, packaging line extensions, pitch decks, and exhibition booths.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Can our in-house team edit templates after handover?</summary>
+              <div class="bcp-faq-item__ans">Yes. Beyond Adobe Illustrator/InDesign/Photoshop master files, we can supply locked editable Figma or Canva brand templates for routine internal social/sales updates.</div>
+            </details>
         </div>
       </div>
     </section>
-
-
-    <section class="seo-section seo-section--white" id="faq">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Frequently Asked Questions</div>
-          <h2 class="seo-h2">Graphic Design Company in India — <em>FAQs</em></h2>
-          <p class="seo-section-sub">Direct, transparent answers crafted for founders, marketing heads, and procurement teams evaluating Buttercup Advertising Studio.</p>
-        </div>
-        <div class="seo-faq-list">
-          <details class="seo-faq-item" open>
-            <summary>What makes Buttercup Advertising Studio different from other graphic design companies in India?</summary>
-            <div class="seo-faq-answer">Every design at Buttercup begins with brand strategy and commercial clarity — never generic templates. You work directly with our senior creative leadership (led by Founder Sneha Vakta Shah), receiving original vector artwork, print-engineering accuracy, and cross-channel brand consistency.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Do we get full ownership and editable source files after project completion?</summary>
-            <div class="seo-faq-answer">Yes, 100%. Upon project completion, clients receive full commercial copyright along with organized editable source files (Adobe Illustrator .AI, EPS, SVG, InDesign/Figma) and press-ready PDF/X-4 & digital PNG/WebP assets.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Can we hire Buttercup on a monthly graphic design retainer?</summary>
-            <div class="seo-faq-answer">Yes. Many Indian and global brands partner with us on monthly creative retainers covering social media graphics, paid performance ad creatives, sales presentations, brochures, and seasonal campaign rollouts.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Do you work with international clients outside India?</summary>
-            <div class="seo-faq-answer">Yes — we actively work with businesses in the USA, UK, UAE, Canada, and Singapore with clear milestone schedules and seamless remote collaboration.</div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section" id="quote-form">
-      <div class="seo-container">
-        <div class="seo-section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
-          <div class="seo-eyebrow">Start Your Project</div>
-          <h2 class="seo-h2">Request a Free Custom <em>Quote</em></h2>
-          <p class="seo-section-sub">Share your brand goals and deliverables — our senior creative team responds within 24 hours with a tailored scope and timeline.</p>
-        </div>
-        <div class="seo-form-card">
-          <form action="https://api.web3forms.com/submit" method="POST" class="seo-form-grid">
-            <input type="hidden" name="access_key" value="ba5be8bf-4ec9-4044-83fa-e29e82e12a4d" />
-            <input type="hidden" name="_subject" value="Graphic Design Company India Inquiry — Buttercup Advertising Studio" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="text" name="_honey" style="display:none" />
-            <div class="seo-field">
-              <label for="firstName">First Name *</label>
-              <input id="firstName" name="First Name" type="text" required placeholder="Your first name" />
+    
+    <section class="bcp-band bcp-band--cream" id="quote-form">
+      <div class="bcp-wrap">
+        <div class="bcp-brief-split">
+          <div>
+            <div class="bcp-kicker">Company Partnership</div>
+            <h2 class="bcp-h2">Request an <em>Agency Proposal</em></h2>
+            <p class="bcp-lead">Tell us whether you need a fixed-scope branding sprint or an ongoing monthly creative retainer.</p>
+            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+              <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
+              <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
+              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
-            <div class="seo-field">
-              <label for="lastName">Last Name *</label>
-              <input id="lastName" name="Last Name" type="text" required placeholder="Your last name" />
+          </div>
+          <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Graphic Design Company India">
+            <div class="bcp-field">
+              <label for="bfName">Your Name *</label>
+              <input id="bfName" type="text" required placeholder="Full name" />
             </div>
-            <div class="seo-field">
-              <label for="email">Work Email *</label>
-              <input id="email" name="Email" type="email" required placeholder="you@company.com" />
+            <div class="bcp-field">
+              <label for="bfEmail">Work Email *</label>
+              <input id="bfEmail" type="email" required placeholder="name@company.com" />
             </div>
-            <div class="seo-field">
-              <label for="phone">Phone / WhatsApp *</label>
-              <input id="phone" name="Phone Number" type="tel" required placeholder="+91 98250 00000" />
+            <div class="bcp-field">
+              <label for="bfPhone">Phone / WhatsApp *</label>
+              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
             </div>
-            <div class="seo-field is-full">
-              <label for="details">Tell Us About Your Project *</label>
-              <textarea id="details" name="Project Details" required placeholder="Tell us whether you need a project sprint or monthly creative retainer, and list the key design touchpoints you want to elevate..."></textarea>
+            <div class="bcp-field">
+              <label for="bfScope">Engagement Preference</label>
+              <select id="bfScope"><option value="Monthly Creative Retainer">Monthly Creative Retainer</option><option value="Complete Brand Identity + Collateral Sprint">Complete Brand Identity + Collateral Sprint</option><option value="Enterprise Rebrand &amp; Brand Guidelines">Enterprise Rebrand & Brand Guidelines</option><option value="Packaging + Exhibition + Print Suite">Packaging + Exhibition + Print Suite</option></select>
             </div>
-            <div class="seo-field is-full">
-              <button type="submit" class="seo-submit-btn">Request a Free Quote →</button>
+            <div class="bcp-field is-full">
+              <label for="bfMsg">Project Details & Timeline *</label>
+              <textarea id="bfMsg" required placeholder="Monthly asset volume, current brand bottlenecks, or upcoming exhibition/launch timelines..."></textarea>
             </div>
+            <div class="bcp-field is-full">
+              <button type="submit" class="bcp-submit-btn">Request Agency Proposal →</button>
+            </div>
+            <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
-
-    <!-- Cross-Links to Other SEO & Studio Pages -->
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Explore More</div>
-          <h2 class="seo-h2">Specialized Services &amp; <em>Studio Pages</em></h2>
-        </div>
-        <div class="seo-related-grid">
-          <a href="branding-agency-ahmedabad.php" class="seo-related-link"><span>Branding Agency Ahmedabad</span><span>→</span></a>
-          <a href="packaging-design-services-india.php" class="seo-related-link"><span>Packaging Design Services</span><span>→</span></a>
-          <a href="brochure-design-company-india.php" class="seo-related-link"><span>Brochure Design Company</span><span>→</span></a>
-          <a href="graphic-design-services-india.php" class="seo-related-link"><span>Graphic Design Services</span><span>→</span></a>
-          <a href="career.php" class="seo-related-link"><span>Careers at Buttercup</span><span>→</span></a>
-          <a href="sitemap.php" class="seo-related-link"><span>HTML Sitemap</span><span>→</span></a>
+    
+    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+      <div class="bcp-wrap">
+        <div class="bcp-kicker">Explore More Buttercup Pages</div>
+        <div class="bcp-related-strip">
+          
+            <a href="branding-agency-ahmedabad.php" class="bcp-related-card">
+              <span>Branding Agency Ahmedabad</span>
+              <span>→</span>
+            </a>
+            <a href="packaging-design-services-india.php" class="bcp-related-card">
+              <span>Packaging Design Services</span>
+              <span>→</span>
+            </a>
+            <a href="brochure-design-company-india.php" class="bcp-related-card">
+              <span>Brochure Design Company</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-services-india.php" class="bcp-related-card">
+              <span>Graphic Design Services</span>
+              <span>→</span>
+            </a>
+            <a href="career.php" class="bcp-related-card">
+              <span>Careers at Buttercup</span>
+              <span>→</span>
+            </a>
+            <a href="sitemap.php" class="bcp-related-card">
+              <span>HTML Sitemap</span>
+              <span>→</span>
+            </a>
         </div>
       </div>
     </section>
@@ -1008,6 +941,8 @@
                 <li><a href="pages/case-studies/index.html" class="rwl-link">WORK</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">INDUSTRIES</a></li>
                 <li><a href="pages/blogs/index.html" class="rwl-link">BLOG</a></li>
+                <li><a href="career.php" class="rwl-link">CAREERS</a></li>
+                <li><a href="sitemap.php" class="rwl-link">SITEMAP</a></li>
                 <li><a href="pages/contact/index.html" class="rwl-link">CONTACT</a></li>
               </ul>
             </div>
@@ -1022,6 +957,18 @@
                 <li><a href="pages/services/web-development/index.html" class="rwl-link">WEBSITE DEVELOPMENT</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">PRODUCT BASE</a></li>
                 <li><a href="pages/industries/service-base/index.html" class="rwl-link">SERVICE BASE</a></li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Specialized Solutions -->
+            <div class="rwl-col">
+              <h4 class="rwl-col-title">Solutions</h4>
+              <ul class="rwl-col-links">
+                <li><a href="branding-agency-ahmedabad.php" class="rwl-link">BRANDING AHMEDABAD</a></li>
+                <li><a href="packaging-design-services-india.php" class="rwl-link">PACKAGING DESIGN</a></li>
+                <li><a href="brochure-design-company-india.php" class="rwl-link">BROCHURE DESIGN</a></li>
+                <li><a href="graphic-design-company-india.php" class="rwl-link">GRAPHIC DESIGN CO.</a></li>
+                <li><a href="graphic-design-services-india.php" class="rwl-link">GRAPHIC SERVICES</a></li>
               </ul>
             </div>
 
@@ -1073,11 +1020,61 @@
       </div>
     </footer>
 
+  <script src="js/rocket-footer.js?v=4" defer></script>
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/main.js?v=162" defer></script>
-  <script src="js/rocket-footer.js?v=4" defer></script>
-  <script src="js/ai-assistant.js?v=126" defer></script>
+  <script src="js/ai-assistant.js?v=127" defer></script>
+  <script src="js/loader.js?v=6" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var navWrap = document.getElementById('oxNavWrap');
+      var isDarkHero = document.body.classList.contains('bcp-dark-hero');
+      function syncNavContrast() {
+        if (!navWrap) return;
+        navWrap.classList.remove('at-top');
+        navWrap.classList.add('is-scrolled');
+        if (isDarkHero) navWrap.classList.toggle('bcp-nav-scrolled', window.scrollY > 420);
+      }
+      syncNavContrast();
+      window.addEventListener('scroll', syncNavContrast, { passive: true });
+
+      document.querySelectorAll('[data-action="open-ai"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (typeof window.openButtercupAi === 'function') window.openButtercupAi();
+        });
+      });
+
+      
+
+      var form = document.getElementById('bcpBriefForm');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('bfName').value || '').trim();
+          var email = (document.getElementById('bfEmail').value || '').trim();
+          var phone = (document.getElementById('bfPhone').value || '').trim();
+          var scope = document.getElementById('bfScope').value;
+          var msg = (document.getElementById('bfMsg').value || '').trim();
+          var statusEl = document.getElementById('bcpFormStatus');
+          var ctx = form.dataset.pageContext || 'Website Inquiry';
+
+          var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
+          fetch('https://formsubmit.co/ajax/info@buttercup.in', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
+          }).catch(function () {});
+
+          if (statusEl) {
+            statusEl.style.display = 'block';
+            statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';
+          }
+          form.reset();
+        });
+      }
+    });
+  </script>
 </body>
 </html>

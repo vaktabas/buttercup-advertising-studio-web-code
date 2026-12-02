@@ -1,20 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B0TJGH67H7"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-B0TJGH67H7');
-  </script>
-
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B0TJGH67H7');</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Graphic Design Services in India | Custom Brand, Print & Digital Design — Buttercup</title>
-  <meta name="description" content="Explore custom graphic design services in India by Buttercup Advertising Studio: Logos, Brand Guidelines, Packaging, Brochures, Pitch Decks, Social Ads & Exhibition Graphics." />
-  <meta name="keywords" content="graphic design services india, professional graphic design services india, creative design services ahmedabad, marketing graphic design services, social media design services india" />
+  <title>Graphic Design Services in India | Logos, Ads, Decks &amp; Print — Buttercup</title>
+  <meta name="description" content="On-demand and sprint graphic design services in India by Buttercup Advertising Studio. Custom logos, investor pitch decks, social media creatives, trade booth graphics &amp; marketing collateral." />
+  <meta name="keywords" content="graphic design services india, logo design services india, pitch deck design services, social media creative agency india, exhibition booth design india, graphic designers ahmedabad" />
   <link rel="canonical" href="https://buttercup.in/graphic-design-services-india.php" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Buttercup Advertising Studio" />
@@ -23,38 +16,33 @@
   <meta name="geo.position" content="23.022505;72.571362" />
   <meta name="ICBM" content="23.022505, 72.571362" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Buttercup Advertising Studio" />
-  <meta property="og:title" content="Graphic Design Services in India | Custom Brand, Print & Digital Design — Buttercup" />
-  <meta property="og:description" content="Explore custom graphic design services in India by Buttercup Advertising Studio: Logos, Brand Guidelines, Packaging, Brochures, Pitch Decks, Social Ads & Exhibition Graphics." />
+  <meta property="og:title" content="Graphic Design Services in India | Logos, Ads, Decks &amp; Print — Buttercup" />
+  <meta property="og:description" content="On-demand and sprint graphic design services in India by Buttercup Advertising Studio. Custom logos, investor pitch decks, social media creatives, trade booth graphics &amp; marketing collateral." />
   <meta property="og:url" content="https://buttercup.in/graphic-design-services-india.php" />
   <meta property="og:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
   <meta property="og:locale" content="en_IN" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Graphic Design Services in India | Custom Brand, Print & Digital Design — Buttercup" />
-  <meta name="twitter:description" content="Explore custom graphic design services in India by Buttercup Advertising Studio: Logos, Brand Guidelines, Packaging, Brochures, Pitch Decks, Social Ads & Exhibition Graphics." />
+  <meta name="twitter:title" content="Graphic Design Services in India | Logos, Ads, Decks &amp; Print — Buttercup" />
+  <meta name="twitter:description" content="On-demand and sprint graphic design services in India by Buttercup Advertising Studio. Custom logos, investor pitch decks, social media creatives, trade booth graphics &amp; marketing collateral." />
   <meta name="twitter:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
 
-  <!-- Favicons -->
   <link rel="icon" type="image/x-icon" href="https://buttercup.in/favicon.ico?v=202611" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://buttercup.in/apple-touch-icon.png?v=202611" />
 
-  <!-- Fonts & Core Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" />
   <link rel="stylesheet" href="css/site.css?v=39" />
-  <link rel="stylesheet" href="css/extra.css?v=250" />
+  <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=1" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
-  <!-- Structured Data (SEO + GEO Knowledge Graph) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -118,14 +106,6 @@
           "name": "Bengaluru"
         },
         {
-          "@type": "City",
-          "name": "Pune"
-        },
-        {
-          "@type": "City",
-          "name": "Hyderabad"
-        },
-        {
           "@type": "Country",
           "name": "India"
         },
@@ -144,7 +124,7 @@
       ],
       "sameAs": [
         "https://www.instagram.com/buttercupadvertisingstudio/",
-        "https://www.linkedin.com/company/buttercup-advertising-studio/?originalSubdomain=in"
+        "https://www.linkedin.com/company/buttercup-advertising-studio/"
       ]
     },
     {
@@ -160,57 +140,21 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Graphic Design Services India",
+          "name": "Graphic Design Services",
           "item": "https://buttercup.in/graphic-design-services-india.php"
         }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://buttercup.in/graphic-design-services-india.php#service",
-      "name": "Graphic Design Services in India",
-      "serviceType": "Logo Design, Social Media Creatives, Print Design, Packaging & Pitch Decks",
+      "@id": "https://buttercup.in/graphic-design-services-india.php#primary",
+      "name": "Graphic Design Services in India — Logos, Decks, Social Ads & Print",
+      "description": "On-demand and sprint graphic design services in India by Buttercup Advertising Studio. Custom logos, investor pitch decks, social media creatives, trade booth graphics & marketing collateral.",
+      "url": "https://buttercup.in/graphic-design-services-india.php",
       "provider": {
         "@id": "https://buttercup.in/#organization"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Graphic Design Services Catalog",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Logo & Visual Identity Design"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Social Media & Performance Ad Creatives"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Brochure, Catalogue & Pitch Deck Design"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Exhibition Booth & Outdoor Print Design"
-            }
-          }
-        ]
-      }
+      "serviceType": "Graphic Design Services"
     },
     {
       "@type": "FAQPage",
@@ -218,26 +162,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can I order a single graphic design service like a pitch deck or campaign creative set?",
+          "name": "Can we hire Buttercup for specific deliverables like a pitch deck or trade booth without a full rebrand?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! While many clients engage us for full branding systems, we also execute focused standalone deliverables including investor pitch decks, exhibition graphics, corporate brochures, packaging artwork, and paid ad creative packs."
+            "text": "Yes! Our Graphic Design Services menu is designed so you can book individual sprints — whether it is a 20-slide Series-A deck, exhibition stall backdrop, Amazon A+ gallery, or packaging label."
           }
         },
         {
           "@type": "Question",
-          "name": "Are all graphic designs created specifically for print and digital formats?",
+          "name": "How quickly can ad creatives or pitch decks be turned around?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every print asset is prepared in CMYK color profile at 300 DPI with proper bleed/trim margins, while digital assets are exported in crisp RGB/sRGB formats sized accurately for Instagram, LinkedIn, Meta Ads, web, and high-DPI Retina screens."
+            "text": "Social & paid performance ad suites typically launch in 5–7 business days, pitch decks in 7–10 days, and full logo + identity suites in 2–4 weeks."
           }
         },
         {
           "@type": "Question",
-          "name": "How fast can Buttercup start on an urgent graphic design requirement?",
+          "name": "Will new designs stay strictly aligned with our existing brand guidelines?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Once scope is confirmed, our team typically kicks off within 24–48 hours with first creative concepts delivered in 3 to 5 business days depending on deliverable complexity."
+            "text": "Yes. We audit your existing brand book, fonts, and color tokens first so every deck, booth, or campaign feels cohesive from day one."
           }
         }
       ]
@@ -246,7 +190,7 @@
 }
   </script>
 </head>
-<body class="seo-page-body" data-page="graphic-design-services-india">
+<body class="bcp-page-body" data-page="graphic-design-services-india">
   <div class="ox-nav-wrap at-top" id="oxNavWrap">
     <nav class="ox-nav" aria-label="Main Navigation">
       <a href="index.html" class="ox-brand" data-ox-scroll-top aria-label="Buttercup Advertising Studio">
@@ -703,261 +647,212 @@
     </a>
   </div>
 
-  
-
-  <main id="seoPageRoot">
-    <!-- Hero -->
-    <section class="seo-hero">
-      <div class="seo-container">
-        <nav class="seo-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span class="sep">/</span>
-          <span>Graphic Design Services India</span>
-        </nav>
-        <div><span class="seo-eyebrow">Deliverables, Turnaround & Formats · India</span></div>
-        <h1 class="seo-hero-title">High-Craft <em>Graphic Design Services</em> in India</h1>
-        <p class="seo-hero-lead">From precision logo construction and retail packaging artwork to scroll-stopping social media ad creatives and executive pitch decks — explore our complete suite of print and digital graphic design services.</p>
-        <div class="seo-hero-actions">
-          <a href="#quote-form" class="seo-btn-primary">Request a Free Quote <span>→</span></a>
-          <button type="button" class="seo-btn-secondary" data-action="open-ai">Ask Buttercup AI ✦</button>
-          <a href="pages/case-studies/index.html" class="seo-btn-ghost">Explore Case Studies</a>
+  <main id="bcpMain">
+    <section class="bcp-hero-split" style="padding-bottom:56px;">
+        <div class="bcp-wrap" style="max-width:1120px;">
+          <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Graphic Design Services India</span></nav>
+          <div class="bcp-kicker">Specialized Design Deliverables Menu</div>
+          <h1 class="bcp-h1">Crafted <em>Graphic Design Services</em> Engineered for Commercial Conversion</h1>
+          <p class="bcp-lead" style="max-width:780px;">
+            Filter by discipline below to explore exact deliverables, typical sprint turnaround, and request a tailored scope with one click.
+          </p>
         </div>
+      </section>
 
-        <!-- GEO Direct-Answer Summary Box -->
-        <div class="seo-geo-summary" role="region" aria-label="Key Facts Summary">
-          <div class="seo-geo-summary__label">✦ Quick Overview — Verified Studio Facts</div>
-          <p>Buttercup Advertising Studio delivers specialized graphic design services across India covering 6 core deliverable categories: Logo & Brand Identity Design, Packaging & Label Graphics, Marketing & Social Media Ad Creatives, Corporate Brochures & Pitch Decks, Print/BTL/Exhibition Collaterals, and Custom Illustrations/Infographics. All work is delivered in print-ready CMYK PDF/X-4 and editable vector formats (AI, EPS, SVG, Figma).</p>
-          <div class="seo-geo-facts">
-            <div class="seo-geo-fact"><strong>6 Core Service Lines</strong>Logos, Packaging, Ads, Brochures, Decks & Exhibitions</div>
-            <div class="seo-geo-fact"><strong>File Deliverables</strong>AI, EPS, SVG, Figma, Print PDF/X-4, High-Res PNG & WebP</div>
-            <div class="seo-geo-fact"><strong>Revision Policy</strong>Structured concept rounds with zero creative friction</div>
-            <div class="seo-geo-fact"><strong>Starting Investment</strong>Custom packages starting from ₹49,999 · Fast 24h Quotes</div>
+      <!-- Interactive Filterable Service Visual Matrix -->
+      <section class="bcp-band bcp-band--white" style="padding-top:48px;">
+        <div class="bcp-wrap">
+          <div class="bcp-filter-pills" id="bcpSrvFilter">
+            <button type="button" class="bcp-filter-pill is-active" data-cat="all">All Services (06)</button>
+            <button type="button" class="bcp-filter-pill" data-cat="identity">Logo &amp; Identity</button>
+            <button type="button" class="bcp-filter-pill" data-cat="digital">Social &amp; Paid Ads</button>
+            <button type="button" class="bcp-filter-pill" data-cat="print">Decks, Print &amp; Expo</button>
+          </div>
+
+          <div class="bcp-service-matrix" id="bcpSrvGrid">
+            <article class="bcp-srv-card" data-cat="identity">
+              <div class="bcp-srv-card__img"><img src="images/blogs/blog-1.jpg" alt="Custom Logo Design Services India" loading="lazy" /></div>
+              <div class="bcp-srv-card__body">
+                <div class="bcp-srv-card__top"><span>IDENTITY</span><span>2–3 WEEKS</span></div>
+                <h3>Logo &amp; Brand Identity</h3>
+                <p>Original geometric/typographic marks, responsive lockups, stationery, and trademark-ready brand guidelines built for recall.</p>
+                <div class="bcp-srv-card__foot">
+                  <span style="color:#6b7280;">Vector + Brand Book</span>
+                  <a href="#quote-form" class="bcp-scope-pick" data-pick="Logo & Brand Identity Design" style="color:#0b7a57;font-weight:600;text-decoration:none;">Scope This →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="bcp-srv-card" data-cat="digital">
+              <div class="bcp-srv-card__img"><img src="images/blogs/blog-5.jpg" alt="Social Media and Performance Ad Design" loading="lazy" /></div>
+              <div class="bcp-srv-card__body">
+                <div class="bcp-srv-card__top"><span>DIGITAL ADS</span><span>5–7 DAYS</span></div>
+                <h3>Social &amp; Paid Ad Creatives</h3>
+                <p>Scroll-stopping Meta, Instagram &amp; LinkedIn static carousels, launch kits, and Meta ROAS ad variants crafted for click-through.</p>
+                <div class="bcp-srv-card__foot">
+                  <span style="color:#6b7280;">Multi-Ratio + Figma</span>
+                  <a href="#quote-form" class="bcp-scope-pick" data-pick="Social & Performance Ad Creatives" style="color:#0b7a57;font-weight:600;text-decoration:none;">Scope This →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="bcp-srv-card" data-cat="print">
+              <div class="bcp-srv-card__img"><img src="images/case-studies/spont/Spont-1.jpg" alt="Investor Pitch Deck & Corporate Presentation Design" loading="lazy" /></div>
+              <div class="bcp-srv-card__body">
+                <div class="bcp-srv-card__top"><span>PRESENTATIONS</span><span>7–10 DAYS</span></div>
+                <h3>Investor Pitch Decks</h3>
+                <p>Persuasive fundraising decks, custom data visualization charts, and flagship keynote presentations editable in PowerPoint &amp; Figma.</p>
+                <div class="bcp-srv-card__foot">
+                  <span style="color:#6b7280;">PPTX + PDF + Figma</span>
+                  <a href="#quote-form" class="bcp-scope-pick" data-pick="Investor Pitch Deck Design" style="color:#0b7a57;font-weight:600;text-decoration:none;">Scope This →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="bcp-srv-card" data-cat="print">
+              <div class="bcp-srv-card__img"><img src="images/case-studies/sunflex/Sunflex-4.jpg" alt="Trade Exhibition Booth & Event Graphic Design India" loading="lazy" /></div>
+              <div class="bcp-srv-card__body">
+                <div class="bcp-srv-card__top"><span>EXHIBITIONS</span><span>7–12 DAYS</span></div>
+                <h3>Exhibition &amp; Event Graphics</h3>
+                <p>Large-format B2B trade stall panels, standees, backdrop walls, product display kiosks, and delegate merchandise built to scale sharp.</p>
+                <div class="bcp-srv-card__foot">
+                  <span style="color:#6b7280;">Full-Scale CMYK TIFF</span>
+                  <a href="#quote-form" class="bcp-scope-pick" data-pick="Trade Exhibition & Event Graphics" style="color:#0b7a57;font-weight:600;text-decoration:none;">Scope This →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="bcp-srv-card" data-cat="digital">
+              <div class="bcp-srv-card__img"><img src="images/case-studies/grabz/05-BAS-Grabz.jpg" alt="Amazon A+ Content & Marketplace Packaging Graphics" loading="lazy" /></div>
+              <div class="bcp-srv-card__body">
+                <div class="bcp-srv-card__top"><span>E-COMMERCE</span><span>5–8 DAYS</span></div>
+                <h3>Amazon A+ &amp; Quick-Com Visuals</h3>
+                <p>High-converting gallery infographics, Blinkit/Zepto hero thumbnails, comparison charts, and 3D product lifestyle compositions.</p>
+                <div class="bcp-srv-card__foot">
+                  <span style="color:#6b7280;">Amazon + Blinkit Spec</span>
+                  <a href="#quote-form" class="bcp-scope-pick" data-pick="E-Commerce / Amazon A+ Visuals" style="color:#0b7a57;font-weight:600;text-decoration:none;">Scope This →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="bcp-srv-card" data-cat="print">
+              <div class="bcp-srv-card__img"><img src="images/case-studies/food-and-faith/FF-2.jpg" alt="Print Brochures Catalogues & Merchandise Graphics" loading="lazy" /></div>
+              <div class="bcp-srv-card__body">
+                <div class="bcp-srv-card__top"><span>PRINT &amp; OOH</span><span>1–3 WEEKS</span></div>
+                <h3>OOH Hoardings &amp; Brand Collateral</h3>
+                <p>Highway billboards, retail POP displays, coffee-table flyers, seasonal festival gifting kits, and dealer welcome packs.</p>
+                <div class="bcp-srv-card__foot">
+                  <span style="color:#6b7280;">Print Press Ready</span>
+                  <a href="#quote-form" class="bcp-scope-pick" data-pick="OOH Hoardings & Print Collateral" style="color:#0b7a57;font-weight:600;text-decoration:none;">Scope This →</a>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
+      </section>
 
-        <!-- Studio Proof Strip -->
-        <div class="seo-stats-bar">
-          <div class="seo-stat-item"><span class="seo-stat-num">400+</span><span class="seo-stat-label">Projects Completed</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">30+</span><span class="seo-stat-label">Service Industries</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">50+</span><span class="seo-stat-label">Product Categories</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">95%</span><span class="seo-stat-label">Happy Clients</span></div>
+      
+    <section class="bcp-band bcp-band--white" id="faq">
+      <div class="bcp-wrap bcp-faq-split">
+        <div class="bcp-faq-sticky">
+          <div class="bcp-kicker">Services FAQs</div>
+          <h2 class="bcp-h2">Scope, Files &amp; <em>Sprint</em> Timelines</h2>
+          <p class="bcp-lead">Transparent workflow clarity before we kick off your graphic design deliverables.</p>
+          <div class="bcp-btn-row" style="margin-top:24px;">
+            <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
+            <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
+          </div>
+        </div>
+        <div class="bcp-faq-items">
+          
+            <details class="bcp-faq-item" open>
+              <summary>Can we hire Buttercup for specific deliverables like a pitch deck or trade booth without a full rebrand?</summary>
+              <div class="bcp-faq-item__ans">Yes! Our Graphic Design Services menu is designed so you can book individual sprints — whether it is a 20-slide Series-A deck, exhibition stall backdrop, Amazon A+ gallery, or packaging label.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>How quickly can ad creatives or pitch decks be turned around?</summary>
+              <div class="bcp-faq-item__ans">Social & paid performance ad suites typically launch in 5–7 business days, pitch decks in 7–10 days, and full logo + identity suites in 2–4 weeks.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Will new designs stay strictly aligned with our existing brand guidelines?</summary>
+              <div class="bcp-faq-item__ans">Yes. We audit your existing brand book, fonts, and color tokens first so every deck, booth, or campaign feels cohesive from day one.</div>
+            </details>
         </div>
       </div>
     </section>
-
-
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Service Deliverables Catalog</div>
-          <h2 class="seo-h2">6 Specialist <em>Graphic Design Services</em></h2>
-          <p class="seo-section-sub">Pick a standalone deliverable or combine services into a unified brand design sprint tailored to your growth stage.</p>
-        </div>
-        <div class="seo-grid-3">
-          <div class="seo-card">
-            <span class="seo-card__num">SERVICE 01</span>
-            <h3>Logo &amp; Brand Identity Design</h3>
-            <p>Distinctive wordmarks, monograms, custom icon marks, color systems, typography rules, and comprehensive brand identity guidelines.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">AI / SVG / EPS</span><span class="seo-tag-chip">Brand Guide</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">SERVICE 02</span>
-            <h3>Social Media &amp; Performance Ads</h3>
-            <p>High-CTR Instagram carousels, Meta &amp; LinkedIn static/motion ad creatives, festival campaigns, and modular templates built to convert.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Meta Ads</span><span class="seo-tag-chip">LinkedIn</span><span class="seo-tag-chip">Reels Covers</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">SERVICE 03</span>
-            <h3>Packaging &amp; Label Graphics</h3>
-            <p>Eye-catching box sleeves, stand-up pouches, bottle labels, master cartons, and photo-realistic 3D packshots engineered for retail &amp; Amazon/Blinkit.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Die-Lines</span><span class="seo-tag-chip">3D Packshots</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">SERVICE 04</span>
-            <h3>Pitch Decks &amp; Sales Presentations</h3>
-            <p>Clean, persuasive investor pitch decks, sales proposals, and executive PowerPoint/Google Slides masters that turn complex data into clarity.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">PPTX / Figma</span><span class="seo-tag-chip">Data Viz</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">SERVICE 05</span>
-            <h3>Print, Outdoor &amp; BTL Collateral</h3>
-            <p>Hoardings, bus wraps, newspaper print ads, flyers, standees, retail posters, menu cards, and event backdrops engineered to press specs.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">CMYK 300 DPI</span><span class="seo-tag-chip">Large Format</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">SERVICE 06</span>
-            <h3>Custom Illustration &amp; Infographics</h3>
-            <p>Bespoke brand mascots, architectural/product diagrams, custom icon packs, and editorial illustrations that make your brand impossible to copy.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Custom Vector</span><span class="seo-tag-chip">Iconography</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Deliverables &amp; Timelines</div>
-          <h2 class="seo-h2">Service Turnaround &amp; <em>File Specifications</em></h2>
-        </div>
-        <div class="seo-table-wrap">
-          <table class="seo-table">
-            <thead>
-              <tr><th>Design Service</th><th>Core Output Formats</th><th>Typical Turnaround</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Logo &amp; Brand Identity Kit</strong></td><td>AI, EPS, SVG, PDF Brand Book, PNG (Light/Dark)</td><td>2–3 Weeks</td></tr>
-              <tr><td><strong>Social Media &amp; Paid Ad Pack</strong></td><td>Figma / PSD, High-Res JPG/PNG, Stories &amp; Feed Ratios</td><td>3–5 Business Days</td></tr>
-              <tr><td><strong>Investor Pitch Deck (15–25 Slides)</strong></td><td>Editable PPTX, Google Slides, Compressed PDF</td><td>5–8 Business Days</td></tr>
-              <tr><td><strong>Exhibition Stall &amp; Outdoor Print</strong></td><td>Large-Format Print PDF (CMYK + Bleed + Scale Proof)</td><td>4–7 Business Days</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section seo-section--dark">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow" style="background:rgba(255,255,255,0.06);border-color:rgba(52,211,153,0.3);color:#34d399;">Design Execution</div>
-          <h2 class="seo-h2">How Our Graphic Design <em>Workflow Runs</em></h2>
-        </div>
-        <div class="seo-process-grid">
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 01</span>
-            <h3>Creative Brief & Audit</h3>
-            <p>Align on audience, campaign objective, dimensions, brand voice, and competitive benchmarks.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 02</span>
-            <h3>Concept Routes</h3>
-            <p>Receive distinct visual directions built around strong typographic hierarchy and clear messaging.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 03</span>
-            <h3>Precision Refinement</h3>
-            <p>Zero-friction feedback rounds until every alignment, contrast ratio, and detail feels effortless.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 04</span>
-            <h3>Organized Master Handover</h3>
-            <p>Clean cloud delivery with labeled print-ready, digital, and editable source files.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Geographic Coverage (India &amp; Global)</div>
-          <h2 class="seo-h2">Graphic Design Services Delivered Across <em>All Indian Cities</em></h2>
-          <p class="seo-section-sub">Seamless remote collaboration and fast turnaround for marketing teams nationwide and globally.</p>
-        </div>
-        <div class="seo-geo-chips">
-          <span class="seo-geo-chip is-primary">Ahmedabad</span>
-          <span class="seo-geo-chip is-primary">Mumbai</span>
-          <span class="seo-geo-chip is-primary">Delhi NCR</span>
-          <span class="seo-geo-chip is-primary">Bengaluru</span>
-          <span class="seo-geo-chip is-primary">Pune</span>
-          <span class="seo-geo-chip is-primary">Hyderabad</span>
-          <span class="seo-geo-chip is-primary">Chennai</span>
-          <span class="seo-geo-chip is-primary">Jaipur</span>
-          <span class="seo-geo-chip is-primary">Indore</span>
-          <span class="seo-geo-chip is-primary">Surat</span>
-          <span class="seo-geo-chip">USA</span>
-          <span class="seo-geo-chip">UK</span>
-          <span class="seo-geo-chip">UAE</span>
-          <span class="seo-geo-chip">Canada</span>
-          <span class="seo-geo-chip">Singapore</span>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section seo-section--white" id="faq">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Frequently Asked Questions</div>
-          <h2 class="seo-h2">Graphic Design Services in India — <em>FAQs</em></h2>
-          <p class="seo-section-sub">Direct, transparent answers crafted for founders, marketing heads, and procurement teams evaluating Buttercup Advertising Studio.</p>
-        </div>
-        <div class="seo-faq-list">
-          <details class="seo-faq-item" open>
-            <summary>Can I order a single graphic design service like a pitch deck or campaign creative set?</summary>
-            <div class="seo-faq-answer">Yes! While many clients engage us for full branding systems, we also execute focused standalone deliverables including investor pitch decks, exhibition graphics, corporate brochures, packaging artwork, and paid ad creative packs.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Are all graphic designs created specifically for print and digital formats?</summary>
-            <div class="seo-faq-answer">Yes. Every print asset is prepared in CMYK color profile at 300 DPI with proper bleed/trim margins, while digital assets are exported in crisp RGB/sRGB formats sized accurately for Instagram, LinkedIn, Meta Ads, web, and high-DPI Retina screens.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>How fast can Buttercup start on an urgent graphic design requirement?</summary>
-            <div class="seo-faq-answer">Once scope is confirmed, our team typically kicks off within 24–48 hours with first creative concepts delivered in 3 to 5 business days depending on deliverable complexity.</div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section" id="quote-form">
-      <div class="seo-container">
-        <div class="seo-section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
-          <div class="seo-eyebrow">Start Your Project</div>
-          <h2 class="seo-h2">Request a Free Custom <em>Quote</em></h2>
-          <p class="seo-section-sub">Share your brand goals and deliverables — our senior creative team responds within 24 hours with a tailored scope and timeline.</p>
-        </div>
-        <div class="seo-form-card">
-          <form action="https://api.web3forms.com/submit" method="POST" class="seo-form-grid">
-            <input type="hidden" name="access_key" value="ba5be8bf-4ec9-4044-83fa-e29e82e12a4d" />
-            <input type="hidden" name="_subject" value="Graphic Design Services India Inquiry — Buttercup Advertising Studio" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="text" name="_honey" style="display:none" />
-            <div class="seo-field">
-              <label for="firstName">First Name *</label>
-              <input id="firstName" name="First Name" type="text" required placeholder="Your first name" />
+    
+    <section class="bcp-band bcp-band--cream" id="quote-form">
+      <div class="bcp-wrap">
+        <div class="bcp-brief-split">
+          <div>
+            <div class="bcp-kicker">Service Request</div>
+            <h2 class="bcp-h2">Book Your Graphic Design <em>Deliverable</em></h2>
+            <p class="bcp-lead">Pick the exact service you need — our studio producer will reply with deliverables, pricing, and timeline within 24 hours.</p>
+            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+              <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
+              <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
+              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
-            <div class="seo-field">
-              <label for="lastName">Last Name *</label>
-              <input id="lastName" name="Last Name" type="text" required placeholder="Your last name" />
+          </div>
+          <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Graphic Design Services India">
+            <div class="bcp-field">
+              <label for="bfName">Your Name *</label>
+              <input id="bfName" type="text" required placeholder="Full name" />
             </div>
-            <div class="seo-field">
-              <label for="email">Work Email *</label>
-              <input id="email" name="Email" type="email" required placeholder="you@company.com" />
+            <div class="bcp-field">
+              <label for="bfEmail">Work Email *</label>
+              <input id="bfEmail" type="email" required placeholder="name@company.com" />
             </div>
-            <div class="seo-field">
-              <label for="phone">Phone / WhatsApp *</label>
-              <input id="phone" name="Phone Number" type="tel" required placeholder="+91 98250 00000" />
+            <div class="bcp-field">
+              <label for="bfPhone">Phone / WhatsApp *</label>
+              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
             </div>
-            <div class="seo-field is-full">
-              <label for="details">Tell Us About Your Project *</label>
-              <textarea id="details" name="Project Details" required placeholder="Tell us which graphic design services you need (logo, social ads, pitch deck, exhibition graphics, print collateral) and your target deadline..."></textarea>
+            <div class="bcp-field">
+              <label for="bfScope">Select Service Deliverable</label>
+              <select id="bfScope"><option value="Logo &amp; Brand Identity Design">Logo & Brand Identity Design</option><option value="Social &amp; Performance Ad Creatives">Social & Performance Ad Creatives</option><option value="Investor Pitch Deck Design">Investor Pitch Deck Design</option><option value="Trade Exhibition &amp; Event Graphics">Trade Exhibition & Event Graphics</option><option value="E-Commerce / Amazon A+ Visuals">E-Commerce / Amazon A+ Visuals</option><option value="OOH Hoardings &amp; Print Collateral">OOH Hoardings & Print Collateral</option></select>
             </div>
-            <div class="seo-field is-full">
-              <button type="submit" class="seo-submit-btn">Request a Free Quote →</button>
+            <div class="bcp-field is-full">
+              <label for="bfMsg">Project Details & Timeline *</label>
+              <textarea id="bfMsg" required placeholder="Deliverable details, brand status (new vs existing guidelines), and deadline..."></textarea>
             </div>
+            <div class="bcp-field is-full">
+              <button type="submit" class="bcp-submit-btn">Get Service Quote →</button>
+            </div>
+            <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
-
-    <!-- Cross-Links to Other SEO & Studio Pages -->
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Explore More</div>
-          <h2 class="seo-h2">Specialized Services &amp; <em>Studio Pages</em></h2>
-        </div>
-        <div class="seo-related-grid">
-          <a href="branding-agency-ahmedabad.php" class="seo-related-link"><span>Branding Agency Ahmedabad</span><span>→</span></a>
-          <a href="packaging-design-services-india.php" class="seo-related-link"><span>Packaging Design Services</span><span>→</span></a>
-          <a href="brochure-design-company-india.php" class="seo-related-link"><span>Brochure Design Company</span><span>→</span></a>
-          <a href="graphic-design-company-india.php" class="seo-related-link"><span>Graphic Design Company</span><span>→</span></a>
-          <a href="career.php" class="seo-related-link"><span>Careers at Buttercup</span><span>→</span></a>
-          <a href="sitemap.php" class="seo-related-link"><span>HTML Sitemap</span><span>→</span></a>
+    
+    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+      <div class="bcp-wrap">
+        <div class="bcp-kicker">Explore More Buttercup Pages</div>
+        <div class="bcp-related-strip">
+          
+            <a href="branding-agency-ahmedabad.php" class="bcp-related-card">
+              <span>Branding Agency Ahmedabad</span>
+              <span>→</span>
+            </a>
+            <a href="packaging-design-services-india.php" class="bcp-related-card">
+              <span>Packaging Design Services</span>
+              <span>→</span>
+            </a>
+            <a href="brochure-design-company-india.php" class="bcp-related-card">
+              <span>Brochure Design Company</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-company-india.php" class="bcp-related-card">
+              <span>Graphic Design Company</span>
+              <span>→</span>
+            </a>
+            <a href="career.php" class="bcp-related-card">
+              <span>Careers at Buttercup</span>
+              <span>→</span>
+            </a>
+            <a href="sitemap.php" class="bcp-related-card">
+              <span>HTML Sitemap</span>
+              <span>→</span>
+            </a>
         </div>
       </div>
     </section>
@@ -1043,6 +938,8 @@
                 <li><a href="pages/case-studies/index.html" class="rwl-link">WORK</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">INDUSTRIES</a></li>
                 <li><a href="pages/blogs/index.html" class="rwl-link">BLOG</a></li>
+                <li><a href="career.php" class="rwl-link">CAREERS</a></li>
+                <li><a href="sitemap.php" class="rwl-link">SITEMAP</a></li>
                 <li><a href="pages/contact/index.html" class="rwl-link">CONTACT</a></li>
               </ul>
             </div>
@@ -1057,6 +954,18 @@
                 <li><a href="pages/services/web-development/index.html" class="rwl-link">WEBSITE DEVELOPMENT</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">PRODUCT BASE</a></li>
                 <li><a href="pages/industries/service-base/index.html" class="rwl-link">SERVICE BASE</a></li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Specialized Solutions -->
+            <div class="rwl-col">
+              <h4 class="rwl-col-title">Solutions</h4>
+              <ul class="rwl-col-links">
+                <li><a href="branding-agency-ahmedabad.php" class="rwl-link">BRANDING AHMEDABAD</a></li>
+                <li><a href="packaging-design-services-india.php" class="rwl-link">PACKAGING DESIGN</a></li>
+                <li><a href="brochure-design-company-india.php" class="rwl-link">BROCHURE DESIGN</a></li>
+                <li><a href="graphic-design-company-india.php" class="rwl-link">GRAPHIC DESIGN CO.</a></li>
+                <li><a href="graphic-design-services-india.php" class="rwl-link">GRAPHIC SERVICES</a></li>
               </ul>
             </div>
 
@@ -1108,11 +1017,84 @@
       </div>
     </footer>
 
+  <script src="js/rocket-footer.js?v=4" defer></script>
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/main.js?v=162" defer></script>
-  <script src="js/rocket-footer.js?v=4" defer></script>
-  <script src="js/ai-assistant.js?v=126" defer></script>
+  <script src="js/ai-assistant.js?v=127" defer></script>
+  <script src="js/loader.js?v=6" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var navWrap = document.getElementById('oxNavWrap');
+      var isDarkHero = document.body.classList.contains('bcp-dark-hero');
+      function syncNavContrast() {
+        if (!navWrap) return;
+        navWrap.classList.remove('at-top');
+        navWrap.classList.add('is-scrolled');
+        if (isDarkHero) navWrap.classList.toggle('bcp-nav-scrolled', window.scrollY > 420);
+      }
+      syncNavContrast();
+      window.addEventListener('scroll', syncNavContrast, { passive: true });
+
+      document.querySelectorAll('[data-action="open-ai"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (typeof window.openButtercupAi === 'function') window.openButtercupAi();
+        });
+      });
+
+      
+      (function(){
+        var pills = document.getElementById('bcpSrvFilter');
+        var grid = document.getElementById('bcpSrvGrid');
+        var sel = document.getElementById('bfScope');
+        if (pills && grid) {
+          pills.querySelectorAll('.bcp-filter-pill').forEach(function(p){
+            p.addEventListener('click', function(){
+              pills.querySelectorAll('.bcp-filter-pill').forEach(function(x){ x.classList.remove('is-active'); });
+              p.classList.add('is-active');
+              var cat = p.dataset.cat;
+              grid.querySelectorAll('.bcp-srv-card').forEach(function(c){
+                c.hidden = !(cat === 'all' || c.dataset.cat === cat);
+              });
+            });
+          });
+        }
+        document.querySelectorAll('.bcp-scope-pick').forEach(function(a){
+          a.addEventListener('click', function(){
+            if (sel && a.dataset.pick) sel.value = a.dataset.pick;
+          });
+        });
+      })();
+    
+
+      var form = document.getElementById('bcpBriefForm');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('bfName').value || '').trim();
+          var email = (document.getElementById('bfEmail').value || '').trim();
+          var phone = (document.getElementById('bfPhone').value || '').trim();
+          var scope = document.getElementById('bfScope').value;
+          var msg = (document.getElementById('bfMsg').value || '').trim();
+          var statusEl = document.getElementById('bcpFormStatus');
+          var ctx = form.dataset.pageContext || 'Website Inquiry';
+
+          var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
+          fetch('https://formsubmit.co/ajax/info@buttercup.in', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
+          }).catch(function () {});
+
+          if (statusEl) {
+            statusEl.style.display = 'block';
+            statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';
+          }
+          form.reset();
+        });
+      }
+    });
+  </script>
 </body>
 </html>

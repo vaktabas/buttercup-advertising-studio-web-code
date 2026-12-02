@@ -1,20 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B0TJGH67H7"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-B0TJGH67H7');
-  </script>
-
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B0TJGH67H7');</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Brochure Design Company in India | Corporate Profiles & Catalogues — Buttercup</title>
-  <meta name="description" content="Leading brochure design company in India crafting high-impact corporate profiles, product catalogues, tri-fold brochures, lookbooks, and interactive PDFs with print-ready perfection." />
-  <meta name="keywords" content="brochure design company india, brochure design services india, corporate brochure design agency ahmedabad, product catalogue design company india, company profile design india" />
+  <title>Brochure Design Company in India | Corporate Profiles &amp; Catalogues — Buttercup</title>
+  <meta name="description" content="Premier brochure design company in India &amp; Ahmedabad. Corporate company profiles, multi-page industrial product catalogues, real estate lookbooks, investor pitch decks &amp; interactive PDFs." />
+  <meta name="keywords" content="brochure design company india, corporate brochure design agency ahmedabad, product catalogue designers india, company profile design agency, annual report design india" />
   <link rel="canonical" href="https://buttercup.in/brochure-design-company-india.php" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Buttercup Advertising Studio" />
@@ -23,38 +16,33 @@
   <meta name="geo.position" content="23.022505;72.571362" />
   <meta name="ICBM" content="23.022505, 72.571362" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Buttercup Advertising Studio" />
-  <meta property="og:title" content="Brochure Design Company in India | Corporate Profiles & Catalogues — Buttercup" />
-  <meta property="og:description" content="Leading brochure design company in India crafting high-impact corporate profiles, product catalogues, tri-fold brochures, lookbooks, and interactive PDFs with print-ready perfection." />
+  <meta property="og:title" content="Brochure Design Company in India | Corporate Profiles &amp; Catalogues — Buttercup" />
+  <meta property="og:description" content="Premier brochure design company in India &amp; Ahmedabad. Corporate company profiles, multi-page industrial product catalogues, real estate lookbooks, investor pitch decks &amp; interactive PDFs." />
   <meta property="og:url" content="https://buttercup.in/brochure-design-company-india.php" />
   <meta property="og:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
   <meta property="og:locale" content="en_IN" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Brochure Design Company in India | Corporate Profiles & Catalogues — Buttercup" />
-  <meta name="twitter:description" content="Leading brochure design company in India crafting high-impact corporate profiles, product catalogues, tri-fold brochures, lookbooks, and interactive PDFs with print-ready perfection." />
+  <meta name="twitter:title" content="Brochure Design Company in India | Corporate Profiles &amp; Catalogues — Buttercup" />
+  <meta name="twitter:description" content="Premier brochure design company in India &amp; Ahmedabad. Corporate company profiles, multi-page industrial product catalogues, real estate lookbooks, investor pitch decks &amp; interactive PDFs." />
   <meta name="twitter:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
 
-  <!-- Favicons -->
   <link rel="icon" type="image/x-icon" href="https://buttercup.in/favicon.ico?v=202611" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://buttercup.in/apple-touch-icon.png?v=202611" />
 
-  <!-- Fonts & Core Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" />
   <link rel="stylesheet" href="css/site.css?v=39" />
-  <link rel="stylesheet" href="css/extra.css?v=250" />
+  <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=1" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
-  <!-- Structured Data (SEO + GEO Knowledge Graph) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -118,14 +106,6 @@
           "name": "Bengaluru"
         },
         {
-          "@type": "City",
-          "name": "Pune"
-        },
-        {
-          "@type": "City",
-          "name": "Hyderabad"
-        },
-        {
           "@type": "Country",
           "name": "India"
         },
@@ -144,7 +124,7 @@
       ],
       "sameAs": [
         "https://www.instagram.com/buttercupadvertisingstudio/",
-        "https://www.linkedin.com/company/buttercup-advertising-studio/?originalSubdomain=in"
+        "https://www.linkedin.com/company/buttercup-advertising-studio/"
       ]
     },
     {
@@ -160,23 +140,21 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Brochure Design Company India",
+          "name": "Brochure Design Company",
           "item": "https://buttercup.in/brochure-design-company-india.php"
         }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://buttercup.in/brochure-design-company-india.php#service",
-      "name": "Brochure & Product Catalogue Design Company India",
-      "serviceType": "Brochure Design, Company Profile Design, Product Catalogue & Editorial Print",
+      "@id": "https://buttercup.in/brochure-design-company-india.php#primary",
+      "name": "Brochure Design Company in India — Corporate Profiles & Catalogues",
+      "description": "Premier brochure design company in India & Ahmedabad. Corporate company profiles, multi-page industrial product catalogues, real estate lookbooks, investor pitch decks & interactive PDFs.",
+      "url": "https://buttercup.in/brochure-design-company-india.php",
       "provider": {
         "@id": "https://buttercup.in/#organization"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      }
+      "serviceType": "Brochure Design Company"
     },
     {
       "@type": "FAQPage",
@@ -184,34 +162,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do you also write the copy and structure content for our corporate brochure?",
+          "name": "Does your brochure design company handle copywriting and infographics too?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Unlike pure layout freelancers who require finalized Word documents, Buttercup Advertising Studio provides end-to-end editorial structuring, B2B copywriting, headline crafting, and technical data organization so your brochure actually persuades buyers."
+            "text": "Yes. Every Buttercup brochure or corporate profile includes narrative flow restructuring, B2B technical copywriting, custom schematic diagrams, and bespoke tables alongside editorial print layout."
           }
         },
         {
           "@type": "Question",
-          "name": "Will we receive both print-ready files and an interactive WhatsApp/email PDF?",
+          "name": "Do we get both press-ready print files and digital sharing PDFs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every brochure project includes two master deliverables: a high-resolution CMYK PDF/X-4 press file (with 3mm bleeds, crop marks, and foil/Spot-UV layers) PLUS an RGB web-optimized clickable PDF ready for email and WhatsApp sharing."
+            "text": "Yes. You receive 300-DPI CMYK offset print-ready PDFs (with bleed, crop marks, and spot finish layers) plus a crisp compressed interactive WhatsApp/web PDF with clickable tables of contents."
           }
         },
         {
           "@type": "Question",
-          "name": "What industries do you design catalogues and brochures for in India?",
+          "name": "What is the turnaround time for a 24-page corporate brochure or catalogue?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We have designed brochures and catalogues across 30+ service sectors and 50+ product categories including pharmaceuticals, industrial manufacturing, real estate, architecture, FMCG, jewellery, textiles, ceramics, IT, and wealth management."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you coordinate with our printing press or recommend paper & finishing specs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. We specify exact GSM paper weights, matte/velvet lamination, metallic foil stamping, embossing, and binding styles, and we review printer proofs to guarantee zero color shift."
+            "text": "Concept cover + interior spread system is delivered in week 1, and full multi-page production finishes within 2–3 weeks depending on SKU photography and content readiness."
           }
         }
       ]
@@ -220,7 +190,7 @@
 }
   </script>
 </head>
-<body class="seo-page-body" data-page="brochure-design-company-india">
+<body class="bcp-page-body" data-page="brochure-design-company-india">
   <div class="ox-nav-wrap at-top" id="oxNavWrap">
     <nav class="ox-nav" aria-label="Main Navigation">
       <a href="index.html" class="ox-brand" data-ox-scroll-top aria-label="Buttercup Advertising Studio">
@@ -677,302 +647,200 @@
     </a>
   </div>
 
-  
+  <main id="bcpMain">
+    <section class="bcp-hero-print">
+        <div class="bcp-wrap">
+          <div class="bcp-print-masthead bcp-mono">
+            <span>PRINT &amp; EDITORIAL EDITION</span>
+            <span>BUTTERCUP ADVERTISING STUDIO · INDIA</span>
+            <span>400+ PUBLICATIONS DELIVERED</span>
+          </div>
+          <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Brochure Design Company India</span></nav>
+          <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,0.75fr);gap:40px;align-items:end;" class="bcp-print-top-split">
+            <h1 class="bcp-h1" style="margin-bottom:0 !important;">Corporate Brochures &amp; <em>Catalogues</em> Built to Close High-Ticket B2B Deals</h1>
+            <div>
+              <p class="bcp-lead" style="margin-bottom:20px !important;">Decision-makers judge enterprise credibility in how clearly your capability is presented. We design company profiles, technical export catalogues, real estate lookbooks, and investor pitch decks across India.</p>
+              <div class="bcp-btn-row">
+                <a href="#quote-form" class="bcp-btn-emerald">Scope a Brochure →</a>
+                <a href="projects/sunflex.html" class="bcp-btn-outline">View Print Case Study</a>
+              </div>
+            </div>
+          </div>
 
-  <main id="seoPageRoot">
-    <!-- Hero -->
-    <section class="seo-hero">
-      <div class="seo-container">
-        <nav class="seo-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span class="sep">/</span>
-          <span>Brochure Design Company India</span>
-        </nav>
-        <div><span class="seo-eyebrow">Editorial Print & Digital Collateral · India</span></div>
-        <h1 class="seo-hero-title">Premier <em>Brochure Design</em> Company in India</h1>
-        <p class="seo-hero-lead">Your brochure stays on a decision-maker’s desk long after a sales meeting ends. We combine sharp B2B copywriting, editorial layout grids, bespoke photography art direction, and tactile print engineering to craft brochures and catalogues that close deals.</p>
-        <div class="seo-hero-actions">
-          <a href="#quote-form" class="seo-btn-primary">Request a Free Quote <span>→</span></a>
-          <button type="button" class="seo-btn-secondary" data-action="open-ai">Ask Buttercup AI ✦</button>
-          <a href="pages/case-studies/index.html" class="seo-btn-ghost">Explore Case Studies</a>
-        </div>
-
-        <!-- GEO Direct-Answer Summary Box -->
-        <div class="seo-geo-summary" role="region" aria-label="Key Facts Summary">
-          <div class="seo-geo-summary__label">✦ Quick Overview — Verified Studio Facts</div>
-          <p>Buttercup Advertising Studio is a specialist brochure and catalogue design company in India (headquartered in Ahmedabad, Gujarat) serving B2B manufacturers, exporters, real estate developers, pharma leaders, and luxury lifestyle brands. We deliver custom company profiles, multi-page product catalogues, tri-fold/gatefold brochures, and interactive digital PDFs in print-ready CMYK PDF/X-4 and web-optimized formats.</p>
-          <div class="seo-geo-facts">
-            <div class="seo-geo-fact"><strong>Formats Crafted</strong>Company Profiles, Catalogues, Bi/Tri-Folds, Lookbooks, Annual Reports</div>
-            <div class="seo-geo-fact"><strong>Print Engineering</strong>CMYK PDF/X-4, 3mm Bleed, Spot UV, Foil Stamping, Emboss & Die-Cut Specs</div>
-            <div class="seo-geo-fact"><strong>Dual Delivery</strong>Press-Ready Print Master + Clickable Interactive Digital PDF</div>
-            <div class="seo-geo-fact"><strong>Turnaround Time</strong>5–14 business days depending on page count & photography</div>
+          <div class="bcp-print-spread">
+            <figure><img src="images/case-studies/parishram/Parishram-5.jpg" alt="Corporate Brochure Spread Design Ahmedabad India" /></figure>
+            <figure><img src="images/case-studies/sunflex/Sunflex-3.jpg" alt="Industrial Export Product Catalogue Print Layout" /></figure>
           </div>
         </div>
+      </section>
 
-        <!-- Studio Proof Strip -->
-        <div class="seo-stats-bar">
-          <div class="seo-stat-item"><span class="seo-stat-num">400+</span><span class="seo-stat-label">Projects Completed</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">30+</span><span class="seo-stat-label">Service Industries</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">50+</span><span class="seo-stat-label">Product Categories</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">95%</span><span class="seo-stat-label">Happy Clients</span></div>
+      <!-- Editorial Numbered Formats Index (Matches Homepage 'Our Services' Aesthetic) -->
+      <section class="bcp-band bcp-band--white">
+        <div class="bcp-wrap">
+          <div class="bcp-kicker">Publication &amp; Sales Collateral Formats</div>
+          <h2 class="bcp-h2" style="margin-bottom:38px !important;">Every Format Engineered for <em>Clarity &amp; Authority</em></h2>
+
+          <div class="bcp-index-row">
+            <div class="bcp-index-row__num">01</div>
+            <h3 class="bcp-index-row__title">Corporate Company Profiles</h3>
+            <p>Flagship 12–48 page enterprise stories integrating leadership profiles, manufacturing capacity diagrams, quality certifications, and global client footprints.</p>
+            <div class="bcp-index-row__specs bcp-mono">Print + Web PDF<br/>2–3 Weeks</div>
+          </div>
+          <div class="bcp-index-row">
+            <div class="bcp-index-row__num">02</div>
+            <h3 class="bcp-index-row__title">Industrial &amp; Export Catalogues</h3>
+            <p>Clear spec matrices for 50 to 500+ SKUs across ceramics, tiles, valves, electricals, machinery, chemicals, and textiles — designed for procurement teams.</p>
+            <div class="bcp-index-row__specs bcp-mono">InDesign Master Grid<br/>Multi-SKU Tables</div>
+          </div>
+          <div class="bcp-index-row">
+            <div class="bcp-index-row__num">03</div>
+            <h3 class="bcp-index-row__title">Real Estate Coffee-Table Lookbooks</h3>
+            <p>Architectural luxury storytelling pairing 3D elevation renders, lifestyle spreads, floor plan schematics, and tactile hardbound finishing.</p>
+            <div class="bcp-index-row__specs bcp-mono">Spot UV &amp; Foil<br/>Showroom Editions</div>
+          </div>
+          <div class="bcp-index-row">
+            <div class="bcp-index-row__num">04</div>
+            <h3 class="bcp-index-row__title">Investor Pitch Decks &amp; Annual Reports</h3>
+            <p>Data visualization, financial callouts, and persuasive executive narratives engineered for Series-A/B fundraising, IPO roadshows, and board reviews.</p>
+            <div class="bcp-index-row__specs bcp-mono">Figma / PPTX / PDF<br/>7–10 Days</div>
+          </div>
+          <div class="bcp-index-row">
+            <div class="bcp-index-row__num">05</div>
+            <h3 class="bcp-index-row__title">Bi-Fold, Tri-Fold &amp; Gatefold Mailers</h3>
+            <p>Trade-show ready compact pocket folders, product datasheets, and exhibitor hand-outs built for instant sales conversations.</p>
+            <div class="bcp-index-row__specs bcp-mono">Die-Cut Pocket<br/>300 GSM Matte</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dark Paper, Binding & Finishing Craft Guide -->
+      <section class="bcp-band bcp-band--dark">
+        <div class="bcp-wrap">
+          <div class="bcp-kicker bcp-kicker--light">Tactile Print Craftsmanship</div>
+          <h2 class="bcp-h2 bcp-h2--white">Specified Down to the <em>Paper GSM &amp; Binding</em></h2>
+          <div class="bcp-pillar-list" style="margin-top:36px;">
+            <div class="bcp-pillar-item">
+              <h3>Paper Stock Architecture</h3>
+              <p>300–350 GSM Art Card / uncoated textured Montblanc / Conqueror cover paired with 130–170 GSM inner spreads for zero bleed-through.</p>
+            </div>
+            <div class="bcp-pillar-item">
+              <h3>Binding Engineering</h3>
+              <p>Center-pin saddle stitch for brisk 8–20p mailers; PUR lay-flat binding &amp; case-bound section sewing for heirloom 64p+ books.</p>
+            </div>
+            <div class="bcp-pillar-item">
+              <h3>Luxury Embellishments</h3>
+              <p>Separate fifth-plate Spot UV, micro-embossing, blind deboss, velvet soft-touch lamination, and copper/gold foil masks included.</p>
+            </div>
+            <div class="bcp-pillar-item">
+              <h3>Dual WhatsApp &amp; Interactive PDF</h3>
+              <p>Every print publication is exported simultaneously as an under-8MB crisp interactive PDF with clickable page jump links.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="bcp-band bcp-band--white" id="faq">
+      <div class="bcp-wrap bcp-faq-split">
+        <div class="bcp-faq-sticky">
+          <div class="bcp-kicker">Brochure & Catalogue FAQs</div>
+          <h2 class="bcp-h2">Print Production, Copy &amp; <em>Catalogue</em> Questions</h2>
+          <p class="bcp-lead">Direct answers for marketing managers and industrial exporters across India.</p>
+          <div class="bcp-btn-row" style="margin-top:24px;">
+            <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
+            <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
+          </div>
+        </div>
+        <div class="bcp-faq-items">
+          
+            <details class="bcp-faq-item" open>
+              <summary>Does your brochure design company handle copywriting and infographics too?</summary>
+              <div class="bcp-faq-item__ans">Yes. Every Buttercup brochure or corporate profile includes narrative flow restructuring, B2B technical copywriting, custom schematic diagrams, and bespoke tables alongside editorial print layout.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Do we get both press-ready print files and digital sharing PDFs?</summary>
+              <div class="bcp-faq-item__ans">Yes. You receive 300-DPI CMYK offset print-ready PDFs (with bleed, crop marks, and spot finish layers) plus a crisp compressed interactive WhatsApp/web PDF with clickable tables of contents.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>What is the turnaround time for a 24-page corporate brochure or catalogue?</summary>
+              <div class="bcp-faq-item__ans">Concept cover + interior spread system is delivered in week 1, and full multi-page production finishes within 2–3 weeks depending on SKU photography and content readiness.</div>
+            </details>
         </div>
       </div>
     </section>
-
-
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Editorial Collateral Suite</div>
-          <h2 class="seo-h2">Types of <em>Brochures &amp; Catalogues</em> We Design</h2>
-          <p class="seo-section-sub">Every brochure is built from scratch — zero Canva or stock templates — engineered around your sales narrative, buyer objections, and brand typography.</p>
-        </div>
-        <div class="seo-grid-3">
-          <div class="seo-card">
-            <span class="seo-card__num">01 · CORPORATE</span>
-            <h3>Company Profile Brochures</h3>
-            <p>Authoritative 8 to 32-page corporate credentials designed for enterprise RFPs, export buyers, institutional investors, and C-suite presentations.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">B2B Credentials</span><span class="seo-tag-chip">Copywriting</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">02 · INDUSTRIAL &amp; RETAIL</span>
-            <h3>Multi-Page Product Catalogues</h3>
-            <p>Clean technical spec tables, SKU matrices, exploded 3D diagrams, and visual indexing for ceramics, hardware, pharma, machinery, and lifestyle catalogues.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Spec Tables</span><span class="seo-tag-chip">100+ Pages</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">03 · COMPACT PRINT</span>
-            <h3>Bi-Fold, Tri-Fold &amp; Gatefold</h3>
-            <p>Scannable trade-show handouts, clinic/hospital service leaflets, and real estate project folders engineered with fold-by-fold visual storytelling.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Trade Shows</span><span class="seo-tag-chip">Die-Cut Folds</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">04 · REAL ESTATE &amp; LUXURY</span>
-            <h3>Architectural &amp; Luxury Lookbooks</h3>
-            <p>Coffee-table quality real estate, jewellery, and hospitality brochures featuring tactile uncoated paper pairings, gold foiling, and Swiss grid elegance.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Spot UV</span><span class="seo-tag-chip">Foil &amp; Emboss</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">05 · DIGITAL SALES</span>
-            <h3>Interactive Digital &amp; WhatsApp PDFs</h3>
-            <p>Lightweight, hyperlinked, mobile-readable digital brochures with clickable table-of-contents, direct WhatsApp/inquiry links, and video embeds.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Clickable Links</span><span class="seo-tag-chip">Fast Share</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">06 · PUBLICATIONS</span>
-            <h3>Annual Reports &amp; Magazines</h3>
-            <p>Executive annual reports, ESG sustainability books, and quarterly corporate magazines combining financial data visualization with refined editorial pacing.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Infographics</span><span class="seo-tag-chip">Data Design</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Print &amp; Production Specs</div>
-          <h2 class="seo-h2">Brochure Format &amp; <em>Deliverable Guide</em></h2>
-        </div>
-        <div class="seo-table-wrap">
-          <table class="seo-table">
-            <thead>
-              <tr><th>Brochure Type</th><th>Ideal Use Case</th><th>Recommended Specs &amp; Finish</th><th>Typical Timeline</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Tri-Fold / Z-Fold (6 Panels)</strong></td><td>Exhibitions, clinics, local marketing</td><td>250–300 GSM Matte Art Paper + Velvet Lamination</td><td>5–7 Business Days</td></tr>
-              <tr><td><strong>Corporate Profile (12–24 Pages)</strong></td><td>Enterprise B2B sales, export meetings</td><td>300 GSM Cover (Spot UV + Emboss) / 170 GSM Inner</td><td>8–12 Business Days</td></tr>
-              <tr><td><strong>Product Catalogue (32–120+ Pages)</strong></td><td>Manufacturers, FMCG, Tiles, Pharma</td><td>Perfect / Section-Sewn Binding + Indexed Tabs</td><td>2–3 Weeks</td></tr>
-              <tr><td><strong>Interactive Digital Brochure</strong></td><td>Email campaigns, LinkedIn &amp; WhatsApp</td><td>Compressed &lt;8MB RGB PDF with Hyperlinks &amp; CTAs</td><td>4–7 Business Days</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section seo-section--dark">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow" style="background:rgba(255,255,255,0.06);border-color:rgba(52,211,153,0.3);color:#34d399;">Editorial Workflow</div>
-          <h2 class="seo-h2">From Raw Brief to <em>Press-Ready Master</em></h2>
-        </div>
-        <div class="seo-process-grid">
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 01</span>
-            <h3>Content Structuring & Copy</h3>
-            <p>We organize your product specs and write persuasive B2B headlines & body copy before layout begins.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 02</span>
-            <h3>Art Direction & Visuals</h3>
-            <p>Custom icons, infographics, photo retouching, or 3D renders aligned with your brand identity.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 03</span>
-            <h3>Grid Layout & Proofing</h3>
-            <p>Spread-by-spread editorial design with interactive digital review links for effortless team feedback.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 04</span>
-            <h3>Pre-Press & Printer Support</h3>
-            <p>CMYK separation, Pantone spot plates, die-lines, and printer coordination so colors print accurately.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Selected Portfolio</div>
-          <h2 class="seo-h2">Featured Editorial &amp; <em>Brand Collateral Work</em></h2>
-          <p class="seo-section-sub">See how our visual systems elevate brochures, catalogues, and multi-touchpoint brand presentations.</p>
-        </div>
-        <div class="seo-work-grid">
-          <a href="projects/sunflex.html" class="seo-work-card">
-            <img src="assets/newhome/media/sunflex.jpg" alt="Sunflex Technical Product Catalogue Design" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Industrial Catalogue & Identity</div>
-              <h3 class="seo-work-card__title">Sunflex</h3>
-              <p class="seo-work-card__desc">Export-grade technical product literature and multi-audience corporate collateral.</p>
+    
+    <section class="bcp-band bcp-band--cream" id="quote-form">
+      <div class="bcp-wrap">
+        <div class="bcp-brief-split">
+          <div>
+            <div class="bcp-kicker">Brochure Brief</div>
+            <h2 class="bcp-h2">Request Your <em>Brochure or Catalogue</em> Scope</h2>
+            <p class="bcp-lead">Share approximate page count, product count, and whether you need both print and interactive digital versions.</p>
+            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+              <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
+              <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
+              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
-          </a>
-          <a href="projects/r-pramodchand.html" class="seo-work-card">
-            <img src="images/case-studies/r-pramodchand/RP-1.jpg" alt="R Pramodchand Corporate Profile Design" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Wealth Management · Editorial Print</div>
-              <h3 class="seo-work-card__title">R Pramodchand</h3>
-              <p class="seo-work-card__desc">Refined advisory corporate brochure and investor presentation collateral.</p>
+          </div>
+          <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Brochure Design Company India">
+            <div class="bcp-field">
+              <label for="bfName">Your Name *</label>
+              <input id="bfName" type="text" required placeholder="Full name" />
             </div>
-          </a>
-          <a href="projects/cinder-ash.html" class="seo-work-card">
-            <img src="assets/newhome/media/parishram.jpg" alt="Parishram Real Estate Brochure & Brand Collateral" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Real Estate & Luxury Print</div>
-              <h3 class="seo-work-card__title">Parishram</h3>
-              <p class="seo-work-card__desc">Architectural brand literature, print guidelines, and high-trust investor decks.</p>
+            <div class="bcp-field">
+              <label for="bfEmail">Work Email *</label>
+              <input id="bfEmail" type="email" required placeholder="name@company.com" />
             </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Geographic Coverage (India &amp; Global)</div>
-          <h2 class="seo-h2">Brochure Design Services Across <em>India &amp; Export Markets</em></h2>
-          <p class="seo-section-sub">Partnering with businesses across every major industrial and commercial hub in India and abroad.</p>
-        </div>
-        <div class="seo-geo-chips">
-          <span class="seo-geo-chip is-primary">Ahmedabad</span>
-          <span class="seo-geo-chip is-primary">Mumbai</span>
-          <span class="seo-geo-chip is-primary">Delhi NCR</span>
-          <span class="seo-geo-chip is-primary">Bengaluru</span>
-          <span class="seo-geo-chip is-primary">Pune</span>
-          <span class="seo-geo-chip is-primary">Surat</span>
-          <span class="seo-geo-chip is-primary">Vadodara</span>
-          <span class="seo-geo-chip is-primary">Rajkot</span>
-          <span class="seo-geo-chip is-primary">Hyderabad</span>
-          <span class="seo-geo-chip is-primary">Chennai</span>
-          <span class="seo-geo-chip">Dubai & Abu Dhabi</span>
-          <span class="seo-geo-chip">London</span>
-          <span class="seo-geo-chip">New York</span>
-          <span class="seo-geo-chip">Toronto</span>
-          <span class="seo-geo-chip">Singapore</span>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section seo-section--white" id="faq">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Frequently Asked Questions</div>
-          <h2 class="seo-h2">Brochure Design Company in India — <em>FAQs</em></h2>
-          <p class="seo-section-sub">Direct, transparent answers crafted for founders, marketing heads, and procurement teams evaluating Buttercup Advertising Studio.</p>
-        </div>
-        <div class="seo-faq-list">
-          <details class="seo-faq-item" open>
-            <summary>Do you also write the copy and structure content for our corporate brochure?</summary>
-            <div class="seo-faq-answer">Yes. Unlike pure layout freelancers who require finalized Word documents, Buttercup Advertising Studio provides end-to-end editorial structuring, B2B copywriting, headline crafting, and technical data organization so your brochure actually persuades buyers.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Will we receive both print-ready files and an interactive WhatsApp/email PDF?</summary>
-            <div class="seo-faq-answer">Every brochure project includes two master deliverables: a high-resolution CMYK PDF/X-4 press file (with 3mm bleeds, crop marks, and foil/Spot-UV layers) PLUS an RGB web-optimized clickable PDF ready for email and WhatsApp sharing.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>What industries do you design catalogues and brochures for in India?</summary>
-            <div class="seo-faq-answer">We have designed brochures and catalogues across 30+ service sectors and 50+ product categories including pharmaceuticals, industrial manufacturing, real estate, architecture, FMCG, jewellery, textiles, ceramics, IT, and wealth management.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Can you coordinate with our printing press or recommend paper & finishing specs?</summary>
-            <div class="seo-faq-answer">Absolutely. We specify exact GSM paper weights, matte/velvet lamination, metallic foil stamping, embossing, and binding styles, and we review printer proofs to guarantee zero color shift.</div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section" id="quote-form">
-      <div class="seo-container">
-        <div class="seo-section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
-          <div class="seo-eyebrow">Start Your Project</div>
-          <h2 class="seo-h2">Request a Free Custom <em>Quote</em></h2>
-          <p class="seo-section-sub">Share your brand goals and deliverables — our senior creative team responds within 24 hours with a tailored scope and timeline.</p>
-        </div>
-        <div class="seo-form-card">
-          <form action="https://api.web3forms.com/submit" method="POST" class="seo-form-grid">
-            <input type="hidden" name="access_key" value="ba5be8bf-4ec9-4044-83fa-e29e82e12a4d" />
-            <input type="hidden" name="_subject" value="Brochure Design Company India Inquiry — Buttercup Advertising Studio" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="text" name="_honey" style="display:none" />
-            <div class="seo-field">
-              <label for="firstName">First Name *</label>
-              <input id="firstName" name="First Name" type="text" required placeholder="Your first name" />
+            <div class="bcp-field">
+              <label for="bfPhone">Phone / WhatsApp *</label>
+              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
             </div>
-            <div class="seo-field">
-              <label for="lastName">Last Name *</label>
-              <input id="lastName" name="Last Name" type="text" required placeholder="Your last name" />
+            <div class="bcp-field">
+              <label for="bfScope">Publication Type</label>
+              <select id="bfScope"><option value="Corporate Company Profile (12–32 Pages)">Corporate Company Profile (12–32 Pages)</option><option value="Product / Industrial Catalogue (32+ Pages)">Product / Industrial Catalogue (32+ Pages)</option><option value="Real Estate Luxury Lookbook">Real Estate Luxury Lookbook</option><option value="Investor Pitch Deck / Annual Report">Investor Pitch Deck / Annual Report</option><option value="Tri-Fold / Sales Folder + Trade Datasheet">Tri-Fold / Sales Folder + Trade Datasheet</option></select>
             </div>
-            <div class="seo-field">
-              <label for="email">Work Email *</label>
-              <input id="email" name="Email" type="email" required placeholder="you@company.com" />
+            <div class="bcp-field is-full">
+              <label for="bfMsg">Project Details & Timeline *</label>
+              <textarea id="bfMsg" required placeholder="Page count estimate, language(s), target trade show or launch date, and whether copywriting is needed..."></textarea>
             </div>
-            <div class="seo-field">
-              <label for="phone">Phone / WhatsApp *</label>
-              <input id="phone" name="Phone Number" type="tel" required placeholder="+91 98250 00000" />
+            <div class="bcp-field is-full">
+              <button type="submit" class="bcp-submit-btn">Get Brochure Quote →</button>
             </div>
-            <div class="seo-field is-full">
-              <label for="details">Tell Us About Your Project *</label>
-              <textarea id="details" name="Project Details" required placeholder="Share brochure type (company profile, product catalogue, tri-fold), estimated page count, and whether you need copywriting or photography..."></textarea>
-            </div>
-            <div class="seo-field is-full">
-              <button type="submit" class="seo-submit-btn">Request a Free Quote →</button>
-            </div>
+            <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
-
-    <!-- Cross-Links to Other SEO & Studio Pages -->
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Explore More</div>
-          <h2 class="seo-h2">Specialized Services &amp; <em>Studio Pages</em></h2>
-        </div>
-        <div class="seo-related-grid">
-          <a href="branding-agency-ahmedabad.php" class="seo-related-link"><span>Branding Agency Ahmedabad</span><span>→</span></a>
-          <a href="packaging-design-services-india.php" class="seo-related-link"><span>Packaging Design Services</span><span>→</span></a>
-          <a href="graphic-design-company-india.php" class="seo-related-link"><span>Graphic Design Company</span><span>→</span></a>
-          <a href="graphic-design-services-india.php" class="seo-related-link"><span>Graphic Design Services</span><span>→</span></a>
-          <a href="career.php" class="seo-related-link"><span>Careers at Buttercup</span><span>→</span></a>
-          <a href="sitemap.php" class="seo-related-link"><span>HTML Sitemap</span><span>→</span></a>
+    
+    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+      <div class="bcp-wrap">
+        <div class="bcp-kicker">Explore More Buttercup Pages</div>
+        <div class="bcp-related-strip">
+          
+            <a href="branding-agency-ahmedabad.php" class="bcp-related-card">
+              <span>Branding Agency Ahmedabad</span>
+              <span>→</span>
+            </a>
+            <a href="packaging-design-services-india.php" class="bcp-related-card">
+              <span>Packaging Design Services</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-company-india.php" class="bcp-related-card">
+              <span>Graphic Design Company</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-services-india.php" class="bcp-related-card">
+              <span>Graphic Design Services</span>
+              <span>→</span>
+            </a>
+            <a href="career.php" class="bcp-related-card">
+              <span>Careers at Buttercup</span>
+              <span>→</span>
+            </a>
+            <a href="sitemap.php" class="bcp-related-card">
+              <span>HTML Sitemap</span>
+              <span>→</span>
+            </a>
         </div>
       </div>
     </section>
@@ -1058,6 +926,8 @@
                 <li><a href="pages/case-studies/index.html" class="rwl-link">WORK</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">INDUSTRIES</a></li>
                 <li><a href="pages/blogs/index.html" class="rwl-link">BLOG</a></li>
+                <li><a href="career.php" class="rwl-link">CAREERS</a></li>
+                <li><a href="sitemap.php" class="rwl-link">SITEMAP</a></li>
                 <li><a href="pages/contact/index.html" class="rwl-link">CONTACT</a></li>
               </ul>
             </div>
@@ -1072,6 +942,18 @@
                 <li><a href="pages/services/web-development/index.html" class="rwl-link">WEBSITE DEVELOPMENT</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">PRODUCT BASE</a></li>
                 <li><a href="pages/industries/service-base/index.html" class="rwl-link">SERVICE BASE</a></li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Specialized Solutions -->
+            <div class="rwl-col">
+              <h4 class="rwl-col-title">Solutions</h4>
+              <ul class="rwl-col-links">
+                <li><a href="branding-agency-ahmedabad.php" class="rwl-link">BRANDING AHMEDABAD</a></li>
+                <li><a href="packaging-design-services-india.php" class="rwl-link">PACKAGING DESIGN</a></li>
+                <li><a href="brochure-design-company-india.php" class="rwl-link">BROCHURE DESIGN</a></li>
+                <li><a href="graphic-design-company-india.php" class="rwl-link">GRAPHIC DESIGN CO.</a></li>
+                <li><a href="graphic-design-services-india.php" class="rwl-link">GRAPHIC SERVICES</a></li>
               </ul>
             </div>
 
@@ -1123,11 +1005,61 @@
       </div>
     </footer>
 
+  <script src="js/rocket-footer.js?v=4" defer></script>
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/main.js?v=162" defer></script>
-  <script src="js/rocket-footer.js?v=4" defer></script>
-  <script src="js/ai-assistant.js?v=126" defer></script>
+  <script src="js/ai-assistant.js?v=127" defer></script>
+  <script src="js/loader.js?v=6" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var navWrap = document.getElementById('oxNavWrap');
+      var isDarkHero = document.body.classList.contains('bcp-dark-hero');
+      function syncNavContrast() {
+        if (!navWrap) return;
+        navWrap.classList.remove('at-top');
+        navWrap.classList.add('is-scrolled');
+        if (isDarkHero) navWrap.classList.toggle('bcp-nav-scrolled', window.scrollY > 420);
+      }
+      syncNavContrast();
+      window.addEventListener('scroll', syncNavContrast, { passive: true });
+
+      document.querySelectorAll('[data-action="open-ai"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (typeof window.openButtercupAi === 'function') window.openButtercupAi();
+        });
+      });
+
+      
+
+      var form = document.getElementById('bcpBriefForm');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('bfName').value || '').trim();
+          var email = (document.getElementById('bfEmail').value || '').trim();
+          var phone = (document.getElementById('bfPhone').value || '').trim();
+          var scope = document.getElementById('bfScope').value;
+          var msg = (document.getElementById('bfMsg').value || '').trim();
+          var statusEl = document.getElementById('bcpFormStatus');
+          var ctx = form.dataset.pageContext || 'Website Inquiry';
+
+          var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
+          fetch('https://formsubmit.co/ajax/info@buttercup.in', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
+          }).catch(function () {});
+
+          if (statusEl) {
+            statusEl.style.display = 'block';
+            statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';
+          }
+          form.reset();
+        });
+      }
+    });
+  </script>
 </body>
 </html>

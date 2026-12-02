@@ -1,20 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B0TJGH67H7"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-B0TJGH67H7');
-  </script>
-
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B0TJGH67H7');</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Packaging Design Services in India | FMCG, 3D & Retail Packaging — Buttercup</title>
-  <meta name="description" content="Award-winning packaging design services in India by Buttercup Advertising Studio. Structural die-lines, 3D renders, FSSAI-compliant FMCG, food, cosmetics & luxury packaging across 50+ categories." />
-  <meta name="keywords" content="packaging design services india, product packaging design company india, fmcg packaging design agency ahmedabad, 3d packaging design india, luxury box and pouch packaging design" />
+  <title>Packaging Design Services in India | FMCG, 3D Boxes &amp; Labels — Buttercup</title>
+  <meta name="description" content="Top packaging design agency in India &amp; Ahmedabad. Custom FMCG pouches, pharma cartons, luxury rigid boxes, cosmetic bottles, FSSAI labels &amp; print-ready die-lines by Buttercup." />
+  <meta name="keywords" content="packaging design services india, fmcg packaging design agency india, product packaging design ahmedabad, 3d packaging design company india, box packaging designers india, label design india" />
   <link rel="canonical" href="https://buttercup.in/packaging-design-services-india.php" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Buttercup Advertising Studio" />
@@ -23,38 +16,33 @@
   <meta name="geo.position" content="23.022505;72.571362" />
   <meta name="ICBM" content="23.022505, 72.571362" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Buttercup Advertising Studio" />
-  <meta property="og:title" content="Packaging Design Services in India | FMCG, 3D & Retail Packaging — Buttercup" />
-  <meta property="og:description" content="Award-winning packaging design services in India by Buttercup Advertising Studio. Structural die-lines, 3D renders, FSSAI-compliant FMCG, food, cosmetics & luxury packaging across 50+ categories." />
+  <meta property="og:title" content="Packaging Design Services in India | FMCG, 3D Boxes &amp; Labels — Buttercup" />
+  <meta property="og:description" content="Top packaging design agency in India &amp; Ahmedabad. Custom FMCG pouches, pharma cartons, luxury rigid boxes, cosmetic bottles, FSSAI labels &amp; print-ready die-lines by Buttercup." />
   <meta property="og:url" content="https://buttercup.in/packaging-design-services-india.php" />
   <meta property="og:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
   <meta property="og:locale" content="en_IN" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Packaging Design Services in India | FMCG, 3D & Retail Packaging — Buttercup" />
-  <meta name="twitter:description" content="Award-winning packaging design services in India by Buttercup Advertising Studio. Structural die-lines, 3D renders, FSSAI-compliant FMCG, food, cosmetics & luxury packaging across 50+ categories." />
+  <meta name="twitter:title" content="Packaging Design Services in India | FMCG, 3D Boxes &amp; Labels — Buttercup" />
+  <meta name="twitter:description" content="Top packaging design agency in India &amp; Ahmedabad. Custom FMCG pouches, pharma cartons, luxury rigid boxes, cosmetic bottles, FSSAI labels &amp; print-ready die-lines by Buttercup." />
   <meta name="twitter:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
 
-  <!-- Favicons -->
   <link rel="icon" type="image/x-icon" href="https://buttercup.in/favicon.ico?v=202611" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://buttercup.in/apple-touch-icon.png?v=202611" />
 
-  <!-- Fonts & Core Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" />
   <link rel="stylesheet" href="css/site.css?v=39" />
-  <link rel="stylesheet" href="css/extra.css?v=250" />
+  <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=1" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
-  <!-- Structured Data (SEO + GEO Knowledge Graph) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -118,14 +106,6 @@
           "name": "Bengaluru"
         },
         {
-          "@type": "City",
-          "name": "Pune"
-        },
-        {
-          "@type": "City",
-          "name": "Hyderabad"
-        },
-        {
           "@type": "Country",
           "name": "India"
         },
@@ -144,7 +124,7 @@
       ],
       "sameAs": [
         "https://www.instagram.com/buttercupadvertisingstudio/",
-        "https://www.linkedin.com/company/buttercup-advertising-studio/?originalSubdomain=in"
+        "https://www.linkedin.com/company/buttercup-advertising-studio/"
       ]
     },
     {
@@ -160,29 +140,21 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Packaging Design Services India",
+          "name": "Packaging Design Services",
           "item": "https://buttercup.in/packaging-design-services-india.php"
         }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://buttercup.in/packaging-design-services-india.php#service",
-      "name": "Packaging Design Services in India",
-      "serviceType": "FMCG Packaging Design, 3D Packaging Renders, Structural Die-Lines & Label Design",
+      "@id": "https://buttercup.in/packaging-design-services-india.php#primary",
+      "name": "Packaging Design Services in India — 3D Die-Lines & Shelf Dominance",
+      "description": "Top packaging design agency in India & Ahmedabad. Custom FMCG pouches, pharma cartons, luxury rigid boxes, cosmetic bottles, FSSAI labels & print-ready die-lines by Buttercup.",
+      "url": "https://buttercup.in/packaging-design-services-india.php",
       "provider": {
         "@id": "https://buttercup.in/#organization"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "price": "59999",
-        "description": "Starting price for custom 3D & print-ready product packaging design sprints."
-      }
+      "serviceType": "Packaging Design Services"
     },
     {
       "@type": "FAQPage",
@@ -190,34 +162,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How much do packaging design services cost in India at Buttercup?",
+          "name": "What deliverables come with your packaging design service in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Custom packaging design sprints at Buttercup Advertising Studio start from ₹59,999, covering shelf research, hero concept creation, 3D photo-realistic renders, and print-ready mechanical keylines. Multi-SKU range adaptations are priced cleanly per additional variant."
+            "text": "Every SKU includes shelf competitor analysis, 3–4 distinctive concept directions, exact structural CAD die-lines tailored to your printer/converter, photo-realistic 3D CGI mockups, barcode/FSSAI layout formatting, and press-ready CMYK + Pantone vector artwork."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you design packaging for both physical supermarkets and Blinkit/Amazon?",
+          "name": "How much does custom FMCG packaging design cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! Every pack is tested at both real-life shelf distance (6 feet) and mobile e-commerce thumbnail size (120px) so product name, flavor, and visual appeal register instantly online and offline."
+            "text": "Packaging design sprints start from ₹59,999 for foundational hero SKU architecture, with economical variant-adaptation pricing for multi-flavor or multi-size SKU extensions."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you provide print-ready cylinder/offset artwork and FSSAI regulatory layout?",
+          "name": "Do you handle US FDA, EU, UK, and FSSAI export packaging compliance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We deliver fully trapped, press-ready CMYK + Pantone artwork overlaid accurately on your printer’s structural die-line, complete with FSSAI license blocks, nutritional tables, barcodes, and embossing/foil mask layers."
+            "text": "Yes. We regularly engineer dual-language and export-ready nutritional panels, ingredient hierarchy, recyclability symbols, and regulatory typography for Indian brands shipping to USA, UK, UAE, and Canada."
           }
         },
         {
           "@type": "Question",
-          "name": "Can you also create 3D product packshots before printing begins?",
+          "name": "Can you design packaging before physical factory cylinders or plates are booked?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! We create studio-grade 3D renders of pouches, bottles, jars, and boxes so you can pitch distributors, run pre-launch ads, and list products on Amazon or Shopify before physical production finishes."
+            "text": "Yes — we deliver studio-grade 3D CGI renders and mockup photography first so your sales team can pitch supermarkets, Amazon marketplaces, and distributors before spending on print cylinders."
           }
         }
       ]
@@ -226,7 +198,7 @@
 }
   </script>
 </head>
-<body class="seo-page-body" data-page="packaging-design-services-india">
+<body class="bcp-page-body bcp-dark-hero" data-page="packaging-design-services-india">
   <div class="ox-nav-wrap at-top" id="oxNavWrap">
     <nav class="ox-nav" aria-label="Main Navigation">
       <a href="index.html" class="ox-brand" data-ox-scroll-top aria-label="Buttercup Advertising Studio">
@@ -683,302 +655,246 @@
     </a>
   </div>
 
-  
+  <main id="bcpMain">
+    <section class="bcp-hero-dark">
+        <div class="bcp-wrap">
+          <nav class="bcp-crumb bcp-crumb--dark" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>Packaging Design Services India</span>
+          </nav>
+          <div style="max-width:920px;">
+            <div class="bcp-kicker bcp-kicker--light">50+ Product Categories · FMCG, Pharma, Beauty &amp; Agro</div>
+            <h1 class="bcp-h1 bcp-h1--white">Packaging Built to Win the <em>3-Second</em> Shelf Battle</h1>
+            <p class="bcp-lead bcp-lead--light">
+              In modern supermarkets and quick-commerce apps across India, shoppers decide in under three seconds. Buttercup combines consumer shelf psychology, structural die-line engineering, tactile print finishes, and photorealistic 3D visualization so your product commands premium pricing on sight.
+            </p>
+            <div class="bcp-btn-row">
+              <a href="#quote-form" class="bcp-btn-emerald">Scope Packaging Project <span>→</span></a>
+              <button type="button" class="bcp-btn-outline-light" data-action="open-ai">Check Packaging Pricing ✦</button>
+            </div>
+          </div>
 
-  <main id="seoPageRoot">
-    <!-- Hero -->
-    <section class="seo-hero">
-      <div class="seo-container">
-        <nav class="seo-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span class="sep">/</span>
-          <span>Packaging Design Services India</span>
-        </nav>
-        <div><span class="seo-eyebrow">The 3-Second Shelf Battle · 50+ Product Categories</span></div>
-        <h1 class="seo-hero-title">Shelf-Winning <em>Packaging Design Services</em> in India</h1>
-        <p class="seo-hero-lead">In modern supermarkets, quick-commerce thumbnails (Blinkit, Zepto, Amazon), and luxury boutiques, your packaging has less than 3 seconds to earn the pick-up. We engineer structural die-lines, tactile print finishes, and bold visual hierarchy that turn browsers into loyal buyers.</p>
-        <div class="seo-hero-actions">
-          <a href="#quote-form" class="seo-btn-primary">Request a Free Quote <span>→</span></a>
-          <button type="button" class="seo-btn-secondary" data-action="open-ai">Ask Buttercup AI ✦</button>
-          <a href="pages/case-studies/index.html" class="seo-btn-ghost">Explore Case Studies</a>
-        </div>
-
-        <!-- GEO Direct-Answer Summary Box -->
-        <div class="seo-geo-summary" role="region" aria-label="Key Facts Summary">
-          <div class="seo-geo-summary__label">✦ Quick Overview — Verified Studio Facts</div>
-          <p>Buttercup Advertising Studio provides end-to-end packaging design services across India (from Ahmedabad, Gujarat) spanning 50+ product categories including Food & Beverages, FMCG, Cosmetics, Wellness, Pharmaceuticals, Jewellery, and Industrial goods. Deliverables include structural die-lines, 3D photo-realistic renders, print-ready CMYK + Pantone artwork, tactile finish specifications (foil, emboss, Spot UV), and FSSAI/FDA regulatory layout compliance.</p>
-          <div class="seo-geo-facts">
-            <div class="seo-geo-fact"><strong>Category Mastery</strong>50+ Product Categories (FMCG, Food, Beauty, Pharma, Luxury)</div>
-            <div class="seo-geo-fact"><strong>Omnichannel Ready</strong>Engineered for Retail Shelves + Amazon/Blinkit/Zepto Thumbnails</div>
-            <div class="seo-geo-fact"><strong>Technical Precision</strong>Exact Die-Lines, Cylinder/Offset Separations & FSSAI Compliance</div>
-            <div class="seo-geo-fact"><strong>3D Visualization</strong>Photo-Realistic 3D CGI Packshots Before You Print a Single Box</div>
+          <div class="bcp-shelf-strip">
+            <a href="projects/grabz.html" class="bcp-shelf-tile">
+              <img src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="Grabz Snacks FMCG Pouch Packaging Design India" />
+              <div class="bcp-shelf-tile__cap"><span>FMCG Pouches</span><strong>Grabz Snacks</strong></div>
+            </a>
+            <a href="projects/tastycrafts.html" class="bcp-shelf-tile">
+              <img src="images/case-studies/tastycrafts/Tastycrafts-4.jpg" alt="Tastycrafts Food Packaging Box Design Ahmedabad" />
+              <div class="bcp-shelf-tile__cap"><span>Packaged Foods</span><strong>Tastycrafts</strong></div>
+            </a>
+            <a href="projects/food-and-faith.html" class="bcp-shelf-tile">
+              <img src="images/case-studies/food-and-faith/FF-2.jpg" alt="Food & Faith Artisanal Packaging Design India" />
+              <div class="bcp-shelf-tile__cap"><span>Gourmet Foods</span><strong>Food &amp; Faith</strong></div>
+            </a>
+            <a href="projects/ark-hair-oil.html" class="bcp-shelf-tile">
+              <img src="images/project-ark-hair-oil.jpg" alt="ARK Hair Oil Cosmetic Bottle Label Packaging" />
+              <div class="bcp-shelf-tile__cap"><span>Beauty &amp; Wellness</span><strong>ARK Hair Oil</strong></div>
+            </a>
           </div>
         </div>
+      </section>
 
-        <!-- Studio Proof Strip -->
-        <div class="seo-stats-bar">
-          <div class="seo-stat-item"><span class="seo-stat-num">400+</span><span class="seo-stat-label">Projects Completed</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">30+</span><span class="seo-stat-label">Service Industries</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">50+</span><span class="seo-stat-label">Product Categories</span></div>
-          <div class="seo-stat-item"><span class="seo-stat-num">95%</span><span class="seo-stat-label">Happy Clients</span></div>
+      <!-- Interactive Format Spec Explorer (Tabs) -->
+      <section class="bcp-band bcp-band--cream">
+        <div class="bcp-wrap">
+          <div style="max-width:740px;margin-bottom:32px;">
+            <div class="bcp-kicker">Interactive Packaging Spec Guide</div>
+            <h2 class="bcp-h2">Select Your Category to Inspect <em>Material &amp; Print</em> Depth</h2>
+          </div>
+
+          <div class="bcp-tab-nav" id="bcpPkgTabs" role="tablist">
+            <button type="button" class="bcp-tab-btn is-active" data-tab="fmcg" role="tab">FMCG Pouches &amp; Snacks</button>
+            <button type="button" class="bcp-tab-btn" data-tab="luxury" role="tab">Rigid Luxury &amp; Gift Boxes</button>
+            <button type="button" class="bcp-tab-btn" data-tab="beauty" role="tab">Cosmetics, Bottles &amp; Jar Labels</button>
+            <button type="button" class="bcp-tab-btn" data-tab="pharma" role="tab">Pharma, Nutraceuticals &amp; Agro</button>
+          </div>
+
+          <div class="bcp-tab-panel is-active" id="pkg-fmcg">
+            <div class="bcp-tab-panel__media"><img src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="FMCG Pouch Packaging Design India" loading="lazy" /></div>
+            <div>
+              <div class="bcp-kicker">Retail Aisle &amp; Quick Commerce</div>
+              <h3 class="bcp-serif" style="font-size:32px;margin:0 0 12px;">Stand-Up Pouches, Pillow Bags &amp; Laminates</h3>
+              <p class="bcp-lead" style="font-size:16px !important;margin-bottom:18px !important;">High-contrast appetite photography, flavor color-coding architecture, clear front-of-pack nutritional claims, and cylinder-ready rotogravure / flexo separation files.</p>
+              <div class="bcp-spec-rows">
+                <div class="bcp-spec-box"><small>Print Tech</small><strong>Rotogravure &amp; CI Flexo 8-Color</strong></div>
+                <div class="bcp-spec-box"><small>Finishes</small><strong>Matte Register + Gloss Spot Window</strong></div>
+                <div class="bcp-spec-box"><small>Compliance</small><strong>FSSAI, Veg Mark, Shelf Barcode</strong></div>
+                <div class="bcp-spec-box"><small>Deliverable</small><strong>Die-Line + 3D E-Com Renders</strong></div>
+              </div>
+              <a href="#quote-form" class="bcp-btn-emerald">Scope FMCG Packaging →</a>
+            </div>
+          </div>
+
+          <div class="bcp-tab-panel" id="pkg-luxury">
+            <div class="bcp-tab-panel__media"><img src="images/case-studies/tastycrafts/Tastycrafts-4.jpg" alt="Rigid Luxury Box Packaging Design" loading="lazy" /></div>
+            <div>
+              <div class="bcp-kicker">Gifting, Jewellery &amp; D2C Unboxing</div>
+              <h3 class="bcp-serif" style="font-size:32px;margin:0 0 12px;">Kappa Board Rigid Cartons &amp; Festive Hampers</h3>
+              <p class="bcp-lead" style="font-size:16px !important;margin-bottom:18px !important;">Engineered structural unboxing geometry with custom EVA foam / paperboard inserts, textured specialty stocks, hot metallic foiling, and multi-level blind embossing.</p>
+              <div class="bcp-spec-rows">
+                <div class="bcp-spec-box"><small>Board Spec</small><strong>1200–1600 GSM Kappa + ITC Cyber</strong></div>
+                <div class="bcp-spec-box"><small>Embellishment</small><strong>Gold/Rose Foil, Deboss &amp; Scodix UV</strong></div>
+                <div class="bcp-spec-box"><small>Engineering</small><strong>1:1 Laser Cutter Die-Line Drawing</strong></div>
+                <div class="bcp-spec-box"><small>Testing</small><strong>3D Open/Close Unboxing Preview</strong></div>
+              </div>
+              <a href="#quote-form" class="bcp-btn-emerald">Scope Luxury Box Design →</a>
+            </div>
+          </div>
+
+          <div class="bcp-tab-panel" id="pkg-beauty">
+            <div class="bcp-tab-panel__media"><img src="images/kriaa-packaging-detail.jpg" alt="Cosmetics Ayurvedic Serum Bottle Label Design India" loading="lazy" /></div>
+            <div>
+              <div class="bcp-kicker">Skincare, Haircare &amp; Botanical Wellness</div>
+              <h3 class="bcp-serif" style="font-size:32px;margin:0 0 12px;">Dropper Labels, Tubes, Frosted Jars &amp; Mono-Cartons</h3>
+              <p class="bcp-lead" style="font-size:16px !important;margin-bottom:18px !important;">Clean luxury clinical typography paired with botanical motifs crafted to stop thumbs on Instagram Ads, Nykaa, Sephora, and Amazon.</p>
+              <div class="bcp-spec-rows">
+                <div class="bcp-spec-box"><small>Substrates</small><strong>PP Waterproof, Metallic BOPP &amp; Kraft</strong></div>
+                <div class="bcp-spec-box"><small>Detail Precision</small><strong>5pt Micro INCI Ingredients Layout</strong></div>
+                <div class="bcp-spec-box"><small>E-Commerce Ready</small><strong>Front + Infographic 3D CGI Angles</strong></div>
+                <div class="bcp-spec-box"><small>Cohesion</small><strong>Linked Inner Carton + Outer Master Box</strong></div>
+              </div>
+              <a href="#quote-form" class="bcp-btn-emerald">Scope Cosmetics Packaging →</a>
+            </div>
+          </div>
+
+          <div class="bcp-tab-panel" id="pkg-pharma">
+            <div class="bcp-tab-panel__media"><img src="images/case-studies/sunflex/Sunflex-2.jpg" alt="Pharma Industrial Agro Packaging Architecture" loading="lazy" /></div>
+            <div>
+              <div class="bcp-kicker">Ethical Pharma, Ayurvedic &amp; Agri-Tech</div>
+              <h3 class="bcp-serif" style="font-size:32px;margin:0 0 12px;">Trust-Engineered Blister Packs, Cans &amp; HDPE Buckets</h3>
+              <p class="bcp-lead" style="font-size:16px !important;margin-bottom:18px !important;">Anti-counterfeit typography systems, crisp clinical hierarchy, farmer-friendly color coding, and multi-variant dosage matrices across dozens of SKUs.</p>
+              <div class="bcp-spec-rows">
+                <div class="bcp-spec-box"><small>Scale</small><strong>Modular 10 to 150+ SKU Systems</strong></div>
+                <div class="bcp-spec-box"><small>Formats</small><strong>HDPE Jugs, Jerrycans, Cartons &amp; Strips</strong></div>
+                <div class="bcp-spec-box"><small>Legibility</small><strong>Prescription &amp; Export Label Clarity</strong></div>
+                <div class="bcp-spec-box"><small>Print Guard</small><strong>Color Swatch &amp; Pantone Calibration</strong></div>
+              </div>
+              <a href="#quote-form" class="bcp-btn-emerald">Scope Pharma / Agro Packaging →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Production Pipeline (Dark Contrast Band) -->
+      <section class="bcp-band bcp-band--dark">
+        <div class="bcp-wrap">
+          <div class="bcp-kicker bcp-kicker--light">Concept to Press Floor</div>
+          <h2 class="bcp-h2 bcp-h2--white">Built for Printers — Not Just <em>Mockup Presentations</em></h2>
+          <div class="bcp-pillar-list" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:36px;">
+            <div class="bcp-pillar-item"><span class="bcp-mono" style="color:#34d399;font-size:12px;">PHASE 01</span><h3 style="margin-top:8px !important;">Retail Audit &amp; Positioning</h3><p>Shelf eye-tracking review against direct Amazon and supermarket competitors.</p></div>
+            <div class="bcp-pillar-item"><span class="bcp-mono" style="color:#34d399;font-size:12px;">PHASE 02</span><h3 style="margin-top:8px !important;">Hero Concept + 3D CGI</h3><p>Photorealistic front/back/angle renders so stakeholders see the physical object early.</p></div>
+            <div class="bcp-pillar-item"><span class="bcp-mono" style="color:#34d399;font-size:12px;">PHASE 03</span><h3 style="margin-top:8px !important;">CAD Die-Line &amp; Variants</h3><p>Exact bleed, trap, fold tolerances, and rapid flavor/SKU color rollouts.</p></div>
+            <div class="bcp-pillar-item"><span class="bcp-mono" style="color:#34d399;font-size:12px;">PHASE 04</span><h3 style="margin-top:8px !important;">Pre-Press Supervision</h3><p>Direct coordination with your cylinder engraver, foil vendor, and carton printer.</p></div>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="bcp-band bcp-band--white" id="faq">
+      <div class="bcp-wrap bcp-faq-split">
+        <div class="bcp-faq-sticky">
+          <div class="bcp-kicker">Packaging Design FAQs</div>
+          <h2 class="bcp-h2">Questions on Cost, Die-Lines &amp; <em>3D Renders</em></h2>
+          <p class="bcp-lead">Clear answers for FMCG founders, D2C teams, and pharmaceutical buyers across India.</p>
+          <div class="bcp-btn-row" style="margin-top:24px;">
+            <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
+            <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
+          </div>
+        </div>
+        <div class="bcp-faq-items">
+          
+            <details class="bcp-faq-item" open>
+              <summary>What deliverables come with your packaging design service in India?</summary>
+              <div class="bcp-faq-item__ans">Every SKU includes shelf competitor analysis, 3–4 distinctive concept directions, exact structural CAD die-lines tailored to your printer/converter, photo-realistic 3D CGI mockups, barcode/FSSAI layout formatting, and press-ready CMYK + Pantone vector artwork.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>How much does custom FMCG packaging design cost?</summary>
+              <div class="bcp-faq-item__ans">Packaging design sprints start from ₹59,999 for foundational hero SKU architecture, with economical variant-adaptation pricing for multi-flavor or multi-size SKU extensions.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Do you handle US FDA, EU, UK, and FSSAI export packaging compliance?</summary>
+              <div class="bcp-faq-item__ans">Yes. We regularly engineer dual-language and export-ready nutritional panels, ingredient hierarchy, recyclability symbols, and regulatory typography for Indian brands shipping to USA, UK, UAE, and Canada.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Can you design packaging before physical factory cylinders or plates are booked?</summary>
+              <div class="bcp-faq-item__ans">Yes — we deliver studio-grade 3D CGI renders and mockup photography first so your sales team can pitch supermarkets, Amazon marketplaces, and distributors before spending on print cylinders.</div>
+            </details>
         </div>
       </div>
     </section>
-
-
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Packaging Formats &amp; Categories</div>
-          <h2 class="seo-h2">Packaging Built for <em>Retail &amp; Quick-Commerce</em></h2>
-          <p class="seo-section-sub">Every form factor requires distinct engineering — from flexible gravure snack pouches to luxury rigid magnetic boxes and pharma blister cartons.</p>
-        </div>
-        <div class="seo-grid-3">
-          <div class="seo-card">
-            <span class="seo-card__num">01 · FMCG &amp; FOOD</span>
-            <h3>Food, Snacks &amp; Beverage Packaging</h3>
-            <p>Appetite-appeal art direction, stand-up pouches, pillow packs, beverage cans, spice jars, and multi-SKU range systems built to pop on crowded grocery aisles.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">FSSAI Ready</span><span class="seo-tag-chip">SKU Ranges</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">02 · BEAUTY &amp; D2C</span>
-            <h3>Cosmetics, Skincare &amp; Wellness</h3>
-            <p>Minimalist bottles, dropper labels, cosmetic mono-cartons, and Instagram-worthy unboxing experiences tailored for luxury D2C beauty &amp; ayurveda brands.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Unboxing UX</span><span class="seo-tag-chip">Tactile Finish</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">03 · LUXURY RIGID</span>
-            <h3>Gift Boxes, Confectionery &amp; Jewellery</h3>
-            <p>Bespoke rigid boxes, drawer sleeves, gold/rose-gold hot foil stamping, debossing, and custom inner trays crafted for festive gifting &amp; premium retail.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Hot Foil</span><span class="seo-tag-chip">Rigid Boxes</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">04 · HEALTHCARE</span>
-            <h3>Pharmaceutical &amp; Nutraceutical Packs</h3>
-            <p>High-trust clinical hierarchy, supplement jar labels, blister foils, and regulatory-accurate secondary cartons designed for doctor &amp; patient confidence.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">FDA / CDSCO</span><span class="seo-tag-chip">Clear Hierarchy</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">05 · 3D CGI</span>
-            <h3>3D Packaging Renders &amp; Mockups</h3>
-            <p>Studio-grade 3D packshots of jars, pouches, bottles, and cartons for Amazon A+ content, Blinkit listings, distributor pitch decks, and pre-launch ads.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Amazon A+</span><span class="seo-tag-chip">3D Renders</span></div>
-          </div>
-          <div class="seo-card">
-            <span class="seo-card__num">06 · INDUSTRIAL &amp; EXPORT</span>
-            <h3>Lubricants, Agro &amp; Export Cartons</h3>
-            <p>Durable Jerry-can labels, agro-chemical packs, hardware boxes, and international export shipper cartons built to meet global compliance standards.</p>
-            <div class="seo-card-tags"><span class="seo-tag-chip">Export Specs</span><span class="seo-tag-chip">Multi-Language</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Technical Print Precision</div>
-          <h2 class="seo-h2">Packaging Print &amp; <em>Compliance Checklist</em></h2>
-        </div>
-        <div class="seo-table-wrap">
-          <table class="seo-table">
-            <thead>
-              <tr><th>Technical Layer</th><th>What Buttercup Delivers</th><th>Why It Matters</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Structural Die-Lines</strong></td><td>1:1 millimeter-accurate CAD/vector keylines with glue flaps &amp; crease marks</td><td>Zero cutting misalignment or production waste at the print press</td></tr>
-              <tr><td><strong>Print Separations</strong></td><td>CMYK + Pantone Spot + White Ink / Metallic Foil / Spot UV masks</td><td>Consistent brand colors across rotogravure, offset &amp; flexo cylinders</td></tr>
-              <tr><td><strong>Regulatory Layout</strong></td><td>Clean FSSAI / Veg-NonVeg dot, nutrition tables, barcodes &amp; export icons</td><td>Faster legal sign-off without cluttering the front-of-pack beauty</td></tr>
-              <tr><td><strong>3D Packshots</strong></td><td>High-resolution transparent PNG &amp; lifestyle 3D product renders</td><td>Launch ads and e-commerce listings weeks before physical stock arrives</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section seo-section--dark">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow" style="background:rgba(255,255,255,0.06);border-color:rgba(52,211,153,0.3);color:#34d399;">3-Second Shelf Methodology</div>
-          <h2 class="seo-h2">How We Engineer <em>High-Selling Packaging</em></h2>
-        </div>
-        <div class="seo-process-grid">
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 01</span>
-            <h3>Shelf & Competitor Audit</h3>
-            <p>Analyze rival packs in retail aisles and Blinkit/Amazon thumbnails to identify visual white space.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 02</span>
-            <h3>Hero Concept & Range System</h3>
-            <p>Design the flagship SKU first alongside color-coding architecture so adding 5 or 50 flavors stays effortless.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 03</span>
-            <h3>3D Realism & Refinement</h3>
-            <p>Review realistic 3D renders from every angle to perfect scale, legibility, and shelf impact.</p>
-          </div>
-          <div class="seo-process-step">
-            <span class="seo-step-num">STEP 04</span>
-            <h3>Press-Ready Keyline Files</h3>
-            <p>Deliver print-separated master files, Pantone codes, and finish callouts ready for your converter.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Selected Portfolio</div>
-          <h2 class="seo-h2">Packaging Case Studies That <em>Win Shelves</em></h2>
-          <p class="seo-section-sub">Explore real FMCG, food, and luxury packaging transformations designed by Buttercup Advertising Studio.</p>
-        </div>
-        <div class="seo-work-grid">
-          <a href="projects/eon-studio.html" class="seo-work-card">
-            <img src="assets/newhome/media/grabz.jpg" alt="Grabz FMCG Packaging Design India" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">FMCG · Snack Packaging</div>
-              <h3 class="seo-work-card__title">Grabz</h3>
-              <p class="seo-work-card__desc">High-energy snack packaging range designed for unmistakable retail shelf pop.</p>
+    
+    <section class="bcp-band bcp-band--cream" id="quote-form">
+      <div class="bcp-wrap">
+        <div class="bcp-brief-split">
+          <div>
+            <div class="bcp-kicker">Packaging Inquiry</div>
+            <h2 class="bcp-h2">Get Your Packaging <em>Estimate</em> &amp; Timeline</h2>
+            <p class="bcp-lead">Tell us your product category, approximate SKU count, and whether you need structural die-lines + 3D renders.</p>
+            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+              <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
+              <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
+              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
-          </a>
-          <a href="projects/studio-verra.html" class="seo-work-card">
-            <img src="assets/newhome/media/vilasa-ambrosia.jpg" alt="Vilasa Ambrosia Luxury Packaging Design" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Luxury · Gifting & Boxes</div>
-              <h3 class="seo-work-card__title">Vilasa Ambrosia</h3>
-              <p class="seo-work-card__desc">Opulent luxury packaging system combining refined motifs with premium tactile finishes.</p>
+          </div>
+          <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Packaging Design Services India">
+            <div class="bcp-field">
+              <label for="bfName">Your Name *</label>
+              <input id="bfName" type="text" required placeholder="Full name" />
             </div>
-          </a>
-          <a href="projects/food-and-faith.html" class="seo-work-card">
-            <img src="assets/newhome/media/food-and-faith.jpg" alt="Food & Faith Food Packaging Design" loading="lazy" decoding="async" />
-            <div class="seo-work-card__body">
-              <div class="seo-work-card__meta">Food & Beverages · Retail Range</div>
-              <h3 class="seo-work-card__title">Food & Faith</h3>
-              <p class="seo-work-card__desc">Authentic, warm food packaging system built for modern retail and D2C trust.</p>
+            <div class="bcp-field">
+              <label for="bfEmail">Work Email *</label>
+              <input id="bfEmail" type="email" required placeholder="name@company.com" />
             </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Geographic Coverage (India &amp; Global)</div>
-          <h2 class="seo-h2">Packaging Design Partner Across <em>India &amp; Export Brands</em></h2>
-          <p class="seo-section-sub">Working with FMCG manufacturers, D2C founders, and exporters across India, the Middle East, Europe, and North America.</p>
-        </div>
-        <div class="seo-geo-chips">
-          <span class="seo-geo-chip is-primary">Ahmedabad</span>
-          <span class="seo-geo-chip is-primary">Mumbai</span>
-          <span class="seo-geo-chip is-primary">Delhi NCR</span>
-          <span class="seo-geo-chip is-primary">Bengaluru</span>
-          <span class="seo-geo-chip is-primary">Pune</span>
-          <span class="seo-geo-chip is-primary">Surat</span>
-          <span class="seo-geo-chip is-primary">Rajkot</span>
-          <span class="seo-geo-chip is-primary">Indore</span>
-          <span class="seo-geo-chip is-primary">Hyderabad</span>
-          <span class="seo-geo-chip is-primary">Jaipur</span>
-          <span class="seo-geo-chip">Dubai & GCC Exports</span>
-          <span class="seo-geo-chip">UK & EU Markets</span>
-          <span class="seo-geo-chip">USA (FDA Label Ready)</span>
-          <span class="seo-geo-chip">Canada</span>
-          <span class="seo-geo-chip">Singapore</span>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section seo-section--white" id="faq">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Frequently Asked Questions</div>
-          <h2 class="seo-h2">Packaging Design Services in India — <em>FAQs</em></h2>
-          <p class="seo-section-sub">Direct, transparent answers crafted for founders, marketing heads, and procurement teams evaluating Buttercup Advertising Studio.</p>
-        </div>
-        <div class="seo-faq-list">
-          <details class="seo-faq-item" open>
-            <summary>How much do packaging design services cost in India at Buttercup?</summary>
-            <div class="seo-faq-answer">Custom packaging design sprints at Buttercup Advertising Studio start from ₹59,999, covering shelf research, hero concept creation, 3D photo-realistic renders, and print-ready mechanical keylines. Multi-SKU range adaptations are priced cleanly per additional variant.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Do you design packaging for both physical supermarkets and Blinkit/Amazon?</summary>
-            <div class="seo-faq-answer">Yes! Every pack is tested at both real-life shelf distance (6 feet) and mobile e-commerce thumbnail size (120px) so product name, flavor, and visual appeal register instantly online and offline.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Do you provide print-ready cylinder/offset artwork and FSSAI regulatory layout?</summary>
-            <div class="seo-faq-answer">Yes. We deliver fully trapped, press-ready CMYK + Pantone artwork overlaid accurately on your printer’s structural die-line, complete with FSSAI license blocks, nutritional tables, barcodes, and embossing/foil mask layers.</div>
-          </details>
-          <details class="seo-faq-item">
-            <summary>Can you also create 3D product packshots before printing begins?</summary>
-            <div class="seo-faq-answer">Yes! We create studio-grade 3D renders of pouches, bottles, jars, and boxes so you can pitch distributors, run pre-launch ads, and list products on Amazon or Shopify before physical production finishes.</div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="seo-section" id="quote-form">
-      <div class="seo-container">
-        <div class="seo-section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
-          <div class="seo-eyebrow">Start Your Project</div>
-          <h2 class="seo-h2">Request a Free Custom <em>Quote</em></h2>
-          <p class="seo-section-sub">Share your brand goals and deliverables — our senior creative team responds within 24 hours with a tailored scope and timeline.</p>
-        </div>
-        <div class="seo-form-card">
-          <form action="https://api.web3forms.com/submit" method="POST" class="seo-form-grid">
-            <input type="hidden" name="access_key" value="ba5be8bf-4ec9-4044-83fa-e29e82e12a4d" />
-            <input type="hidden" name="_subject" value="Packaging Design Services India Inquiry — Buttercup Advertising Studio" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="text" name="_honey" style="display:none" />
-            <div class="seo-field">
-              <label for="firstName">First Name *</label>
-              <input id="firstName" name="First Name" type="text" required placeholder="Your first name" />
+            <div class="bcp-field">
+              <label for="bfPhone">Phone / WhatsApp *</label>
+              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
             </div>
-            <div class="seo-field">
-              <label for="lastName">Last Name *</label>
-              <input id="lastName" name="Last Name" type="text" required placeholder="Your last name" />
+            <div class="bcp-field">
+              <label for="bfScope">Packaging Format</label>
+              <select id="bfScope"><option value="FMCG Pouch / Stand-up Pack">FMCG Pouch / Stand-up Pack</option><option value="Mono Carton / Rigid Gift Box">Mono Carton / Rigid Gift Box</option><option value="Cosmetic Bottle / Jar Labels">Cosmetic Bottle / Jar Labels</option><option value="Pharmaceutical / Nutraceutical Line">Pharmaceutical / Nutraceutical Line</option><option value="Agro / Industrial HDPE Pack">Agro / Industrial HDPE Pack</option><option value="Complete Identity + Packaging Launch">Complete Identity + Packaging Launch</option></select>
             </div>
-            <div class="seo-field">
-              <label for="email">Work Email *</label>
-              <input id="email" name="Email" type="email" required placeholder="you@company.com" />
+            <div class="bcp-field is-full">
+              <label for="bfMsg">Project Details & Timeline *</label>
+              <textarea id="bfMsg" required placeholder="Number of SKUs, product type, target retail channels (D2C / Supermarket / Export), and launch date..."></textarea>
             </div>
-            <div class="seo-field">
-              <label for="phone">Phone / WhatsApp *</label>
-              <input id="phone" name="Phone Number" type="tel" required placeholder="+91 98250 00000" />
+            <div class="bcp-field is-full">
+              <button type="submit" class="bcp-submit-btn">Request Packaging Proposal →</button>
             </div>
-            <div class="seo-field is-full">
-              <label for="details">Tell Us About Your Project *</label>
-              <textarea id="details" name="Project Details" required placeholder="Tell us your product category (food, cosmetics, pharma, FMCG), packaging format (pouch, box, jar, bottle), and number of SKUs..."></textarea>
-            </div>
-            <div class="seo-field is-full">
-              <button type="submit" class="seo-submit-btn">Request a Free Quote →</button>
-            </div>
+            <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
-
-    <!-- Cross-Links to Other SEO & Studio Pages -->
-    <section class="seo-section seo-section--white">
-      <div class="seo-container">
-        <div class="seo-section-head">
-          <div class="seo-eyebrow">Explore More</div>
-          <h2 class="seo-h2">Specialized Services &amp; <em>Studio Pages</em></h2>
-        </div>
-        <div class="seo-related-grid">
-          <a href="branding-agency-ahmedabad.php" class="seo-related-link"><span>Branding Agency Ahmedabad</span><span>→</span></a>
-          <a href="brochure-design-company-india.php" class="seo-related-link"><span>Brochure Design Company</span><span>→</span></a>
-          <a href="graphic-design-company-india.php" class="seo-related-link"><span>Graphic Design Company</span><span>→</span></a>
-          <a href="graphic-design-services-india.php" class="seo-related-link"><span>Graphic Design Services</span><span>→</span></a>
-          <a href="career.php" class="seo-related-link"><span>Careers at Buttercup</span><span>→</span></a>
-          <a href="sitemap.php" class="seo-related-link"><span>HTML Sitemap</span><span>→</span></a>
+    
+    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+      <div class="bcp-wrap">
+        <div class="bcp-kicker">Explore More Buttercup Pages</div>
+        <div class="bcp-related-strip">
+          
+            <a href="branding-agency-ahmedabad.php" class="bcp-related-card">
+              <span>Branding Agency Ahmedabad</span>
+              <span>→</span>
+            </a>
+            <a href="brochure-design-company-india.php" class="bcp-related-card">
+              <span>Brochure Design Company</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-company-india.php" class="bcp-related-card">
+              <span>Graphic Design Company</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-services-india.php" class="bcp-related-card">
+              <span>Graphic Design Services</span>
+              <span>→</span>
+            </a>
+            <a href="career.php" class="bcp-related-card">
+              <span>Careers at Buttercup</span>
+              <span>→</span>
+            </a>
+            <a href="sitemap.php" class="bcp-related-card">
+              <span>HTML Sitemap</span>
+              <span>→</span>
+            </a>
         </div>
       </div>
     </section>
@@ -1064,6 +980,8 @@
                 <li><a href="pages/case-studies/index.html" class="rwl-link">WORK</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">INDUSTRIES</a></li>
                 <li><a href="pages/blogs/index.html" class="rwl-link">BLOG</a></li>
+                <li><a href="career.php" class="rwl-link">CAREERS</a></li>
+                <li><a href="sitemap.php" class="rwl-link">SITEMAP</a></li>
                 <li><a href="pages/contact/index.html" class="rwl-link">CONTACT</a></li>
               </ul>
             </div>
@@ -1078,6 +996,18 @@
                 <li><a href="pages/services/web-development/index.html" class="rwl-link">WEBSITE DEVELOPMENT</a></li>
                 <li><a href="pages/industries/product-base/index.html" class="rwl-link">PRODUCT BASE</a></li>
                 <li><a href="pages/industries/service-base/index.html" class="rwl-link">SERVICE BASE</a></li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Specialized Solutions -->
+            <div class="rwl-col">
+              <h4 class="rwl-col-title">Solutions</h4>
+              <ul class="rwl-col-links">
+                <li><a href="branding-agency-ahmedabad.php" class="rwl-link">BRANDING AHMEDABAD</a></li>
+                <li><a href="packaging-design-services-india.php" class="rwl-link">PACKAGING DESIGN</a></li>
+                <li><a href="brochure-design-company-india.php" class="rwl-link">BROCHURE DESIGN</a></li>
+                <li><a href="graphic-design-company-india.php" class="rwl-link">GRAPHIC DESIGN CO.</a></li>
+                <li><a href="graphic-design-services-india.php" class="rwl-link">GRAPHIC SERVICES</a></li>
               </ul>
             </div>
 
@@ -1129,11 +1059,75 @@
       </div>
     </footer>
 
+  <script src="js/rocket-footer.js?v=4" defer></script>
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/main.js?v=162" defer></script>
-  <script src="js/rocket-footer.js?v=4" defer></script>
-  <script src="js/ai-assistant.js?v=126" defer></script>
+  <script src="js/ai-assistant.js?v=127" defer></script>
+  <script src="js/loader.js?v=6" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var navWrap = document.getElementById('oxNavWrap');
+      var isDarkHero = document.body.classList.contains('bcp-dark-hero');
+      function syncNavContrast() {
+        if (!navWrap) return;
+        navWrap.classList.remove('at-top');
+        navWrap.classList.add('is-scrolled');
+        if (isDarkHero) navWrap.classList.toggle('bcp-nav-scrolled', window.scrollY > 420);
+      }
+      syncNavContrast();
+      window.addEventListener('scroll', syncNavContrast, { passive: true });
+
+      document.querySelectorAll('[data-action="open-ai"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (typeof window.openButtercupAi === 'function') window.openButtercupAi();
+        });
+      });
+
+      
+      (function(){
+        var nav = document.getElementById('bcpPkgTabs');
+        if (!nav) return;
+        nav.querySelectorAll('.bcp-tab-btn').forEach(function(btn){
+          btn.addEventListener('click', function(){
+            nav.querySelectorAll('.bcp-tab-btn').forEach(function(b){ b.classList.remove('is-active'); });
+            btn.classList.add('is-active');
+            document.querySelectorAll('.bcp-tab-panel').forEach(function(p){ p.classList.remove('is-active'); });
+            var target = document.getElementById('pkg-' + btn.dataset.tab);
+            if (target) target.classList.add('is-active');
+          });
+        });
+      })();
+    
+
+      var form = document.getElementById('bcpBriefForm');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('bfName').value || '').trim();
+          var email = (document.getElementById('bfEmail').value || '').trim();
+          var phone = (document.getElementById('bfPhone').value || '').trim();
+          var scope = document.getElementById('bfScope').value;
+          var msg = (document.getElementById('bfMsg').value || '').trim();
+          var statusEl = document.getElementById('bcpFormStatus');
+          var ctx = form.dataset.pageContext || 'Website Inquiry';
+
+          var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
+          fetch('https://formsubmit.co/ajax/info@buttercup.in', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
+          }).catch(function () {});
+
+          if (statusEl) {
+            statusEl.style.display = 'block';
+            statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';
+          }
+          form.reset();
+        });
+      }
+    });
+  </script>
 </body>
 </html>

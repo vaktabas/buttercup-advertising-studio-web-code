@@ -14,15 +14,27 @@
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule \.php$ - [L]
 
+  # Guard our 7 live PHP pages from ever hitting legacy 301 rules
+  RewriteRule ^(branding-agency-ahmedabad|brochure-design-company-india|career|graphic-design-company-india|sitemap|graphic-design-services-india|packaging-design-services-india)\.php/?$ - [L,NC]
+
   # 0b. Legacy PHP Website 301 Redirects (SEO Equity Preservation — never touches existing .php files)
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^sitemap\.php/?$ /sitemap.xml [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(career|careers|about|about-us|team|company|who-we-are)\.php/?$ /pages/about/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(contact|contact-us|inquiry|enquiry|quote)\.php/?$ /pages/contact/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(work|works|portfolio|projects|case-studies|case-study|clients)\.php/?$ /pages/case-studies/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(blog|blogs)\.php/?$ /pages/blogs/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(privacy|privacy-policy|terms|terms-and-conditions)\.php/?$ /pages/terms/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(brochure|graphic-design|packaging|logo|visual-identity|corporate-identity|catalogue|print-design|exhibition)[^/]*\.php/?$ /pages/services/visual-identity/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(branding|brand|advertising|creative-agency|services)[^/]*\.php/?$ /pages/services/brand-strategy/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(marketing|digital-marketing|social-media|campaign|seo|web-design|website)[^/]*\.php/?$ /pages/services/marketing-communication/ [R=301,L,NC]
 
   # 1. Google SEO: /blog and /blog/ go to Home Page (or Blogs)
