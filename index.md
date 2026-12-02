@@ -15,27 +15,23 @@ We walk the whole journey with a brand — often from the first word of its name
 - Brand architecture & core pillars
 - Audience persona & tone of voice
 - Strategic positioning manifesto
-- *Starting at ₹49,999*
 
 ### 2. [Visual Identity](https://buttercup.in/pages/services/visual-identity/)
 - Bespoke logo mark & wordmark system
 - Typography hierarchy & color psychology
 - Comprehensive brand guideline book
 - Packaging, stationery & design collateral
-- *Starting at ₹74,999*
 
 ### 3. [Brand Communication](https://buttercup.in/pages/services/marketing-communication/)
 - Multi-channel campaign concepts
 - Creative copywriting & narrative direction
 - Interactive web direction & digital assets
 - Full creative direction supervision
-- *Starting at ₹99,999*
 
 ## Key Pages
 - [Explore Selected Work / Case Studies](https://buttercup.in/pages/case-studies/)
 - [Product Base Industries](https://buttercup.in/pages/industries/product-base/)
 - [Service Base Industries](https://buttercup.in/pages/industries/service-base/)
-- [Pricing & Packages](https://buttercup.in/pages/pricing/)
 - [About Studio](https://buttercup.in/pages/about/)
 - [Blogs & Creative Journals](https://buttercup.in/pages/blogs/)
 - [Contact & Quotations](https://buttercup.in/pages/contact/)

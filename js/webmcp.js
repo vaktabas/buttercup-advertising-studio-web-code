@@ -32,7 +32,7 @@
 
         navigator.modelContext.registerTool({
           name: "getAgencyServices",
-          description: "Get service details, packages, and pricing from Buttercup Advertising Studio.",
+          description: "Get service details and capabilities from Buttercup Advertising Studio.",
           inputSchema: {
             type: "object",
             properties: {
@@ -49,11 +49,11 @@
               location: "Ahmedabad, Gujarat, India",
               email: "info@buttercup.in",
               phone: "+91 99250 34404",
-              packages: [
-                { name: "Brand Strategy", startingPrice: "₹49,999", url: "https://buttercup.in/pages/services/brand-strategy/" },
-                { name: "Visual Identity", startingPrice: "₹74,999", url: "https://buttercup.in/pages/services/visual-identity/" },
-                { name: "Brand Communication", startingPrice: "₹99,999", url: "https://buttercup.in/pages/services/marketing-communication/" },
-                { name: "Website Development", startingPrice: "₹69,999", url: "https://buttercup.in/pages/services/web-development/" }
+              services: [
+                { name: "Brand Strategy", scope: "Custom Sprint (2-4 weeks)", url: "https://buttercup.in/pages/services/brand-strategy/" },
+                { name: "Visual Identity", scope: "Custom Brand System", url: "https://buttercup.in/pages/services/visual-identity/" },
+                { name: "Brand Communication", scope: "Omnichannel Campaigns", url: "https://buttercup.in/pages/services/marketing-communication/" },
+                { name: "Website Development", scope: "Custom Digital & UI/UX", url: "https://buttercup.in/pages/services/web-development/" }
               ]
             };
           }

@@ -77,8 +77,8 @@
   RewriteRule ^(industries/)?(product-base|products|fmcg|food-and-beverages)(/.*)?$ /pages/industries/product-base/ [R=301,L,NC]
   RewriteRule ^(industries|industry|sectors|service-base)(/.*)?$ /pages/industries/service-base/ [R=301,L,NC]
 
-  # 8. Pricing & Legal pages
-  RewriteRule ^pricing(/.*)?$ /pages/pricing/ [R=301,L,NC]
+  # 8. Redirect removed pricing routes to Contact / Custom Quote + Legal pages
+  RewriteRule ^(pages/)?pricing(/.*)?$ /pages/contact/ [R=301,L,NC]
   RewriteRule ^(terms|terms-and-conditions|terms-of-service)(/.*)?$ /pages/terms/ [R=301,L,NC]
   RewriteRule ^(privacy|privacy-policy|licenses)(/.*)?$ /utilities/licenses.html [R=301,L,NC]
 

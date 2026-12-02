@@ -178,10 +178,10 @@
         },
         {
           "@type": "Question",
-          "name": "How much does branding cost at a top Ahmedabad branding agency?",
+          "name": "How are branding and packaging projects scoped at Buttercup Ahmedabad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Brand Strategy sprints begin at ₹49,999, complete Visual Identity & Logo Systems start at ₹74,999, and 3D Packaging Architecture starts at ₹59,999—with transparent fixed timelines."
+            "text": "Every engagement is custom-scoped based on brand architecture complexity, SKU count, and deliverables. Book a quick discovery call or request a free quote for a transparent project roadmap and tailored proposal."
           }
         },
         {
@@ -609,7 +609,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Ask Buttercup AI ✦</span><span style="color:#34d399;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Interactive AI advisor for pricing, timelines &amp; case studies</div>
+                  <div class="more-popup-card__desc">Interactive AI advisor for services, timelines &amp; case studies</div>
                 </div>
               </button>
             </div>
@@ -617,7 +617,6 @@
               <span>Buttercup Advertising Studio · Ahmedabad, India</span>
               <div class="more-popup-footer-links">
                 <a href="pages/case-studies/index.html">Case Studies →</a>
-                <a href="pages/pricing/index.html">Pricing →</a>
                 <a href="pages/contact/index.html">Contact →</a>
               </div>
             </div>
@@ -906,8 +905,8 @@
               <div class="bcp-faq-item__ans">Our studio operates from Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425, India. We host in-person client workshops across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and Gandhinagar.</div>
             </details>
             <details class="bcp-faq-item">
-              <summary>How much does branding cost at a top Ahmedabad branding agency?</summary>
-              <div class="bcp-faq-item__ans">Brand Strategy sprints begin at ₹49,999, complete Visual Identity & Logo Systems start at ₹74,999, and 3D Packaging Architecture starts at ₹59,999—with transparent fixed timelines.</div>
+              <summary>How are branding and packaging projects scoped at Buttercup Ahmedabad?</summary>
+              <div class="bcp-faq-item__ans">Every engagement is custom-scoped based on brand architecture complexity, SKU count, and deliverables. Book a quick discovery call or request a free quote for a transparent project roadmap and tailored proposal.</div>
             </details>
             <details class="bcp-faq-item">
               <summary>Do you work with both Gujarat manufacturers and D2C startups?</summary>
@@ -1158,7 +1157,7 @@
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/main.js?v=162" defer></script>
-  <script src="js/ai-assistant.js?v=127" defer></script>
+  <script src="js/ai-assistant.js?v=128" defer></script>
   <script src="js/loader.js?v=6" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {

@@ -170,10 +170,10 @@
         },
         {
           "@type": "Question",
-          "name": "How much does custom FMCG packaging design cost?",
+          "name": "How are custom FMCG & retail packaging sprints scoped?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Packaging design sprints start from ₹59,999 for foundational hero SKU architecture, with economical variant-adaptation pricing for multi-flavor or multi-size SKU extensions."
+            "text": "Packaging sprints are tailored to hero SKU architecture, structural CAD die-lines, 3D CGI render depth, and multi-flavor/size rollout counts—share your SKU details below for a custom proposal."
           }
         },
         {
@@ -609,7 +609,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Ask Buttercup AI ✦</span><span style="color:#34d399;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Interactive AI advisor for pricing, timelines &amp; case studies</div>
+                  <div class="more-popup-card__desc">Interactive AI advisor for services, timelines &amp; case studies</div>
                 </div>
               </button>
             </div>
@@ -617,7 +617,6 @@
               <span>Buttercup Advertising Studio · Ahmedabad, India</span>
               <div class="more-popup-footer-links">
                 <a href="pages/case-studies/index.html">Case Studies →</a>
-                <a href="pages/pricing/index.html">Pricing →</a>
                 <a href="pages/contact/index.html">Contact →</a>
               </div>
             </div>
@@ -669,7 +668,7 @@
             </p>
             <div class="bcp-btn-row">
               <a href="#quote-form" class="bcp-btn-emerald">Scope Packaging Project <span>→</span></a>
-              <button type="button" class="bcp-btn-outline-light" data-action="open-ai">Check Packaging Pricing ✦</button>
+              <button type="button" class="bcp-btn-outline-light" data-action="open-ai">Ask Packaging Scope ✦</button>
             </div>
           </div>
 
@@ -808,8 +807,8 @@
               <div class="bcp-faq-item__ans">Every SKU includes shelf competitor analysis, 3–4 distinctive concept directions, exact structural CAD die-lines tailored to your printer/converter, photo-realistic 3D CGI mockups, barcode/FSSAI layout formatting, and press-ready CMYK + Pantone vector artwork.</div>
             </details>
             <details class="bcp-faq-item">
-              <summary>How much does custom FMCG packaging design cost?</summary>
-              <div class="bcp-faq-item__ans">Packaging design sprints start from ₹59,999 for foundational hero SKU architecture, with economical variant-adaptation pricing for multi-flavor or multi-size SKU extensions.</div>
+              <summary>How are custom FMCG & retail packaging sprints scoped?</summary>
+              <div class="bcp-faq-item__ans">Packaging sprints are tailored to hero SKU architecture, structural CAD die-lines, 3D CGI render depth, and multi-flavor/size rollout counts—share your SKU details below for a custom proposal.</div>
             </details>
             <details class="bcp-faq-item">
               <summary>Do you handle US FDA, EU, UK, and FSSAI export packaging compliance?</summary>
@@ -1064,7 +1063,7 @@
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/main.js?v=162" defer></script>
-  <script src="js/ai-assistant.js?v=127" defer></script>
+  <script src="js/ai-assistant.js?v=128" defer></script>
   <script src="js/loader.js?v=6" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {

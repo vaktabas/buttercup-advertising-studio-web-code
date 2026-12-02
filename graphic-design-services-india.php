@@ -601,7 +601,7 @@
                 </div>
                 <div class="more-popup-card__body">
                   <div class="more-popup-card__title"><span>Ask Buttercup AI ✦</span><span style="color:#34d399;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Interactive AI advisor for pricing, timelines &amp; case studies</div>
+                  <div class="more-popup-card__desc">Interactive AI advisor for services, timelines &amp; case studies</div>
                 </div>
               </button>
             </div>
@@ -609,7 +609,6 @@
               <span>Buttercup Advertising Studio · Ahmedabad, India</span>
               <div class="more-popup-footer-links">
                 <a href="pages/case-studies/index.html">Case Studies →</a>
-                <a href="pages/pricing/index.html">Pricing →</a>
                 <a href="pages/contact/index.html">Contact →</a>
               </div>
             </div>
@@ -1022,7 +1021,7 @@
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/newhome-top.js?v=2" defer></script>
   <script src="js/main.js?v=162" defer></script>
-  <script src="js/ai-assistant.js?v=127" defer></script>
+  <script src="js/ai-assistant.js?v=128" defer></script>
   <script src="js/loader.js?v=6" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {

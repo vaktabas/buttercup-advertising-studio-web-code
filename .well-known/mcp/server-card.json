@@ -35,19 +35,6 @@
       }
     },
     {
-      "name": "get_pricing",
-      "description": "Get transparent package pricing and deliverables for Brand Strategy (₹49,999+), Visual Identity (₹74,999+), and Brand Communication (₹99,999+).",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "tier": {
-            "type": "string",
-            "enum": ["strategy", "identity", "campaign", "all"]
-          }
-        }
-      }
-    },
-    {
       "name": "get_portfolio_case_studies",
       "description": "Explore client branding case studies across FMCG, Luxury, Steel, Textiles, Hospitality, and Technology.",
       "inputSchema": {

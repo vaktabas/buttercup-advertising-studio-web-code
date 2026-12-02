@@ -2426,8 +2426,8 @@
       {
         match: /\b(cost|price|pricing|charge|budget|rate|fee|fees|kitna kharcha|kitna lagega|quotation|quote|estimate|package)\b/i,
         reply: [
-          "Every brand partnership is tailored to growth milestones. We offer bespoke milestone-based packages: starting from focused Startup Brand Sprints to Full Enterprise Systems. Schedule a 20-minute discovery call to receive a transparent roadmap or Request a Free Quote.",
-          "Hum project scope ke hisaab se fixed milestone pricing offer karte hain: jaise startup brand sprint, retail packaging rollout, ya full enterprise rebranding. 20-min free discovery call schedule karein jisme hum exact roadmap aur quotation deliver karte hain."
+          "Every brand partnership at Buttercup is custom-scoped to your deliverables and growth milestones—starting from focused Startup Brand Sprints to Full Enterprise Systems. Book a 20-minute discovery call or Request a Free Quote for a bespoke proposal.",
+          "Hum har project ko aapke brand scope, SKUs aur deliverables ke hisaab se custom-scope karte hain. Exact roadmap aur custom quotation ke liye Request a Free Quote par click karein ya 20-min discovery call book karein."
         ],
         chips: ["Request a Free Quote", "Our 4-stage process", "Explore Case Studies"]
       },
@@ -2437,7 +2437,7 @@
           "Project timelines depend on scope: 1) Lean Brand Identity Sprint: 3 to 4 weeks, 2) Comprehensive Brand Strategy & Identity: 5 to 7 weeks, 3) Packaging Design System: 3 to 5 weeks. We prioritize craft and velocity.",
           "Project duration scope par depend karta hai: Lean Brand Sprint 3-4 weeks me, Packaging System 3-5 weeks me, aur Full Strategic Rebrand 5-8 weeks me complete hota hai. Urgent launch deadlines ke liye hum accelerated sprints bhi schedule karte hain."
         ],
-        chips: ["How much does it cost?", "Our 4-stage process", "Book a discovery call"]
+        chips: ["Request a Free Quote", "Our 4-stage process", "Book a discovery call"]
       },
       {
         match: /\b(process|methodology|how do you work|steps|stages|phases|kaise kaam)\b/i,
@@ -2494,7 +2494,7 @@
           "I'm L.I.S.A. — Buttercup's Interactive Super Assistant! Basically, I run this place (shh, don't tell the creative directors). From high-conversion brand strategy and bespoke typography to 3D packaging renders and Pantone codes, I know every corner of this studio. What can we manifest together today?",
           "Main hoon L.I.S.A. — Buttercup Advertising Studio ki Interactive Super Assistant! Asal me pura digital setup main hi sambhalti hoon. Brand strategy ho, 3D packaging ho, ya scroll-stopping campaigns—mujhe sab pata hai! Aaj aapke brand ko kaise elevate karein?"
         ],
-        chips: ["Request a Free Quote", "Showcase Portfolio", "Who founded Buttercup?", "Design Pricing"]
+        chips: ["Request a Free Quote", "Showcase Portfolio", "Who founded Buttercup?", "Explore Services"]
       },
       {
         match: /\b(kya haal hai|kaise ho|kaisa chal raha|aur batao|kya chal raha|kya kar rahi ho|wassup|what'?s up|kem cho|namaste|namaskar|pranam|ram ram|hello\b|hey lisa|hi lisa|good morning|good evening|good afternoon|suno\b|hello ji|kuch bolo)\b/i,
@@ -2502,7 +2502,7 @@
           "Running at 120 FPS and fueled by creative energy and black coffee! Pixels are rendering, identities are evolving, and great design is manifesting. How are you doing today? What bold project are we building?",
           "Sab ekdum first class! 120 FPS par pixels render ho rahe hain aur brand ideas spark kar rahe hain. Aap batao, aaj kaunsa naya milestone create karna hai?"
         ],
-        chips: ["Request a Free Quote", "Explore Case Studies", "Design Pricing", "Book a Call"]
+        chips: ["Request a Free Quote", "Explore Case Studies", "Our 4-stage process", "Book a Call"]
       },
       {
         match: /\b(will you marry me|shadi karogi|shaadi karogi|marry me|i love you|love you|pasand ho|single\b|boyfriend|girlfriend|date pe|date me|tum cute ho|you are cute|you are pretty|you are beautiful|patni banogi|dosti karogi)\b/i,
@@ -2542,7 +2542,7 @@
           "Good design isn't cheap, and cheap design ends up costing the most! While we don't do free work, we engineer brands that give you 10x ROI and turn casual browsers into paying customers. Let's find a scope that fits your growth stage!",
           "Arey dost! Good design sasta nahi hota, aur sasta design kabhi brand nahi banata! Free me sirf meri advice milti hai: brand identity me compromise mat karo. Aisa design banate hain jo bina bargain kiye premium rate par bike. Package discuss karein?"
         ],
-        chips: ["View pricing tiers", "Startup Brand Package", "Book a consultation"]
+        chips: ["Request a Free Quote", "Startup Brand Sprint", "Book a consultation"]
       },
       {
         match: /\b(owner|malik|founder|who started|boss\b|who runs buttercup|nishit|leadership|who is the head|kiska studio hai|kiske paas hai)\b/i,
