@@ -727,9 +727,10 @@ html.em-modal-open .ox-nav-wrap {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  gap: 4px;
+  gap: 5px;
   cursor: pointer;
   padding: 0;
+  transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .ox-burger span {
@@ -737,36 +738,243 @@ html.em-modal-open .ox-nav-wrap {
   width: 16px;
   height: 1.5px;
   background: #141414;
+  border-radius: 2px;
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), background 0.2s ease;
+}
+
+.ox-burger.is-open span:first-child {
+  transform: translateY(3.25px) rotate(45deg);
+}
+
+.ox-burger.is-open span:last-child {
+  transform: translateY(-3.25px) rotate(-45deg);
+}
+
+html.ox-drawer-open,
+html.ox-drawer-open body {
+  overflow: hidden !important;
 }
 
 .ox-mobile-drawer {
   display: none;
   position: fixed;
   inset: 0;
-  z-index: 890;
-  background: rgba(249, 248, 246, 0.98);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  padding: 108px 28px 40px;
+  z-index: 9985 !important;
+  background: rgba(249, 248, 246, 0.99);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  padding: 88px 22px 28px;
   flex-direction: column;
+  justify-content: space-between;
   gap: 20px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
 }
 
 .ox-mobile-drawer.is-open {
   display: flex;
 }
 
-.ox-mobile-drawer a,
-.ox-mobile-drawer button.ox-mobile-link {
-  font-family: "Fraunces", Georgia, serif;
-  font-size: 30px;
-  color: #141414;
-  text-decoration: none;
+.ox-mob-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ox-mob-row,
+.ox-mob-acc__summary {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100%;
+  padding: 13px 2px !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 1.3 !important;
+  letter-spacing: -0.02em !important;
+  color: #141414 !important;
+  text-decoration: none !important;
   background: transparent;
   border: none;
-  padding: 0;
+  border-bottom: 1px solid rgba(20, 20, 20, 0.08);
+  cursor: pointer !important;
+  list-style: none;
   text-align: left;
-  cursor: pointer;
+  transition: color 0.18s ease;
+}
+
+.ox-mob-acc__summary::-webkit-details-marker {
+  display: none;
+}
+
+.ox-mob-acc__summary:hover,
+.ox-mob-row:hover {
+  color: #0b7a57 !important;
+}
+
+.ox-mob-arrow {
+  font-size: 15px !important;
+  color: rgba(20, 20, 20, 0.36);
+  font-weight: 400 !important;
+}
+
+.ox-mob-acc {
+  border-bottom: 1px solid rgba(20, 20, 20, 0.08);
+}
+
+.ox-mob-acc .ox-mob-acc__summary {
+  border-bottom: none;
+}
+
+.ox-mob-acc__right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ox-mob-count {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: #0b7a57 !important;
+  background: rgba(11, 122, 87, 0.1);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.ox-mob-chev {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(20, 20, 20, 0.55);
+  transition: transform 0.22s ease;
+}
+
+.ox-mob-acc[open] .ox-mob-chev {
+  transform: rotate(180deg);
+  color: #0b7a57;
+}
+
+.ox-mob-acc__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 0 14px 12px;
+  border-left: 2px solid rgba(11, 122, 87, 0.25);
+  margin: 0 0 6px 2px;
+}
+
+.ox-mob-sublink {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 8px 10px !important;
+  border-radius: 8px;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.35 !important;
+  color: #374151 !important;
+  text-decoration: none !important;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.ox-mob-sublink:hover {
+  background: rgba(11, 122, 87, 0.08);
+  color: #0b7a57 !important;
+}
+
+.ox-mob-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 8px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.ox-mob-ai-btn {
+  width: 100%;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 13px 16px !important;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(11, 122, 87, 0.12) 0%, rgba(16, 185, 129, 0.08) 100%) !important;
+  border: 1px solid rgba(11, 122, 87, 0.28) !important;
+  color: #0b7a57 !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+.ox-mob-cta {
+  width: 100%;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px;
+  padding: 14px 18px !important;
+  border-radius: 999px;
+  background: #141414 !important;
+  color: #ffffff !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+}
+
+.ox-mob-meta {
+  text-align: center;
+  font-size: 11.5px !important;
+  color: #6b7280 !important;
+  padding-top: 4px;
+}
+
+/* Dark-page mobile drawer contrast (Blogs 3D, Case Studies 3D, Terms) */
+body.ox-subnav-dark .ox-burger {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+body.ox-subnav-dark .ox-mobile-drawer {
+  background: rgba(10, 12, 18, 0.99);
+}
+
+body.ox-subnav-dark .ox-mob-row,
+body.ox-subnav-dark .ox-mob-acc__summary {
+  color: #ffffff !important;
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+body.ox-subnav-dark .ox-mob-acc {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+body.ox-subnav-dark .ox-mob-arrow,
+body.ox-subnav-dark .ox-mob-chev {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+body.ox-subnav-dark .ox-mob-sublink {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+body.ox-subnav-dark .ox-mob-ai-btn {
+  background: rgba(16, 185, 129, 0.16) !important;
+  color: #34d399 !important;
+  border-color: rgba(52, 211, 153, 0.35) !important;
+}
+
+body.ox-subnav-dark .ox-mob-cta {
+  background: #ffffff !important;
+  color: #141414 !important;
+}
+
+body.ox-subnav-dark .ox-mob-meta {
+  color: rgba(255, 255, 255, 0.52) !important;
 }
 
 /* ----------------------------------------------------------------------------

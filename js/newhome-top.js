@@ -281,17 +281,38 @@
       });
     }
 
-    // Mobile drawer toggle
+    // Mobile drawer toggle + accordion state + scroll lock
     var burger = document.getElementById("oxBurger");
     var drawer = document.getElementById("oxMobileDrawer");
+    function setDrawerOpen(open) {
+      if (!drawer || !burger) return;
+      drawer.classList.toggle("is-open", open);
+      burger.classList.toggle("is-open", open);
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+      document.documentElement.classList.toggle("ox-drawer-open", open);
+    }
     if (burger && drawer) {
       burger.addEventListener("click", function () {
-        drawer.classList.toggle("is-open");
+        setDrawerOpen(!drawer.classList.contains("is-open"));
       });
-      drawer.querySelectorAll("a, button").forEach(function (el) {
+      drawer.querySelectorAll("a, button[data-action='open-ai']").forEach(function (el) {
         el.addEventListener("click", function () {
-          drawer.classList.remove("is-open");
+          setDrawerOpen(false);
         });
+      });
+      var mobAccordions = drawer.querySelectorAll("details.ox-mob-acc");
+      mobAccordions.forEach(function (acc) {
+        acc.addEventListener("toggle", function () {
+          if (!acc.open) return;
+          mobAccordions.forEach(function (other) {
+            if (other !== acc && other.open) other.removeAttribute("open");
+          });
+        });
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && drawer.classList.contains("is-open")) {
+          setDrawerOpen(false);
+        }
       });
     }
 

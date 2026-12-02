@@ -38,7 +38,7 @@
   <link rel="stylesheet" href="css/site.css?v=39" />
   <link rel="stylesheet" href="css/extra.css?v=253" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
-  <link rel="stylesheet" href="css/newhome-top.css?v=12" />
+  <link rel="stylesheet" href="css/newhome-top.css?v=13" />
   <link rel="stylesheet" href="css/locomotive-scroll.css?v=1" />
   <link rel="stylesheet" href="css/seo-pages.css?v=4" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
@@ -655,26 +655,69 @@
     </nav>
   </div>
 
-  <div class="ox-mobile-drawer" id="oxMobileDrawer" style="overflow-y:auto;">
-    <a href="index.html" data-ox-scroll-top>Home</a>
-    <a href="pages/about/index.html">About</a>
-    <a href="pages/industries/product-base/index.html">Industries</a>
-    <a href="pages/services/brand-strategy/index.html">Services</a>
-    <a href="pages/blogs/index.html">Blog</a>
-    <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
-    <a href="branding-name-creation.php">Branding Name Creation</a>
-    <a href="brandingagencyindia.php">Branding Agency India</a>
-    <a href="logo-design-services-india.php">Logo Design Services India</a>
-    <a href="packaging-design-services-india.php">Packaging Design Services India</a>
-    <a href="brochure-design-company-india.php">Brochure Design Company India</a>
-    <a href="graphic-design-company-india.php">Graphic Design Company India</a>
-    <a href="graphic-design-services-india.php">Graphic Design Services India</a>
-    <a href="career.php">Career</a>
-    <a href="pages/case-studies/index.html">Case Studies</a>
-    <button type="button" class="ox-mobile-link" data-action="open-ai" style="color:#0b7a57;">Ask Buttercup AI ✦</button>
-    <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">
-      <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
-    </a>
+  <div class="ox-mobile-drawer" id="oxMobileDrawer">
+    <div class="ox-mob-list">
+      <a href="index.html" data-ox-scroll-top class="ox-mob-row"><span>Home</span><span class="ox-mob-arrow">&rarr;</span></a>
+      <a href="pages/about/index.html" class="ox-mob-row"><span>About</span><span class="ox-mob-arrow">&rarr;</span></a>
+
+      <details class="ox-mob-acc">
+        <summary class="ox-mob-acc__summary">
+          <span>Industries</span>
+          <span class="ox-mob-acc__right"><span class="ox-mob-count">2</span><span class="ox-mob-chev"><svg width="12" height="7" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </summary>
+        <div class="ox-mob-acc__body">
+          <a href="pages/industries/product-base/index.html" class="ox-mob-sublink"><span>Product Base (50+ Categories)</span><span>&#8599;</span></a>
+          <a href="pages/industries/service-base/index.html" class="ox-mob-sublink"><span>Service Base (30+ Categories)</span><span>&#8599;</span></a>
+        </div>
+      </details>
+
+      <details class="ox-mob-acc">
+        <summary class="ox-mob-acc__summary">
+          <span>Services</span>
+          <span class="ox-mob-acc__right"><span class="ox-mob-count">4</span><span class="ox-mob-chev"><svg width="12" height="7" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </summary>
+        <div class="ox-mob-acc__body">
+          <a href="pages/services/brand-strategy/index.html" class="ox-mob-sublink"><span>01 &middot; Brand Strategy</span><span>&#8599;</span></a>
+          <a href="pages/services/visual-identity/index.html" class="ox-mob-sublink"><span>02 &middot; Visual Identity</span><span>&#8599;</span></a>
+          <a href="pages/services/marketing-communication/index.html" class="ox-mob-sublink"><span>03 &middot; Marketing Communication</span><span>&#8599;</span></a>
+          <a href="pages/services/web-development/index.html" class="ox-mob-sublink"><span>04 &middot; Website Development</span><span>&#8599;</span></a>
+        </div>
+      </details>
+
+      <a href="pages/blogs/index.html" class="ox-mob-row"><span>Blog</span><span class="ox-mob-arrow">&rarr;</span></a>
+
+      <details class="ox-mob-acc">
+        <summary class="ox-mob-acc__summary">
+          <span>More</span>
+          <span class="ox-mob-acc__right"><span class="ox-mob-count">9</span><span class="ox-mob-chev"><svg width="12" height="7" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </summary>
+        <div class="ox-mob-acc__body">
+          <a href="branding-agency-ahmedabad.php" class="ox-mob-sublink"><span>Branding Agency Ahmedabad</span><span>&#8599;</span></a>
+          <a href="branding-name-creation.php" class="ox-mob-sublink"><span>Branding Name Creation</span><span>&#8599;</span></a>
+          <a href="brandingagencyindia.php" class="ox-mob-sublink"><span>Branding Agency India</span><span>&#8599;</span></a>
+          <a href="logo-design-services-india.php" class="ox-mob-sublink"><span>Logo Design Services India</span><span>&#8599;</span></a>
+          <a href="packaging-design-services-india.php" class="ox-mob-sublink"><span>Packaging Design Services India</span><span>&#8599;</span></a>
+          <a href="brochure-design-company-india.php" class="ox-mob-sublink"><span>Brochure Design Company India</span><span>&#8599;</span></a>
+          <a href="graphic-design-company-india.php" class="ox-mob-sublink"><span>Graphic Design Company India</span><span>&#8599;</span></a>
+          <a href="graphic-design-services-india.php" class="ox-mob-sublink"><span>Graphic Design Services India</span><span>&#8599;</span></a>
+          <a href="career.php" class="ox-mob-sublink"><span>Career</span><span>&#8599;</span></a>
+        </div>
+      </details>
+
+      <a href="pages/case-studies/index.html" class="ox-mob-row"><span>Case Studies</span><span class="ox-mob-arrow">&rarr;</span></a>
+    </div>
+
+    <div class="ox-mob-footer">
+      <button type="button" class="ox-mob-ai-btn" data-action="open-ai">
+        <span>Ask Buttercup AI ✦</span>
+        <span>&#8599;</span>
+      </button>
+      <a href="pages/contact/index.html" class="ox-mob-cta">
+        <span>Request a Free Quote</span>
+        <span>&rarr;</span>
+      </a>
+      <div class="ox-mob-meta">Buttercup Studio &middot; Ahmedabad &middot; +91 99250 34404</div>
+    </div>
   </div>
 
   <main id="bcpMain">
@@ -1061,7 +1104,7 @@
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/vendor/locomotive-scroll.min.js" defer></script>
   <script src="js/seo-motion.js?v=2" defer></script>
-  <script src="js/newhome-top.js?v=3" defer></script>
+  <script src="js/newhome-top.js?v=4" defer></script>
   <script src="js/main.js?v=162" defer></script>
   <script src="js/ai-assistant.js?v=128" defer></script>
   <script src="js/loader.js?v=6" defer></script>
