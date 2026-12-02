@@ -461,18 +461,20 @@ html.em-modal-open .ox-nav-wrap {
 
 #oxNavWrap .industry-dropdown-popup.more-popup {
   left: auto !important;
-  right: -110px !important;
-  width: 720px !important;
+  right: -76px !important;
+  width: 900px !important;
   max-width: 92vw !important;
-  padding: 1.35rem 1.45rem !important;
+  max-height: 82vh !important;
+  overflow-y: auto !important;
+  padding: 1.2rem 1.35rem !important;
 }
 
 #oxNavWrap .more-popup-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 0.9rem;
-  padding-bottom: 0.7rem;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.65rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
 }
 
@@ -489,15 +491,21 @@ html.em-modal-open .ox-nav-wrap {
 
 #oxNavWrap .more-popup-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.55rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.52rem;
+}
+
+@media (max-width: 1020px) {
+  #oxNavWrap .more-popup-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 #oxNavWrap .more-popup-card {
   display: flex;
   align-items: flex-start;
-  gap: 0.75rem;
-  padding: 0.72rem 0.82rem;
+  gap: 0.68rem;
+  padding: 0.64rem 0.72rem;
   border-radius: 12px;
   text-decoration: none;
   background: rgba(255, 255, 255, 0.03);
@@ -515,9 +523,9 @@ html.em-modal-open .ox-nav-wrap {
 }
 
 #oxNavWrap .more-popup-card__icon {
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.12);
   display: flex;
@@ -544,16 +552,16 @@ html.em-modal-open .ox-nav-wrap {
   align-items: center;
   justify-content: space-between;
   gap: 6px;
-  font-size: 0.9rem;
+  font-size: 0.84rem;
   font-weight: 600;
   color: #ffffff;
   line-height: 1.25;
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.18rem;
 }
 
 #oxNavWrap .more-popup-card__desc {
-  font-size: 0.74rem;
-  line-height: 1.38;
+  font-size: 0.71rem;
+  line-height: 1.35;
   color: rgba(255, 255, 255, 0.58);
 }
 

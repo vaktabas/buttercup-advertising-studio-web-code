@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B0TJGH67H7"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B0TJGH67H7');</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Branding Name Creation | Strategic Brand Naming India — Buttercup</title>
+  <meta name="description" content="Expert branding name creation in India by Buttercup Advertising Studio. Coined, evocative &amp; descriptive brand names screened for Indian Trademarks, phonetics &amp; domains." />
+  <meta name="keywords" content="branding name creation, brand naming agency india, product naming studio ahmedabad, trademark safe brand name creation, tagline writing india" />
+  <link rel="canonical" href="https://buttercup.in/branding-name-creation.php" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Buttercup Advertising Studio" />
+  <meta name="geo.region" content="IN-GJ" />
+  <meta name="geo.placename" content="Ahmedabad, Gujarat, India" />
+  <meta name="geo.position" content="23.022505;72.571362" />
+  <meta name="ICBM" content="23.022505, 72.571362" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Buttercup Advertising Studio" />
+  <meta property="og:title" content="Branding Name Creation | Strategic Brand Naming India — Buttercup" />
+  <meta property="og:description" content="Expert branding name creation in India by Buttercup Advertising Studio. Coined, evocative &amp; descriptive brand names screened for Indian Trademarks, phonetics &amp; domains." />
+  <meta property="og:url" content="https://buttercup.in/branding-name-creation.php" />
+  <meta property="og:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Branding Name Creation | Strategic Brand Naming India — Buttercup" />
+  <meta name="twitter:description" content="Expert branding name creation in India by Buttercup Advertising Studio. Coined, evocative &amp; descriptive brand names screened for Indian Trademarks, phonetics &amp; domains." />
+  <meta name="twitter:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
+
+  <link rel="icon" type="image/x-icon" href="https://buttercup.in/favicon.ico?v=202611" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://buttercup.in/apple-touch-icon.png?v=202611" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="css/site.css?v=39" />
+  <link rel="stylesheet" href="css/extra.css?v=252" />
+  <link rel="stylesheet" href="css/loader.css?v=9" />
+  <link rel="stylesheet" href="css/newhome-top.css?v=10" />
+  <link rel="stylesheet" href="css/locomotive-scroll.css?v=1" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=4" />
+  <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "AdvertisingAgency",
+        "ProfessionalService",
+        "LocalBusiness",
+        "Organization"
+      ],
+      "@id": "https://buttercup.in/#organization",
+      "name": "Buttercup Advertising Studio",
+      "alternateName": [
+        "Buttercup Studio",
+        "BAS Ahmedabad"
+      ],
+      "url": "https://buttercup.in/",
+      "logo": "https://buttercup.in/images/gravity/bas.png",
+      "image": "https://buttercup.in/images/gravity/portrait.jpg",
+      "telephone": "+919925034404",
+      "email": "info@buttercup.in",
+      "founder": {
+        "@type": "Person",
+        "name": "Sneha Vakta Shah",
+        "jobTitle": "Founder & Creative Director",
+        "url": "https://buttercup.in/pages/about/"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bareja, Ahmedabad-Kheda Highway",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "382425",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 23.022505,
+        "longitude": 72.571362
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ahmedabad"
+        },
+        {
+          "@type": "State",
+          "name": "Gujarat"
+        },
+        {
+          "@type": "City",
+          "name": "Mumbai"
+        },
+        {
+          "@type": "City",
+          "name": "Delhi"
+        },
+        {
+          "@type": "City",
+          "name": "Bengaluru"
+        },
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/buttercupadvertisingstudio/",
+        "https://www.linkedin.com/company/buttercup-advertising-studio/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://buttercup.in/branding-name-creation.php#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://buttercup.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Branding Name Creation",
+          "item": "https://buttercup.in/branding-name-creation.php"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://buttercup.in/branding-name-creation.php#primary",
+      "name": "Branding Name Creation — Strategic Naming, Phonetics & Trademark Screening",
+      "description": "Expert branding name creation in India by Buttercup Advertising Studio. Coined, evocative & descriptive brand names screened for Indian Trademarks, phonetics & domains.",
+      "url": "https://buttercup.in/branding-name-creation.php",
+      "provider": {
+        "@id": "https://buttercup.in/#organization"
+      },
+      "serviceType": "Branding Name Creation"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://buttercup.in/branding-name-creation.php#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why invest in professional Branding Name Creation instead of guessing names internally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A rushed internal name often fails Indian Trademark registration years later—forcing costly re-printing, packaging cylinders, and domain changes. Structured naming creates an unforgettable name that can actually be legally protected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many naming options do we explore before selecting a final name?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our strategists generate 150+ raw explorations across 4–5 strategic territories, filter them down for phonetics, language safety, and trademark availability, and present the strongest 8–12 names with full rationale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you check Indian Trademark Classes and domain availability?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every shortlisted name undergoes preliminary Nice Class (Classes 1–45) phonetic similarity screening on IP India along with .com / .in availability checks before final presentation to founders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Branding Name Creation include taglines and logo design?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tagline and descriptor pairing come standard inside every naming sprint, and you can seamlessly extend straight into Logo Design Services India and Packaging once your name is locked."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bcp-page-body" data-page="branding-name-creation">
+  <div class="ox-nav-wrap at-top" id="oxNavWrap">
+    <nav class="ox-nav" aria-label="Main Navigation">
+      <a href="index.html" class="ox-brand" data-ox-scroll-top aria-label="Buttercup Advertising Studio">
+        <img class="ox-brand__mark" src="images/gravity/bas.png" alt="" />
+        <img class="ox-brand__word" src="images/gravity/bas-sign-board.png" alt="Buttercup Advertising Studio" />
+      </a>
+
+      <ul class="ox-nav-links">
+        <li><a href="index.html" data-ox-scroll-top>Home</a></li>
+        <li><a href="pages/about/index.html">About</a></li>
+
+        <li class="nav-dropdown-wrapper">
+          <a href="pages/industries/product-base/index.html" class="nav-dropdown-trigger">
+            <span>Industries</span>
+            <span class="dropdown-chevron" aria-hidden="true">
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+          <div class="industry-dropdown-popup">
+            <div class="industry-popup-inner">
+              <div class="industry-popup-left">
+                <div>
+                  <div class="industry-popup-header">
+                    <span class="industry-popup-tag">EXPLORE INDUSTRIES</span>
+                  </div>
+                  <a href="pages/industries/product-base/index.html" class="industry-cat-card" data-category="product">
+                    <div class="industry-cat-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                      </svg>
+                    </div>
+                    <div class="industry-cat-content">
+                      <div class="industry-cat-title">
+                        <span>Product Base</span>
+                        <svg class="cat-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </div>
+                      <div class="industry-cat-desc">Food &amp; Beverages, Apparels, Cosmetics, Pharmaceuticals, FMCG &amp; 50+ categories</div>
+                    </div>
+                  </a>
+                  <div class="industry-popup-divider"></div>
+                  <a href="pages/industries/service-base/index.html" class="industry-cat-card" data-category="service">
+                    <div class="industry-cat-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                      </svg>
+                    </div>
+                    <div class="industry-cat-content">
+                      <div class="industry-cat-title">
+                        <span>Service Base</span>
+                        <svg class="cat-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </div>
+                      <div class="industry-cat-desc">IT, Real Estate, Hospitality, Finance, Consulting, Infrastructure &amp; 30+ sectors</div>
+                    </div>
+                  </a>
+                </div>
+                <div class="industry-popup-stats">
+                  <div class="industry-stat-pill"><strong>50+</strong> Product Categories</div>
+                  <div class="industry-stat-pill"><strong>30+</strong> Service Sectors</div>
+                </div>
+              </div>
+              <div class="industry-popup-right">
+                <div class="industry-video-card">
+                  <video class="industry-video" src="rings.mp4" autoplay loop muted playsinline preload="none"></video>
+                  <div class="industry-video-overlay">
+                    <div class="video-live-badge"><span class="live-dot"></span> SHOWCASE REEL</div>
+                    <div class="video-caption-text">Original Brand Identities Across Industries</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="industry-subpopup" id="industry-subpopup">
+              <div class="subpopup-panel" id="subpopup-product" data-panel="product">
+                <div class="subpopup-header">
+                  <div class="subpopup-badge">PRODUCT BASE</div>
+                  <div class="subpopup-title">Industries &amp; Categories</div>
+                </div>
+                <div class="subpopup-divider"></div>
+                <ul class="subpopup-list">
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Food and Beverages</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Apparels</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Cosmetics</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Lifestyle &amp; Wellness Products</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Textiles</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Jewellery</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Industrial Lubricants</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Pharmaceuticals</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Medical Devices</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/product-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Electrical Appliances</span></a></li>
+                </ul>
+                <div class="subpopup-footer">
+                  <span>50+ Products Categories</span>
+                  <a href="pages/industries/product-base/index.html" class="subpopup-cta">Explore →</a>
+                </div>
+              </div>
+              <div class="subpopup-panel" id="subpopup-service" data-panel="service">
+                <div class="subpopup-header">
+                  <div class="subpopup-badge">SERVICE BASE</div>
+                  <div class="subpopup-title">Industries &amp; Sectors</div>
+                </div>
+                <div class="subpopup-divider"></div>
+                <ul class="subpopup-list">
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Management Consulting</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Information Technology (IT)</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Industrial Manufacturing &amp; Automation</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Finance and Insurance</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Real Estate &amp; Infrastructure</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Hospitality &amp; Restaurants</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Healthcare &amp; Hospitals</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Education &amp; Social Organizations</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Tourism, Wellness &amp; Beauty</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Retail &amp; Lifestyle Clubs</span></a></li>
+                  <li class="subpopup-item"><a href="pages/industries/service-base/index.html" class="subpopup-link"><span class="subpopup-dot"></span><span>Green Energy &amp; Agriculture</span></a></li>
+                </ul>
+                <div class="subpopup-footer">
+                  <span>30+ Services Sectors</span>
+                  <a href="pages/industries/service-base/index.html" class="subpopup-cta">Explore →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-dropdown-wrapper nav-services-wrapper">
+          <a href="pages/services/brand-strategy/index.html" class="nav-dropdown-trigger">
+            <span>Services</span>
+            <span class="dropdown-chevron" aria-hidden="true">
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+          <div class="industry-dropdown-popup services-popup">
+            <div class="industry-popup-inner">
+              <div class="industry-popup-left">
+                <div>
+                  <div class="industry-popup-header">
+                    <span class="industry-popup-tag">EXPLORE SERVICES</span>
+                  </div>
+                  <a href="pages/services/brand-strategy/index.html" class="industry-cat-card" data-category="brand-strategy">
+                    <div class="industry-cat-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                      </svg>
+                    </div>
+                    <div class="industry-cat-content">
+                      <div class="industry-cat-title">
+                        <span>Brand Strategy</span>
+                        <svg class="cat-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </div>
+                      <div class="industry-cat-desc">Architecture, Positioning, Voice, Naming, Story, Slogan &amp; Rebranding</div>
+                    </div>
+                  </a>
+                  <div class="industry-popup-divider"></div>
+                  <a href="pages/services/visual-identity/index.html" class="industry-cat-card" data-category="visual-identity">
+                    <div class="industry-cat-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                      </svg>
+                    </div>
+                    <div class="industry-cat-content">
+                      <div class="industry-cat-title">
+                        <span>Visual Identity Design</span>
+                        <svg class="cat-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </div>
+                      <div class="industry-cat-desc">Logo, Guidelines, Packaging, Brochures, Publications, Decks &amp; Events</div>
+                    </div>
+                  </a>
+                  <div class="industry-popup-divider"></div>
+                  <a href="pages/services/marketing-communication/index.html" class="industry-cat-card" data-category="marketing-comm">
+                    <div class="industry-cat-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                        <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+                      </svg>
+                    </div>
+                    <div class="industry-cat-content">
+                      <div class="industry-cat-title">
+                        <span>Marketing Communication &amp; Campaigns</span>
+                        <svg class="cat-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </div>
+                      <div class="industry-cat-desc">Content Strategy, Copy &amp; Design, Print &amp; Outdoor, Digital Ads &amp; Shoots</div>
+                    </div>
+                  </a>
+                  <div class="industry-popup-divider"></div>
+                  <a href="pages/services/web-development/index.html" class="industry-cat-card" data-category="web-development">
+                    <div class="industry-cat-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                      </svg>
+                    </div>
+                    <div class="industry-cat-content">
+                      <div class="industry-cat-title">
+                        <span>Website Development</span>
+                        <svg class="cat-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </div>
+                      <div class="industry-cat-desc">UI/UX Design, Corporate Websites, E-Commerce, 3D Web, Landing Pages &amp; CMS</div>
+                    </div>
+                  </a>
+                </div>
+                <div class="industry-popup-stats">
+                  <div class="industry-stat-pill"><strong>4</strong> Core Pillars</div>
+                  <div class="industry-stat-pill"><strong>26+</strong> Capabilities</div>
+                </div>
+              </div>
+              <div class="industry-popup-right">
+                <div class="industry-video-card">
+                  <video class="industry-video" src="rings.mp4" autoplay loop muted playsinline preload="none"></video>
+                  <div class="industry-video-overlay">
+                    <div class="video-live-badge"><span class="live-dot"></span> STUDIO REEL</div>
+                    <div class="video-caption-text">Human Intelligence Driven Brand Creation</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="industry-subpopup services-subpopup" id="services-subpopup">
+              <div class="subpopup-panel" id="subpopup-brand-strategy" data-panel="brand-strategy">
+                <div class="subpopup-header">
+                  <div class="subpopup-badge">01 BRAND STRATEGY</div>
+                  <div class="subpopup-title">Core Capabilities</div>
+                </div>
+                <div class="subpopup-divider"></div>
+                <ul class="subpopup-list">
+                  <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#brand-architecture" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Architecture</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#positioning" class="subpopup-link"><span class="subpopup-dot"></span><span>Positioning</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#personality-voice" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Personality &amp; Voice</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#naming" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Naming</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#brand-story" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Story</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#slogan-taglines" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Slogan &amp; Taglines</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#repositioning-rebranding" class="subpopup-link"><span class="subpopup-dot"></span><span>Repositioning &amp; Rebranding</span></a></li>
+                </ul>
+                <div class="subpopup-footer">
+                  <span>7 Strategic Capabilities</span>
+                  <a href="pages/services/brand-strategy/index.html" class="subpopup-cta">Explore Page →</a>
+                </div>
+              </div>
+              <div class="subpopup-panel" id="subpopup-visual-identity" data-panel="visual-identity">
+                <div class="subpopup-header">
+                  <div class="subpopup-badge">02 VISUAL IDENTITY</div>
+                  <div class="subpopup-title">Design Deliverables</div>
+                </div>
+                <div class="subpopup-divider"></div>
+                <ul class="subpopup-list">
+                  <li class="subpopup-item"><a href="pages/services/visual-identity/index.html#logo-design" class="subpopup-link"><span class="subpopup-dot"></span><span>Logo Design</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/visual-identity/index.html#brand-guidelines" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Guidelines</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/visual-identity/index.html#packaging-design" class="subpopup-link"><span class="subpopup-dot"></span><span>Packaging Design</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/visual-identity/index.html#brochures-catalogues" class="subpopup-link"><span class="subpopup-dot"></span><span>Brochure &amp; Catalogue Design</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/visual-identity/index.html#corporate-magazines" class="subpopup-link"><span class="subpopup-dot"></span><span>Corporate Magazine &amp; Publication</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/visual-identity/index.html#pitch-decks" class="subpopup-link"><span class="subpopup-dot"></span><span>Presentations &amp; Pitch Decks</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/visual-identity/index.html#exhibition-events" class="subpopup-link"><span class="subpopup-dot"></span><span>Trade Exhibition &amp; Event Design</span></a></li>
+                </ul>
+                <div class="subpopup-footer">
+                  <span>7 Design Deliverables</span>
+                  <a href="pages/services/visual-identity/index.html" class="subpopup-cta">Explore Page →</a>
+                </div>
+              </div>
+              <div class="subpopup-panel" id="subpopup-marketing-comm" data-panel="marketing-comm">
+                <div class="subpopup-header">
+                  <div class="subpopup-badge">03 MARKETING CAMPAIGNS</div>
+                  <div class="subpopup-title">Communication &amp; Media</div>
+                </div>
+                <div class="subpopup-divider"></div>
+                <ul class="subpopup-list">
+                  <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#content-strategy" class="subpopup-link"><span class="subpopup-dot"></span><span>Content Strategy</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#copy-design" class="subpopup-link"><span class="subpopup-dot"></span><span>Concept, Copy &amp; Design</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#print-outdoor" class="subpopup-link"><span class="subpopup-dot"></span><span>Print, Outdoor &amp; BTL Creatives</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#digital-social" class="subpopup-link"><span class="subpopup-dot"></span><span>Digital &amp; Social Media Creatives</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#paid-campaigns" class="subpopup-link"><span class="subpopup-dot"></span><span>Paid Campaigns</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#brand-shoots" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Photography &amp; Shoots</span></a></li>
+                </ul>
+                <div class="subpopup-footer">
+                  <span>6 Campaign Services</span>
+                  <a href="pages/services/marketing-communication/index.html" class="subpopup-cta">Explore Page →</a>
+                </div>
+              </div>
+              <div class="subpopup-panel" id="subpopup-web-development" data-panel="web-development">
+                <div class="subpopup-header">
+                  <div class="subpopup-badge">04 WEBSITE DEVELOPMENT</div>
+                  <div class="subpopup-title">Digital &amp; Web Engineering</div>
+                </div>
+                <div class="subpopup-divider"></div>
+                <ul class="subpopup-list">
+                  <li class="subpopup-item"><a href="pages/services/web-development/index.html#ui-ux-design" class="subpopup-link"><span class="subpopup-dot"></span><span>Custom Website Design &amp; UI/UX</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/web-development/index.html#corporate-websites" class="subpopup-link"><span class="subpopup-dot"></span><span>Corporate &amp; Brand Websites</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/web-development/index.html#ecommerce-stores" class="subpopup-link"><span class="subpopup-dot"></span><span>E-Commerce &amp; D2C Stores</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/web-development/index.html#interactive-3d" class="subpopup-link"><span class="subpopup-dot"></span><span>Interactive 3D &amp; Animated Web</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/web-development/index.html#landing-pages" class="subpopup-link"><span class="subpopup-dot"></span><span>High-Converting Landing Pages</span></a></li>
+                  <li class="subpopup-item"><a href="pages/services/web-development/index.html#seo-performance" class="subpopup-link"><span class="subpopup-dot"></span><span>SEO, Performance &amp; CMS Setup</span></a></li>
+                </ul>
+                <div class="subpopup-footer">
+                  <span>6 Web Capabilities</span>
+                  <a href="pages/services/web-development/index.html" class="subpopup-cta">Explore Page →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li><a href="pages/blogs/index.html">Blog</a></li>
+        <li class="nav-dropdown-wrapper nav-more-wrapper">
+          <button type="button" class="nav-dropdown-trigger" id="oxMoreTrigger" aria-expanded="false" aria-haspopup="true">
+            <span>More</span>
+            <span class="dropdown-chevron" aria-hidden="true">
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+          <div class="industry-dropdown-popup more-popup" id="oxMorePopup">
+            <div class="more-popup-top">
+              <span class="industry-popup-tag">EXPLORE MORE PAGES</span>
+              <span class="more-popup-badge">10 SOLUTIONS · WORK · AI</span>
+            </div>
+            <div class="more-popup-grid">
+              <a href="branding-agency-ahmedabad.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Branding Agency Ahmedabad</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Brand strategy, identity &amp; local Ahmedabad studio</div>
+                </div>
+              </a>
+              <a href="branding-name-creation.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3"></path><path d="M9 20h6"></path><path d="M12 4v16"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Branding Name Creation</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Verbal naming, phonetics &amp; trademark class screening</div>
+                </div>
+              </a>
+              <a href="brandingagencyindia.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Branding Agency India</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">National Pan-India &amp; export brand transformation</div>
+                </div>
+              </a>
+              <a href="logo-design-services-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Logo Design Services India</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Original wordmarks, monograms &amp; vector brand systems</div>
+                </div>
+              </a>
+              <a href="packaging-design-services-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Packaging Design Services India</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">FMCG, 3D die-lines &amp; shelf-dominance packaging</div>
+                </div>
+              </a>
+              <a href="brochure-design-company-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Brochure Design Company India</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Corporate profiles, product catalogues &amp; lookbooks</div>
+                </div>
+              </a>
+              <a href="graphic-design-company-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Graphic Design Company India</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Dedicated full-service brand &amp; print design company</div>
+                </div>
+              </a>
+              <a href="graphic-design-services-india.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Graphic Design Services India</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Brand collateral, pitch decks, print &amp; digital ads</div>
+                </div>
+              </a>
+              <a href="career.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Career</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Studio culture &amp; future talent pool at Buttercup</div>
+                </div>
+              </a>
+              <a href="sitemap.php" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Sitemap</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Complete categorized directory of buttercup.in pages</div>
+                </div>
+              </a>
+              <a href="pages/case-studies/index.html" class="more-popup-card">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Case Studies</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Selected branding, packaging &amp; web transformations</div>
+                </div>
+              </a>
+              <button type="button" class="more-popup-card is-ai-card" data-action="open-ai">
+                <div class="more-popup-card__icon">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path></svg>
+                </div>
+                <div class="more-popup-card__body">
+                  <div class="more-popup-card__title"><span>Ask Buttercup AI ✦</span><span style="color:#34d399;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Interactive AI advisor for services, timelines &amp; case studies</div>
+                </div>
+              </button>
+            </div>
+            <div class="more-popup-footer">
+              <span>Buttercup Advertising Studio · Ahmedabad, India</span>
+              <div class="more-popup-footer-links">
+                <a href="pages/about/index.html">About Studio →</a>
+                <a href="pages/contact/index.html">Contact →</a>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="ox-nav-actions">
+        <a href="pages/contact/index.html" class="ox-btn">
+          <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
+        </a>
+        <button type="button" class="ox-burger" id="oxBurger" aria-label="Toggle Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="ox-mobile-drawer" id="oxMobileDrawer" style="overflow-y:auto;">
+    <a href="index.html" data-ox-scroll-top>Home</a>
+    <a href="pages/about/index.html">About</a>
+    <a href="pages/industries/product-base/index.html">Industries</a>
+    <a href="pages/services/brand-strategy/index.html">Services</a>
+    <a href="pages/blogs/index.html">Blog</a>
+    <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
+    <a href="branding-name-creation.php">Branding Name Creation</a>
+    <a href="brandingagencyindia.php">Branding Agency India</a>
+    <a href="logo-design-services-india.php">Logo Design Services India</a>
+    <a href="packaging-design-services-india.php">Packaging Design Services India</a>
+    <a href="brochure-design-company-india.php">Brochure Design Company India</a>
+    <a href="graphic-design-company-india.php">Graphic Design Company India</a>
+    <a href="graphic-design-services-india.php">Graphic Design Services India</a>
+    <a href="career.php">Career</a>
+    <a href="sitemap.php">Sitemap</a>
+    <a href="pages/case-studies/index.html">Case Studies</a>
+    <button type="button" class="ox-mobile-link" data-action="open-ai" style="color:#0b7a57;">Ask Buttercup AI ✦</button>
+    <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">
+      <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
+    </a>
+  </div>
+
+  <main id="bcpMain">
+    <section class="bcp-hero-split">
+        <div class="bcp-wrap bcp-hero-split__grid">
+          <div>
+            <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Branding Name Creation</span></nav>
+            <div class="bcp-kicker">Verbal Strategy · Naming · Legal Readiness</div>
+            <h1 class="bcp-h1">Strategic <em>Branding Name Creation</em> Built to Own</h1>
+            <p class="bcp-lead">
+              A great brand name lowers marketing effort for decades—while a generic or un-trademarkable name costs you later. We craft ownable, memorable names screened for phonetics, cultural clarity, and Indian Trademark Classes.
+            </p>
+            <div class="bcp-btn-row">
+              <a href="#quote-form" class="bcp-btn-emerald">Start a Naming Sprint <span>→</span></a>
+              <a href="logo-design-services-india.php" class="bcp-btn-outline">Next: Logo Design Services →</a>
+            </div>
+          </div>
+          <div>
+            <div class="bcp-studio-frame" style="aspect-ratio:4/3.6;">
+              <img src="images/brand-strategy-chessboard.webp" alt="Strategic Branding Name Creation India Buttercup Studio" />
+            </div>
+            <div class="bcp-frame-caption bcp-mono">
+              <span>VERBAL ARCHITECTURE · CLASSES 1–45</span>
+              <span>150+ EXPLORATIONS → TOP SHORTLIST</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="bcp-metrics-minimal">
+      <div class="bcp-wrap bcp-metrics-grid">
+        
+          <div class="bcp-metric-cell">
+            <strong>150+</strong>
+            <span>Original name explorations generated internally across 4–5 creative routes</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>45 Classes</strong>
+            <span>Preliminary Indian Nice Trademark Class similarity & phonetic screening</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>3 Tongues</strong>
+            <span>English, Hindi & Gujarati spoken, cultural & pronunciation testing</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>2–3 Wks</strong>
+            <span>Structured naming sprint from strategy brief to locked founder choice</span>
+          </div>
+      </div>
+    </section>
+
+      <section class="bcp-band bcp-band--cream">
+        <div class="bcp-wrap">
+          <div style="max-width:740px;margin-bottom:44px;">
+            <div class="bcp-kicker">Naming Archetypes</div>
+            <h2 class="bcp-h2">Five Distinct Territory Styles We Explore for <em>Your Name</em></h2>
+            <p class="bcp-lead" style="margin-bottom:0 !important;">Not every product needs an invented abstract word—some win with bold heritage, others with evocative metaphors. Explore which naming route fits your market.</p>
+          </div>
+          <div class="bcp-switcher">
+            <div class="bcp-switcher__stage">
+              <div class="bcp-switcher__img-wrap"><img id="bcpSwImg" src="images/about-brand-story.jpg" alt="Brand Naming Route Preview" /></div>
+              <div class="bcp-switcher__meta">
+                <h3 id="bcpSwTitle">Coined &amp; Abstract Names</h3>
+                <p id="bcpSwDesc">Invented rhythmic words with zero existing category baggage—fastest path to clean Class trademark registration and exact-match .com / .in ownership.</p>
+                <a id="bcpSwLink" href="#quote-form" class="bcp-btn-outline-light">Request Naming Sprint →</a>
+              </div>
+            </div>
+            <div class="bcp-switcher__rows" id="bcpSwList">
+              <button type="button" class="bcp-sw-row is-active" data-img="images/about-brand-story.jpg" data-title="Coined & Abstract Names" data-desc="Invented rhythmic words with zero existing category baggage—fastest path to clean Class trademark registration and exact-match .com / .in ownership." data-href="#quote-form" data-cta="Request Naming Sprint →">
+                <span class="bcp-sw-row__num">01</span><div><span class="bcp-sw-row__title">Coined &amp; Invented Words</span><span class="bcp-sw-row__sub">High Trademarkability · SaaS · D2C · Consumer Tech</span></div><span class="bcp-sw-row__arrow">↗</span>
+              </button>
+              <button type="button" class="bcp-sw-row" data-img="images/case-studies/food-and-faith/FF-2.jpg" data-title="Evocative & Metaphor Names" data-desc="Emotionally rich names rooted in imagery, feeling, or promise (rather than literal product features)—ideal for food, beauty, wellness & luxury hospitality." data-href="#quote-form" data-cta="Explore Evocative Naming →">
+                <span class="bcp-sw-row__num">02</span><div><span class="bcp-sw-row__title">Evocative &amp; Metaphor Names</span><span class="bcp-sw-row__sub">Emotional Hook · FMCG · Lifestyle · Ayurveda</span></div><span class="bcp-sw-row__arrow">↗</span>
+              </button>
+              <button type="button" class="bcp-sw-row" data-img="images/case-studies/sunflex/Sunflex-1.jpg" data-title="Compound & Functional Names" data-desc="Two crisp roots fused seamlessly so B2B distributors, engineers, and global procurement buyers grasp what you do in a single glance." data-href="#quote-form" data-cta="Explore B2B Naming →">
+                <span class="bcp-sw-row__num">03</span><div><span class="bcp-sw-row__title">Compound &amp; B2B Clarity Names</span><span class="bcp-sw-row__sub">Instant Category Signal · Industrial · Pharma · FinTech</span></div><span class="bcp-sw-row__arrow">↗</span>
+              </button>
+              <button type="button" class="bcp-sw-row" data-img="images/project-senal-diamonds.jpg" data-title="Heritage & Root Modernization" data-desc="Respecting Indian cultural, Sanskrit, or founder-family roots while refining spelling into modern typography suitable for international markets." data-href="#quote-form" data-cta="Explore Heritage Naming →">
+                <span class="bcp-sw-row__num">04</span><div><span class="bcp-sw-row__title">Heritage &amp; Cultural Modernization</span><span class="bcp-sw-row__sub">Legacy Jewellery · Artisanal Foods · Real Estate</span></div><span class="bcp-sw-row__arrow">↗</span>
+              </button>
+              <button type="button" class="bcp-sw-row" data-img="images/case-studies/grabz/02-BAS-Grabz.jpg" data-title="Sub-Brand & Portfolio Architecture" data-desc="Structured family naming systems (master brand + variant tiering) so 15 flavours, grades, or SaaS modules feel unified instead of chaotic." data-href="packaging-design-services-india.php" data-cta="See Packaging Systems →">
+                <span class="bcp-sw-row__num">05</span><div><span class="bcp-sw-row__title">Sub-Brand &amp; SKU Hierarchy</span><span class="bcp-sw-row__sub">Product Lines · Variant Names · Corporate Subsidiaries</span></div><span class="bcp-sw-row__arrow">↗</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="bcp-band bcp-band--white">
+      <div class="bcp-wrap">
+        <div style="max-width:740px;margin-bottom:52px;">
+          <div class="bcp-kicker">The Naming Filter</div>
+          <h2 class="bcp-h2">Four Strict Tests Every Shortlisted Name Must <em>Pass</em></h2>
+          <p class="bcp-lead" style="margin-bottom:0 !important;">We never throw a raw list of random words at you. Every final name candidate clears four real-world filters before reaching your table.</p>
+        </div>
+        <div>
+          
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">01</div>
+              <h3>The Phone-Call & WhatsApp Test</h3>
+              <p class="bcp-guide-row__copy">If you tell someone your brand name on a noisy phone call, can they spell and search it on Google without asking twice? Clean syllable rhythm and crisp consonants drive effortless word-of-mouth.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>2–3 Syllable Punch</li><li>Zero Spelling Confusion</li><li>Strong Verbal Rhythm</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">02</div>
+              <h3>Multi-Lingual & Export Safety Screen</h3>
+              <p class="bcp-guide-row__copy">A word that sounds classy in English can carry unintended slang in Hindi, Gujarati, or Arabic export markets. We screen every candidate across key regional and global contexts.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>English / Hindi / Gujarati Check</li><li>Global Export Pronounceability</li><li>No Awkward Acronyms</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">03</div>
+              <h3>Preliminary IP India Class Screening</h3>
+              <p class="bcp-guide-row__copy">Before founders fall in love with a name, we verify exact and phonetically similar conflicting marks inside your Nice Trademark Class (FMCG Class 29/30, Cosmetics Class 3, Software Class 42, etc.).</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Nice Class 1–45 Screening</li><li>Phonetic Conflict Check</li><li>.com / .in Domain Check</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">04</div>
+              <h3>Descriptor & Tagline Pairing</h3>
+              <p class="bcp-guide-row__copy">Even the sharpest brand name benefits from a clear 3–6 word positioning tagline right beneath it. We test visual lockup balance and pair every winner with tagline routes.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Category Descriptor Alignment</li><li>Founder Rationale Notes</li><li>Future Logo Readiness</li>
+              </ul>
+            </div>
+        </div>
+      </div>
+    </section>
+
+      
+    <section class="bcp-band bcp-band--dark">
+      <div class="bcp-wrap">
+        <div style="max-width:740px;">
+          <div class="bcp-kicker bcp-kicker--light">Sprint Choreography</div>
+          <h2 class="bcp-h2 bcp-h2--white">From Discovery Brief to <em>Trade-Ready Name</em></h2>
+          <p class="bcp-lead bcp-lead--light" style="margin-bottom:0 !important;">A calm, transparent 3-step naming process with zero guesswork.</p>
+        </div>
+        <div class="bcp-roadmap">
+          
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">STEP 01 · BRIEF</span>
+              <h3>Category & Territory Mapping</h3>
+              <p>Locking brand positioning, target buyer psychology, words to embrace/avoid, and trademark class scope.</p>
+            </div>
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">STEP 02 · IDEATION</span>
+              <h3>150+ Explorations</h3>
+              <p>Brainstorming across coined, evocative, compound, and heritage creative territories without self-censoring.</p>
+            </div>
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">STEP 03 · SCREENING</span>
+              <h3>Linguistic, Domain & IP Filter</h3>
+              <p>Eliminating lookalikes, checking .com/.in availability, and testing voice recall until top 8–12 survive.</p>
+            </div>
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">STEP 04 · LOCK</span>
+              <h3>Rationale Dossier & Taglines</h3>
+              <p>Founder presentation with story origins, tagline lockups, and immediate readiness for Logo & Identity design.</p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+      
+    <section class="bcp-band bcp-band--cream">
+      <div class="bcp-wrap bcp-handover-grid">
+        <div>
+          <div class="bcp-kicker">Naming Handover</div>
+          <h2 class="bcp-h2">What Your Founders Receive Inside the <em>Naming Dossier</em></h2>
+          <p class="bcp-lead">Clear documentation your legal counsel, directors, and designers can act on immediately.</p>
+          <a href="#quote-form" class="bcp-btn-outline">Ask About Deliverables →</a>
+        </div>
+        <div class="bcp-check-items">
+          
+            <div class="bcp-check-item">
+              <strong>8–12 Screened Finalist Names</strong>
+              <p>Categorized neatly by strategic territory with phonetic pronunciation keys and etymology stories.</p>
+            </div>
+            <div class="bcp-check-item">
+              <strong>Trademark Class Screening Notes</strong>
+              <p>Preliminary IP India similarity notes per relevant Nice Class ready for formal attorney filing.</p>
+            </div>
+            <div class="bcp-check-item">
+              <strong>Domain & Social Handle Matrix</strong>
+              <p>Availability status across .com, .in, Instagram, LinkedIn, and brand suffix extensions.</p>
+            </div>
+            <div class="bcp-check-item">
+              <strong>Matched Brand Taglines</strong>
+              <p>2–3 distinct positioning tagline options crafted specifically for your winning selection.</p>
+            </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="bcp-band bcp-band--white" id="faq">
+      <div class="bcp-wrap bcp-faq-split">
+        <div class="bcp-faq-sticky">
+          <div class="bcp-kicker">Naming FAQs</div>
+          <h2 class="bcp-h2">Questions on Phonetics, Domains &amp; <em>Trademark</em> Screening</h2>
+          <p class="bcp-lead">Everything founders ask before locking a company or product name.</p>
+          <div class="bcp-btn-row" style="margin-top:24px;">
+            <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
+            <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
+          </div>
+        </div>
+        <div class="bcp-faq-items">
+          
+            <details class="bcp-faq-item" open>
+              <summary>Why invest in professional Branding Name Creation instead of guessing names internally?</summary>
+              <div class="bcp-faq-item__ans">A rushed internal name often fails Indian Trademark registration years later—forcing costly re-printing, packaging cylinders, and domain changes. Structured naming creates an unforgettable name that can actually be legally protected.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>How many naming options do we explore before selecting a final name?</summary>
+              <div class="bcp-faq-item__ans">Our strategists generate 150+ raw explorations across 4–5 strategic territories, filter them down for phonetics, language safety, and trademark availability, and present the strongest 8–12 names with full rationale.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Do you check Indian Trademark Classes and domain availability?</summary>
+              <div class="bcp-faq-item__ans">Yes. Every shortlisted name undergoes preliminary Nice Class (Classes 1–45) phonetic similarity screening on IP India along with .com / .in availability checks before final presentation to founders.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Does Branding Name Creation include taglines and logo design?</summary>
+              <div class="bcp-faq-item__ans">Tagline and descriptor pairing come standard inside every naming sprint, and you can seamlessly extend straight into Logo Design Services India and Packaging once your name is locked.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+    
+    <section class="bcp-band bcp-band--cream" id="quote-form">
+      <div class="bcp-wrap">
+        <div class="bcp-brief-split">
+          <div>
+            <div class="bcp-kicker">Naming Brief</div>
+            <h2 class="bcp-h2">Launch Your <em>Brand Naming</em> Sprint</h2>
+            <p class="bcp-lead">Share your industry, product idea, target markets, and words or vibes you like—our strategy team replies within 24 hours.</p>
+            <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
+              <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
+              <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
+              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
+            </div>
+          </div>
+          <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Branding Name Creation">
+            <div class="bcp-field"><label for="bfName">Your Name *</label><input id="bfName" type="text" required placeholder="Full name" /></div>
+            <div class="bcp-field"><label for="bfEmail">Work Email *</label><input id="bfEmail" type="email" required placeholder="name@company.com" /></div>
+            <div class="bcp-field"><label for="bfPhone">Phone / WhatsApp *</label><input id="bfPhone" type="tel" required placeholder="+91 98250 00000" /></div>
+            <div class="bcp-field"><label for="bfScope">Naming Scope</label><select id="bfScope"><option value="New Company / Startup Brand Name">New Company / Startup Brand Name</option><option value="New FMCG / Product Line Naming">New FMCG / Product Line Naming</option><option value="Brand Rename + Tagline">Brand Rename + Tagline</option><option value="Naming + Complete Logo &amp; Identity">Naming + Complete Logo & Identity</option><option value="Multi-SKU Sub-Brand Architecture">Multi-SKU Sub-Brand Architecture</option></select></div>
+            <div class="bcp-field is-full"><label for="bfMsg">Project Details & Timeline *</label><textarea id="bfMsg" required placeholder="Your business category, target customers (India / Export), Trademark Class if known, and timeline..."></textarea></div>
+            <div class="bcp-field is-full"><button type="submit" class="bcp-submit-btn">Request Naming Proposal →</button></div>
+            <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+    
+    <section class="bcp-band bcp-band--cream" style="padding-top:56px;padding-bottom:72px;">
+      <div class="bcp-wrap">
+        <div class="bcp-kicker">Explore More Buttercup Pages</div>
+        <div class="bcp-related-strip">
+          
+            <a href="branding-agency-ahmedabad.php" class="bcp-related-card">
+              <span>Branding Agency Ahmedabad</span>
+              <span>→</span>
+            </a>
+            <a href="brandingagencyindia.php" class="bcp-related-card">
+              <span>Branding Agency India</span>
+              <span>→</span>
+            </a>
+            <a href="logo-design-services-india.php" class="bcp-related-card">
+              <span>Logo Design Services India</span>
+              <span>→</span>
+            </a>
+            <a href="packaging-design-services-india.php" class="bcp-related-card">
+              <span>Packaging Design Services India</span>
+              <span>→</span>
+            </a>
+            <a href="brochure-design-company-india.php" class="bcp-related-card">
+              <span>Brochure Design Company India</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-company-india.php" class="bcp-related-card">
+              <span>Graphic Design Company India</span>
+              <span>→</span>
+            </a>
+            <a href="graphic-design-services-india.php" class="bcp-related-card">
+              <span>Graphic Design Services India</span>
+              <span>→</span>
+            </a>
+            <a href="career.php" class="bcp-related-card">
+              <span>Career</span>
+              <span>→</span>
+            </a>
+            <a href="sitemap.php" class="bcp-related-card">
+              <span>Sitemap</span>
+              <span>→</span>
+            </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="section is-footer fy-footer rwl-footer" aria-label="Footer">
+      <!-- Ambient Moving Light Video Background -->
+      <div class="rwl-bg-light-wrap" aria-hidden="true">
+        <video id="rwlBgLightVideo" class="rwl-bg-light-video" src="videos/rocket-bg-light.mp4"
+          data-src="videos/rocket-bg-light.mp4" loop muted playsinline preload="metadata"></video>
+      </div>
+
+      <!-- Center Floating 3D Sculpture WebGL Canvas Layer (Full HD 1080p) -->
+      <div class="rwl-sculpture-wrap" aria-hidden="true">
+        <canvas id="rwlSculptureCanvas" class="rwl-sculpture-canvas" width="1440" height="1440"></canvas>
+        <video id="rwlSculptureVideo" class="rwl-hidden-video" src="videos/rocket-object-1080p.mp4"
+          data-src="videos/rocket-object-1080p.mp4" loop muted playsinline preload="metadata"
+          crossorigin="anonymous"></video>
+      </div>
+
+      <!-- Giant Horizontal Infinite Marquee -->
+      <div class="rwl-marquee-wrap" aria-hidden="true">
+        <div class="rwl-marquee-track">
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+        </div>
+        <div class="rwl-marquee-track" aria-hidden="true">
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+          <span class="rwl-marquee-text">Buttercup Advertising Studio</span>
+          <span class="rwl-marquee-sep">✦</span>
+        </div>
+      </div>
+
+      <!-- Foreground Content Container -->
+      <div class="rwl-content-container">
+        <!-- Top Row -->
+        <div class="rwl-top-row">
+          <!-- Left: Studio Details & CTA Button -->
+          <div class="rwl-info-col">
+            <!-- BAS Brand Mark Logo (bas.png) -->
+            <div class="rwl-brand-mark">
+              <a href="#" class="rwl-brand-logo-link" aria-label="Buttercup Advertising Studio">
+                <img src="images/gravity/bas.png" alt="Buttercup Advertising Studio Logo" class="rwl-brand-logo-img"
+                  loading="lazy" decoding="async" />
+              </a>
+            </div>
+            <div class="rwl-mono-info">
+              <p class="rwl-mono-line is-title">BUTTERCUP ADVERTISING STUDIO</p>
+              <p class="rwl-mono-line">AHMEDABAD, GUJARAT &mdash; INDIA</p>
+              <p class="rwl-mono-line"><a href="mailto:info@buttercup.in" class="rwl-mono-link">INFO@BUTTERCUP.IN</a>
+              </p>
+              <p class="rwl-mono-line"><a href="tel:+919925034404" class="rwl-mono-link">+91 99250 34404</a></p>
+            </div>
+            <a href="pages/contact/index.html" class="rwl-quote-btn">
+              <span>Request a Free Quote</span>
+              <svg class="rwl-btn-arrow" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 10H16M16 10L10.5 4.5M16 10L10.5 15.5" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right: 3 Link Columns -->
+          <div class="rwl-nav-cols">
+            <!-- Col 1: Pages -->
+            <div class="rwl-col">
+              <h4 class="rwl-col-title">Pages</h4>
+              <ul class="rwl-col-links">
+                <li><a href="index.html" class="rwl-link">HOME</a></li>
+                <li><a href="pages/about/index.html" class="rwl-link">ABOUT</a></li>
+                <li><a href="pages/services/brand-strategy/index.html" class="rwl-link">SERVICES</a></li>
+                <li><a href="pages/case-studies/index.html" class="rwl-link">WORK</a></li>
+                <li><a href="pages/industries/product-base/index.html" class="rwl-link">INDUSTRIES</a></li>
+                <li><a href="pages/blogs/index.html" class="rwl-link">BLOG</a></li>
+                <li><a href="career.php" class="rwl-link">CAREER</a></li>
+                <li><a href="sitemap.php" class="rwl-link">SITEMAP</a></li>
+                <li><a href="pages/contact/index.html" class="rwl-link">CONTACT</a></li>
+              </ul>
+            </div>
+
+            <!-- Col 2: Services -->
+            <div class="rwl-col">
+              <h4 class="rwl-col-title">Services</h4>
+              <ul class="rwl-col-links">
+                <li><a href="pages/services/brand-strategy/index.html" class="rwl-link">BRAND STRATEGY</a></li>
+                <li><a href="pages/services/visual-identity/index.html" class="rwl-link">VISUAL IDENTITY</a></li>
+                <li><a href="pages/services/marketing-communication/index.html" class="rwl-link">COMMUNICATION</a></li>
+                <li><a href="pages/services/web-development/index.html" class="rwl-link">WEBSITE DEVELOPMENT</a></li>
+                <li><a href="pages/industries/product-base/index.html" class="rwl-link">PRODUCT BASE</a></li>
+                <li><a href="pages/industries/service-base/index.html" class="rwl-link">SERVICE BASE</a></li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Follow -->
+            <div class="rwl-col">
+              <h4 class="rwl-col-title">Follow</h4>
+              <ul class="rwl-col-links">
+                <li><a href="https://www.instagram.com/buttercupadvertisingstudio/" target="_blank"
+                    rel="noopener noreferrer" class="rwl-link">INSTAGRAM</a></li>
+                <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+                    class="rwl-link">FACEBOOK</a></li>
+                <li><a href="https://www.linkedin.com/company/buttercup-advertising-studio/?originalSubdomain=in"
+                    target="_blank" rel="noopener noreferrer" class="rwl-link">LINKEDIN</a></li>
+                <li><a href="https://wa.me/919925034404" target="_blank" rel="noopener noreferrer"
+                    class="rwl-link">WHATSAPP</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Row -->
+        <div class="rwl-bottom-row">
+          <div class="rwl-bottom-left">
+            <p class="rwl-legal-text">2026© BUTTERCUP ADVERTISING STUDIO. ALL RIGHTS RESERVED. &bull; <a
+                href="pages/terms/index.html" class="rwl-link" style="font-size:12px; display:inline;">Terms of
+                Service</a> &bull; <a href="utilities/licenses.html" class="rwl-link"
+                style="font-size:12px; display:inline;">Privacy Policy</a> &bull; <a href="sitemap.php"
+                class="rwl-link" style="font-size:12px; display:inline;">Sitemap</a></p>
+          </div>
+          <div class="rwl-bottom-right">
+            <button type="button" class="rwl-password-btn" id="homeLoginBtn" aria-label="Studio Master Portal Login">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                <polyline points="10 17 15 12 10 7"></polyline>
+                <line x1="15" y1="12" x2="3" y2="12"></line>
+              </svg>
+              <span>Login</span>
+            </button>
+            <button type="button" class="rwl-password-btn" id="rwlPasswordBtn" aria-label="Editor Access">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>Password</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  <script src="js/rocket-footer.js?v=4" defer></script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/CustomEase.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/locomotive-scroll.min.js" defer></script>
+  <script src="js/seo-motion.js?v=2" defer></script>
+  <script src="js/newhome-top.js?v=2" defer></script>
+  <script src="js/main.js?v=162" defer></script>
+  <script src="js/ai-assistant.js?v=128" defer></script>
+  <script src="js/loader.js?v=6" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var navWrap = document.getElementById('oxNavWrap');
+      var isDarkHero = document.body.classList.contains('bcp-dark-hero');
+      function syncNavContrast() {
+        if (!navWrap) return;
+        navWrap.classList.remove('at-top');
+        navWrap.classList.add('is-scrolled');
+        if (isDarkHero) navWrap.classList.toggle('bcp-nav-scrolled', window.scrollY > 420);
+      }
+      syncNavContrast();
+      window.addEventListener('scroll', syncNavContrast, { passive: true });
+
+      document.querySelectorAll('[data-action="open-ai"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (typeof window.openButtercupAi === 'function') window.openButtercupAi();
+        });
+      });
+
+      (function(){var list=document.getElementById('bcpSwList');if(!list)return;var img=document.getElementById('bcpSwImg'),title=document.getElementById('bcpSwTitle'),desc=document.getElementById('bcpSwDesc'),link=document.getElementById('bcpSwLink');list.querySelectorAll('.bcp-sw-row').forEach(function(btn){function activate(){list.querySelectorAll('.bcp-sw-row').forEach(function(b){b.classList.remove('is-active');});btn.classList.add('is-active');if(img&&btn.dataset.img)img.src=btn.dataset.img;if(title)title.textContent=btn.dataset.title;if(desc)desc.textContent=btn.dataset.desc;if(link){if(btn.dataset.href){link.style.display='';link.href=btn.dataset.href;link.textContent=btn.dataset.cta;}else{link.style.display='none';}}}btn.addEventListener('mouseenter',activate);btn.addEventListener('click',function(e){if(btn.classList.contains('is-active')&&btn.dataset.href){window.location.href=btn.dataset.href;}else{e.preventDefault();activate();}});});})();
+
+      var form = document.getElementById('bcpBriefForm');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('bfName').value || '').trim();
+          var email = (document.getElementById('bfEmail').value || '').trim();
+          var phone = (document.getElementById('bfPhone').value || '').trim();
+          var scope = document.getElementById('bfScope').value;
+          var msg = (document.getElementById('bfMsg').value || '').trim();
+          var statusEl = document.getElementById('bcpFormStatus');
+          var ctx = form.dataset.pageContext || 'Website Inquiry';
+          var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
+          fetch('https://formsubmit.co/ajax/info@buttercup.in', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
+          }).catch(function () {});
+          if (statusEl) {
+            statusEl.style.display = 'block';
+            statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';
+          }
+          form.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

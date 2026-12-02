@@ -14,6 +14,9 @@
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule \.php$ - [L]
 
+  # Guard all 10 live SEO/GEO PHP pages from ever hitting legacy 301 rules
+  RewriteRule ^(branding-agency-ahmedabad|branding-name-creation|brandingagencyindia|logo-design-services-india|packaging-design-services-india|brochure-design-company-india|graphic-design-company-india|graphic-design-services-india|career|sitemap)\.php/?$ - [L,NC]
+
   # 0b. Legacy PHP Website 301 Redirects (SEO Equity Preservation — never touches existing .php files)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^sitemap\.php/?$ /sitemap.xml [R=301,L,NC]
