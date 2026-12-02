@@ -522,7 +522,7 @@
           <div class="industry-dropdown-popup more-popup" id="oxMorePopup">
             <div class="more-popup-top">
               <span class="industry-popup-tag">EXPLORE MORE PAGES</span>
-              <span class="more-popup-badge">7 SPECIALIZED PAGES + AI</span>
+              <span class="more-popup-badge">6 SOLUTIONS · WORK · AI</span>
             </div>
             <div class="more-popup-grid">
               <a href="branding-agency-ahmedabad.php" class="more-popup-card">
@@ -579,13 +579,13 @@
                   <div class="more-popup-card__desc">Studio culture &amp; future talent pool at Buttercup</div>
                 </div>
               </a>
-              <a href="sitemap.php" class="more-popup-card">
+              <a href="pages/case-studies/index.html" class="more-popup-card">
                 <div class="more-popup-card__icon">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
                 </div>
                 <div class="more-popup-card__body">
-                  <div class="more-popup-card__title"><span>HTML Sitemap</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Complete crawlable directory of buttercup.in pages</div>
+                  <div class="more-popup-card__title"><span>Case Studies</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
+                  <div class="more-popup-card__desc">Selected branding, packaging &amp; web transformations</div>
                 </div>
               </a>
               <button type="button" class="more-popup-card is-ai-card" data-action="open-ai">
@@ -601,7 +601,7 @@
             <div class="more-popup-footer">
               <span>Buttercup Advertising Studio · Ahmedabad, India</span>
               <div class="more-popup-footer-links">
-                <a href="pages/case-studies/index.html">Case Studies →</a>
+                <a href="pages/about/index.html">About Studio →</a>
                 <a href="pages/contact/index.html">Contact →</a>
               </div>
             </div>
@@ -632,7 +632,7 @@
     <a href="graphic-design-company-india.php">Graphic Design Company</a>
     <a href="graphic-design-services-india.php">Graphic Design Services</a>
     <a href="career.php">Careers</a>
-    <a href="sitemap.php">Sitemap</a>
+    <a href="pages/case-studies/index.html">Case Studies</a>
     <button type="button" class="ox-mobile-link" data-action="open-ai" style="color:#0b7a57;">Ask Buttercup AI ✦</button>
     <a href="pages/contact/index.html" class="ox-btn" style="align-self:flex-start;">
       <span class="ox-btn__text"><span class="ox-btn__inner"><span>Request a Free Quote</span><span>Request a Free Quote</span></span></span>
@@ -911,7 +911,8 @@
             <p class="rwl-legal-text">2026© BUTTERCUP ADVERTISING STUDIO. ALL RIGHTS RESERVED. &bull; <a
                 href="pages/terms/index.html" class="rwl-link" style="font-size:12px; display:inline;">Terms of
                 Service</a> &bull; <a href="utilities/licenses.html" class="rwl-link"
-                style="font-size:12px; display:inline;">Privacy Policy</a></p>
+                style="font-size:12px; display:inline;">Privacy Policy</a> &bull; <a href="sitemap.php"
+                class="rwl-link" style="font-size:12px; display:inline;">HTML Sitemap</a></p>
           </div>
           <div class="rwl-bottom-right">
             <button type="button" class="rwl-password-btn" id="homeLoginBtn" aria-label="Studio Master Portal Login">
