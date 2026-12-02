@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=4" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -162,26 +162,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does your brochure design company handle copywriting and infographics too?",
+          "name": "Does Buttercup handle content writing, structure, and technical diagrams too?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every Buttercup brochure or corporate profile includes narrative flow restructuring, B2B technical copywriting, custom schematic diagrams, and bespoke tables alongside editorial print layout."
+            "text": "Yes. Most raw Word docs are too dense for busy buyers. We restructure chapters, tighten copywriting, design infographics/tables, and align photography before final layout."
           }
         },
         {
           "@type": "Question",
-          "name": "Do we get both press-ready print files and digital sharing PDFs?",
+          "name": "Will we receive both high-resolution offset print files and an interactive WhatsApp PDF?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. You receive 300-DPI CMYK offset print-ready PDFs (with bleed, crop marks, and spot finish layers) plus a crisp compressed interactive WhatsApp/web PDF with clickable tables of contents."
+            "text": "Every brochure includes both: a 300-DPI CMYK print-ready PDF (with bleed, crop marks, and Spot UV/foil masks) plus a crisp under-8MB clickable digital PDF."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the turnaround time for a 24-page corporate brochure or catalogue?",
+          "name": "How long does a 24-page corporate profile or 60-page product catalogue take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Concept cover + interior spread system is delivered in week 1, and full multi-page production finishes within 2–3 weeks depending on SKU photography and content readiness."
+            "text": "Cover + master interior spread templates are locked within Week 1, and full multi-page production finishes in 2–4 weeks depending on SKU data readiness."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you coordinate directly with our offset printer on paper GSM and binding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — we specify coated/textured art stock weights, saddle vs PUR/section binding, and sign off digital dummy proofs with your printer."
           }
         }
       ]
@@ -655,10 +663,10 @@
             <span>400+ PUBLICATIONS DELIVERED</span>
           </div>
           <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Brochure Design Company India</span></nav>
-          <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,0.75fr);gap:40px;align-items:end;" class="bcp-print-top-split">
+          <div style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,0.75fr);gap:44px;align-items:end;">
             <h1 class="bcp-h1" style="margin-bottom:0 !important;">Corporate Brochures &amp; <em>Catalogues</em> Built to Close High-Ticket B2B Deals</h1>
             <div>
-              <p class="bcp-lead" style="margin-bottom:20px !important;">Decision-makers judge enterprise credibility in how clearly your capability is presented. We design company profiles, technical export catalogues, real estate lookbooks, and investor pitch decks across India.</p>
+              <p class="bcp-lead" style="margin-bottom:24px !important;">Buyers judge enterprise scale in the first 10 seconds of flipping your brochure. We craft authoritative company profiles, multi-SKU export catalogues, luxury real estate lookbooks, and pitch decks across India.</p>
               <div class="bcp-btn-row">
                 <a href="#quote-form" class="bcp-btn-emerald">Scope a Brochure →</a>
                 <a href="projects/sunflex.html" class="bcp-btn-outline">View Print Case Study</a>
@@ -673,78 +681,124 @@
         </div>
       </section>
 
-      <!-- Editorial Numbered Formats Index (Matches Homepage 'Our Services' Aesthetic) -->
-      <section class="bcp-band bcp-band--white">
-        <div class="bcp-wrap">
-          <div class="bcp-kicker">Publication &amp; Sales Collateral Formats</div>
-          <h2 class="bcp-h2" style="margin-bottom:38px !important;">Every Format Engineered for <em>Clarity &amp; Authority</em></h2>
+      
+    <section class="bcp-metrics-minimal">
+      <div class="bcp-wrap bcp-metrics-grid">
+        
+          <div class="bcp-metric-cell">
+            <strong>300 DPI</strong>
+            <span>CMYK offset-calibrated artwork with exact bleed & Spot UV masks</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>500+ SKUs</strong>
+            <span>Clean technical tables built in Adobe InDesign master grids</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>< 8 MB</strong>
+            <span>Clickable interactive digital PDF exported for instant WhatsApp sharing</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>2–4 Wks</strong>
+            <span>Structured chapter-by-chapter production from copy to press PDF</span>
+          </div>
+      </div>
+    </section>
 
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">01</div>
-            <h3 class="bcp-index-row__title">Corporate Company Profiles</h3>
-            <p>Flagship 12–48 page enterprise stories integrating leadership profiles, manufacturing capacity diagrams, quality certifications, and global client footprints.</p>
-            <div class="bcp-index-row__specs bcp-mono">Print + Web PDF<br/>2–3 Weeks</div>
-          </div>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">02</div>
-            <h3 class="bcp-index-row__title">Industrial &amp; Export Catalogues</h3>
-            <p>Clear spec matrices for 50 to 500+ SKUs across ceramics, tiles, valves, electricals, machinery, chemicals, and textiles — designed for procurement teams.</p>
-            <div class="bcp-index-row__specs bcp-mono">InDesign Master Grid<br/>Multi-SKU Tables</div>
-          </div>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">03</div>
-            <h3 class="bcp-index-row__title">Real Estate Coffee-Table Lookbooks</h3>
-            <p>Architectural luxury storytelling pairing 3D elevation renders, lifestyle spreads, floor plan schematics, and tactile hardbound finishing.</p>
-            <div class="bcp-index-row__specs bcp-mono">Spot UV &amp; Foil<br/>Showroom Editions</div>
-          </div>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">04</div>
-            <h3 class="bcp-index-row__title">Investor Pitch Decks &amp; Annual Reports</h3>
-            <p>Data visualization, financial callouts, and persuasive executive narratives engineered for Series-A/B fundraising, IPO roadshows, and board reviews.</p>
-            <div class="bcp-index-row__specs bcp-mono">Figma / PPTX / PDF<br/>7–10 Days</div>
-          </div>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">05</div>
-            <h3 class="bcp-index-row__title">Bi-Fold, Tri-Fold &amp; Gatefold Mailers</h3>
-            <p>Trade-show ready compact pocket folders, product datasheets, and exhibitor hand-outs built for instant sales conversations.</p>
-            <div class="bcp-index-row__specs bcp-mono">Die-Cut Pocket<br/>300 GSM Matte</div>
-          </div>
+      
+    <section class="bcp-band bcp-band--white">
+      <div class="bcp-wrap">
+        <div style="max-width:740px;margin-bottom:52px;">
+          <div class="bcp-kicker">Formats We Engineer</div>
+          <h2 class="bcp-h2">Every Publication Tailored to <em>How Your Sales Team Sells</em></h2>
+          <p class="bcp-lead" style="margin-bottom:0 !important;">From crisp 8-page trade show mailers to 80-page export product encyclopedias, each layout turns complex capabilities into effortless reading.</p>
         </div>
-      </section>
+        <div>
+          
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">01</div>
+              <h3>Corporate Company Profiles</h3>
+              <p class="bcp-guide-row__copy">Flagship 12 to 48-page brand books integrating leadership vision, plant capacity figures, quality certifications, client logos, and regional reach.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Narrative Chapter Flow</li><li>Custom Infographics & Maps</li><li>Leadership & Factory Spreads</li><li>12–48 Page Print + Web PDF</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">02</div>
+              <h3>Industrial & Export Product Catalogues</h3>
+              <p class="bcp-guide-row__copy">Engineered for ceramics, tiles, valves, electricals, chemicals, textiles, and machinery. Buyers scan technical dimensions, SKUs, and part codes in seconds.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Multi-SKU Comparison Grids</li><li>Clean CAD Spec Diagrams</li><li>Color Index Navigation Tabs</li><li>InDesign Modular System</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">03</div>
+              <h3>Real Estate & Hospitality Lookbooks</h3>
+              <p class="bcp-guide-row__copy">Tactile coffee-table books blending architectural 3D renders, amenity lifestyle photography, neighborhood maps, and precision floor plans.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Uncoated Textured Paper Specs</li><li>Copper/Gold Hot Foil Covers</li><li>Architectural Floor Plan Styling</li><li>Showroom Keepsake Binding</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">04</div>
+              <h3>Investor Pitch Decks & Annual Reports</h3>
+              <p class="bcp-guide-row__copy">Persuasive financial and growth narratives turning dense spreadsheets into crisp charts and executive storytelling for fundraising or board reviews.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Data Visualization Charts</li><li>Keynote / PPTX / Figma Editable</li><li>Custom Icon & Diagram Suite</li><li>7–10 Day Sprint Turnaround</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">05</div>
+              <h3>Bi-Fold, Tri-Fold & Die-Cut Pocket Folders</h3>
+              <p class="bcp-guide-row__copy">Trade-show sales kits with insertable single-sheet technical spec cards so sales reps customize handouts per client without reprinting the entire book.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Custom Pocket Die-Lines</li><li>300–350 GSM Art Card</li><li>Matte / Velvet Lamination</li><li>Interchangeable Product Inserts</li>
+              </ul>
+            </div>
+        </div>
+      </div>
+    </section>
 
-      <!-- Dark Paper, Binding & Finishing Craft Guide -->
-      <section class="bcp-band bcp-band--dark">
-        <div class="bcp-wrap">
-          <div class="bcp-kicker bcp-kicker--light">Tactile Print Craftsmanship</div>
-          <h2 class="bcp-h2 bcp-h2--white">Specified Down to the <em>Paper GSM &amp; Binding</em></h2>
-          <div class="bcp-pillar-list" style="margin-top:36px;">
-            <div class="bcp-pillar-item">
-              <h3>Paper Stock Architecture</h3>
-              <p>300–350 GSM Art Card / uncoated textured Montblanc / Conqueror cover paired with 130–170 GSM inner spreads for zero bleed-through.</p>
-            </div>
-            <div class="bcp-pillar-item">
-              <h3>Binding Engineering</h3>
-              <p>Center-pin saddle stitch for brisk 8–20p mailers; PUR lay-flat binding &amp; case-bound section sewing for heirloom 64p+ books.</p>
-            </div>
-            <div class="bcp-pillar-item">
-              <h3>Luxury Embellishments</h3>
-              <p>Separate fifth-plate Spot UV, micro-embossing, blind deboss, velvet soft-touch lamination, and copper/gold foil masks included.</p>
-            </div>
-            <div class="bcp-pillar-item">
-              <h3>Dual WhatsApp &amp; Interactive PDF</h3>
-              <p>Every print publication is exported simultaneously as an under-8MB crisp interactive PDF with clickable page jump links.</p>
-            </div>
-          </div>
+      
+    <section class="bcp-band bcp-band--dark">
+      <div class="bcp-wrap">
+        <div style="max-width:740px;">
+          <div class="bcp-kicker bcp-kicker--light">Paper, Binding & Pre-Press</div>
+          <h2 class="bcp-h2 bcp-h2--white">Tactile Print Craft Specified Down to the <em>GSM &amp; Binding</em></h2>
+          <p class="bcp-lead bcp-lead--light" style="margin-bottom:0 !important;">Screens forgive sloppy margins; printing presses never do. Our print directors obsess over four physical production pillars.</p>
         </div>
-      </section>
+        <div class="bcp-roadmap">
+          
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">SPEC 01</span>
+              <h3>Paper Stock Pairing</h3>
+              <p>300–350 GSM Matte Art / Montblanc / textured cover paired with 130–170 GSM inner spreads for crisp ink density and zero bleed-through.</p>
+            </div>
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">SPEC 02</span>
+              <h3>Binding Architecture</h3>
+              <p>Center-pin saddle stitch for brisk 8–20 page mailers; PUR lay-flat binding & section-sewn hardcase for flagship 64+ page books.</p>
+            </div>
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">SPEC 03</span>
+              <h3>Spot UV, Foil & Emboss</h3>
+              <p>Isolated vector 5th-plate Spot UV gloss highlights, blind debossing, and metallic gold/bronze hot stamping on covers.</p>
+            </div>
+            <div class="bcp-road-step ">
+              <span class="bcp-mono">SPEC 04</span>
+              <h3>Interactive Digital Twin</h3>
+              <p>Alongside offset files, every page gets clickable table-of-contents links and compressed lightweight export for WhatsApp & web downloads.</p>
+            </div>
+        </div>
+      </div>
+    </section>
 
       
     <section class="bcp-band bcp-band--white" id="faq">
       <div class="bcp-wrap bcp-faq-split">
         <div class="bcp-faq-sticky">
           <div class="bcp-kicker">Brochure & Catalogue FAQs</div>
-          <h2 class="bcp-h2">Print Production, Copy &amp; <em>Catalogue</em> Questions</h2>
-          <p class="bcp-lead">Direct answers for marketing managers and industrial exporters across India.</p>
+          <h2 class="bcp-h2">Questions on Print, Copy &amp; <em>Catalogue</em> Production</h2>
+          <p class="bcp-lead">Straightforward clarity for export managers, real estate teams, and corporate marketing heads.</p>
           <div class="bcp-btn-row" style="margin-top:24px;">
             <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
             <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
@@ -753,16 +807,20 @@
         <div class="bcp-faq-items">
           
             <details class="bcp-faq-item" open>
-              <summary>Does your brochure design company handle copywriting and infographics too?</summary>
-              <div class="bcp-faq-item__ans">Yes. Every Buttercup brochure or corporate profile includes narrative flow restructuring, B2B technical copywriting, custom schematic diagrams, and bespoke tables alongside editorial print layout.</div>
+              <summary>Does Buttercup handle content writing, structure, and technical diagrams too?</summary>
+              <div class="bcp-faq-item__ans">Yes. Most raw Word docs are too dense for busy buyers. We restructure chapters, tighten copywriting, design infographics/tables, and align photography before final layout.</div>
             </details>
             <details class="bcp-faq-item">
-              <summary>Do we get both press-ready print files and digital sharing PDFs?</summary>
-              <div class="bcp-faq-item__ans">Yes. You receive 300-DPI CMYK offset print-ready PDFs (with bleed, crop marks, and spot finish layers) plus a crisp compressed interactive WhatsApp/web PDF with clickable tables of contents.</div>
+              <summary>Will we receive both high-resolution offset print files and an interactive WhatsApp PDF?</summary>
+              <div class="bcp-faq-item__ans">Every brochure includes both: a 300-DPI CMYK print-ready PDF (with bleed, crop marks, and Spot UV/foil masks) plus a crisp under-8MB clickable digital PDF.</div>
             </details>
             <details class="bcp-faq-item">
-              <summary>What is the turnaround time for a 24-page corporate brochure or catalogue?</summary>
-              <div class="bcp-faq-item__ans">Concept cover + interior spread system is delivered in week 1, and full multi-page production finishes within 2–3 weeks depending on SKU photography and content readiness.</div>
+              <summary>How long does a 24-page corporate profile or 60-page product catalogue take?</summary>
+              <div class="bcp-faq-item__ans">Cover + master interior spread templates are locked within Week 1, and full multi-page production finishes in 2–4 weeks depending on SKU data readiness.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Can you coordinate directly with our offset printer on paper GSM and binding?</summary>
+              <div class="bcp-faq-item__ans">Yes — we specify coated/textured art stock weights, saddle vs PUR/section binding, and sign off digital dummy proofs with your printer.</div>
             </details>
         </div>
       </div>
@@ -774,44 +832,27 @@
           <div>
             <div class="bcp-kicker">Brochure Brief</div>
             <h2 class="bcp-h2">Request Your <em>Brochure or Catalogue</em> Scope</h2>
-            <p class="bcp-lead">Share approximate page count, product count, and whether you need both print and interactive digital versions.</p>
-            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+            <p class="bcp-lead">Share your estimated page count, product volume, and whether you need copywriting + photography direction alongside layout.</p>
+            <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
               <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
               <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
               <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
           </div>
           <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Brochure Design Company India">
-            <div class="bcp-field">
-              <label for="bfName">Your Name *</label>
-              <input id="bfName" type="text" required placeholder="Full name" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfEmail">Work Email *</label>
-              <input id="bfEmail" type="email" required placeholder="name@company.com" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfPhone">Phone / WhatsApp *</label>
-              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfScope">Publication Type</label>
-              <select id="bfScope"><option value="Corporate Company Profile (12–32 Pages)">Corporate Company Profile (12–32 Pages)</option><option value="Product / Industrial Catalogue (32+ Pages)">Product / Industrial Catalogue (32+ Pages)</option><option value="Real Estate Luxury Lookbook">Real Estate Luxury Lookbook</option><option value="Investor Pitch Deck / Annual Report">Investor Pitch Deck / Annual Report</option><option value="Tri-Fold / Sales Folder + Trade Datasheet">Tri-Fold / Sales Folder + Trade Datasheet</option></select>
-            </div>
-            <div class="bcp-field is-full">
-              <label for="bfMsg">Project Details & Timeline *</label>
-              <textarea id="bfMsg" required placeholder="Page count estimate, language(s), target trade show or launch date, and whether copywriting is needed..."></textarea>
-            </div>
-            <div class="bcp-field is-full">
-              <button type="submit" class="bcp-submit-btn">Get Brochure Quote →</button>
-            </div>
+            <div class="bcp-field"><label for="bfName">Your Name *</label><input id="bfName" type="text" required placeholder="Full name" /></div>
+            <div class="bcp-field"><label for="bfEmail">Work Email *</label><input id="bfEmail" type="email" required placeholder="name@company.com" /></div>
+            <div class="bcp-field"><label for="bfPhone">Phone / WhatsApp *</label><input id="bfPhone" type="tel" required placeholder="+91 98250 00000" /></div>
+            <div class="bcp-field"><label for="bfScope">Publication Type</label><select id="bfScope"><option value="Corporate Company Profile (12–32 Pages)">Corporate Company Profile (12–32 Pages)</option><option value="Product / Industrial Catalogue (32+ Pages)">Product / Industrial Catalogue (32+ Pages)</option><option value="Real Estate Luxury Lookbook">Real Estate Luxury Lookbook</option><option value="Investor Pitch Deck / Annual Report">Investor Pitch Deck / Annual Report</option><option value="Tri-Fold / Sales Folder + Trade Datasheet">Tri-Fold / Sales Folder + Trade Datasheet</option></select></div>
+            <div class="bcp-field is-full"><label for="bfMsg">Project Details & Timeline *</label><textarea id="bfMsg" required placeholder="Page count estimate, language(s), target trade show or launch date, and whether copywriting is needed..."></textarea></div>
+            <div class="bcp-field is-full"><button type="submit" class="bcp-submit-btn">Get Brochure Proposal →</button></div>
             <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
     
-    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+    <section class="bcp-band bcp-band--cream" style="padding-top:56px;padding-bottom:72px;">
       <div class="bcp-wrap">
         <div class="bcp-kicker">Explore More Buttercup Pages</div>
         <div class="bcp-related-strip">
@@ -1043,14 +1084,12 @@
           var msg = (document.getElementById('bfMsg').value || '').trim();
           var statusEl = document.getElementById('bcpFormStatus');
           var ctx = form.dataset.pageContext || 'Website Inquiry';
-
           var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
           fetch('https://formsubmit.co/ajax/info@buttercup.in', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
           }).catch(function () {});
-
           if (statusEl) {
             statusEl.style.display = 'block';
             statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';

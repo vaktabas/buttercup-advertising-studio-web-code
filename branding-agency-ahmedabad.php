@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=4" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -162,10 +162,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How is this Ahmedabad Branding Studio page different from Brand Strategy?",
+          "name": "How is this Ahmedabad Branding Studio page different from the Brand Strategy page?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is Buttercup Advertising Studio’s complete Ahmedabad agency overview—covering our local studio location, founder leadership by Sneha Vakta Shah, multi-discipline capabilities across visual identity, packaging, campaigns and web, and Gujarat/pan-India client transformations under one roof."
+            "text": "Our Brand Strategy page zooms into positioning and naming alone. This page showcases Buttercup Advertising Studio’s complete Ahmedabad agency studio—covering strategy, logo identity, packaging, catalogues, advertising campaigns, and websites under one local roof led by Sneha Vakta Shah."
           }
         },
         {
@@ -173,7 +173,7 @@
           "name": "Where is Buttercup Advertising Studio located in Ahmedabad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our studio operates from Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425, India. We host in-person client workshops across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and Gandhinagar."
+            "text": "Our studio operates from Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425, India. We host in-person strategy sessions for clients across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and Gandhinagar."
           }
         },
         {
@@ -181,15 +181,23 @@
           "name": "How are branding and packaging projects scoped at Buttercup Ahmedabad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every engagement is custom-scoped based on brand architecture complexity, SKU count, and deliverables. Book a quick discovery call or request a free quote for a transparent project roadmap and tailored proposal."
+            "text": "Every engagement is custom-scoped based on brand architecture complexity, SKU count, and deliverables. Book a quick discovery call or request a free quote for a transparent milestone roadmap."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you work with both Gujarat manufacturers and D2C startups?",
+          "name": "How long does a complete branding project take in Ahmedabad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. With 400+ completed projects across 30+ service industries and 50+ product categories, we serve legacy industrial groups, pharma, real estate developers, jewellery houses, and venture-backed D2C consumer startups."
+            "text": "Lean identity sprints typically complete in 2–4 weeks, while full corporate rebrands including packaging lines and websites run 5–8 weeks with clear weekly check-ins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle trademark-safe brand naming and rebranding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We build phonetically memorable, culturally grounded names and conduct preliminary domain and Indian Trademark Class feasibility checks before final identity design."
           }
         }
       ]
@@ -658,51 +666,63 @@
     <section class="bcp-hero-split">
         <div class="bcp-wrap bcp-hero-split__grid">
           <div>
-            <nav class="bcp-crumb" aria-label="Breadcrumb">
-              <a href="index.html">Home</a><span>/</span><span>Branding Agency Ahmedabad</span>
-            </nav>
-            <div class="bcp-kicker">Ahmedabad · Gujarat · Flagship Creative Studio</div>
+            <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Branding Agency Ahmedabad</span></nav>
+            <div class="bcp-kicker">Ahmedabad · Gujarat · Flagship Studio</div>
             <h1 class="bcp-h1">The <em>Branding Agency</em> Ahmedabad Founders Build With</h1>
             <p class="bcp-lead">
-              Independent, founder-led, and allergic to cookie-cutter templates. From our studio in Ahmedabad, Buttercup Advertising Studio crafts category-defining brand identities, FMCG packaging, corporate catalogues, advertising campaigns, and digital experiences that win <strong>Heart Share first — Market Share next</strong>.
+              Independent, founder-led, and free of repetitive templates. From our studio in Ahmedabad, Buttercup crafts category-leading brand identities, retail packaging, corporate catalogues, campaigns, and websites built to win Heart Share first.
             </p>
             <div class="bcp-btn-row">
-              <a href="#quote-form" class="bcp-btn-emerald">Book Ahmedabad Discovery Call <span>→</span></a>
-              <button type="button" class="bcp-btn-dark" data-action="open-ai">Ask Buttercup AI ✦</button>
-              <a href="pages/case-studies/index.html" class="bcp-btn-outline">View 400+ Works</a>
-            </div>
-            <div class="bcp-inline-facts">
-              <div class="bcp-inline-fact"><strong>400+</strong><span>Projects Delivered</span></div>
-              <div class="bcp-inline-fact"><strong>80+</strong><span>Product &amp; Service Sectors</span></div>
-              <div class="bcp-inline-fact"><strong>95%</strong><span>Client Retention Rate</span></div>
+              <a href="#quote-form" class="bcp-btn-emerald">Start a Brand Project <span>→</span></a>
+              <a href="pages/case-studies/index.html" class="bcp-btn-outline">Explore Our Work</a>
             </div>
           </div>
-          <div class="bcp-studio-frame">
-            <video src="rings.mp4" autoplay loop muted playsinline></video>
-            <div class="bcp-studio-frame__badge">
-              <div>
-                <strong>Buttercup Advertising Studio</strong>
-                <span>23.02° N, 72.57° E · Ahmedabad, Gujarat</span>
-              </div>
-              <span style="font-family:'Geist Mono',monospace;font-size:11px;padding:6px 10px;border-radius:999px;background:rgba(16,185,129,0.16);color:#34d399;">EST. AHMEDABAD</span>
+          <div>
+            <div class="bcp-studio-frame">
+              <video src="rings.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="bcp-frame-caption bcp-mono">
+              <span>BUTTERCUP ADVERTISING STUDIO</span>
+              <span>23.02° N, 72.57° E · AHMEDABAD, GUJARAT</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Interactive Studio Discipline Switcher (NOT a card grid) -->
-      <section class="bcp-band bcp-band--white">
+      
+    <section class="bcp-metrics-minimal">
+      <div class="bcp-wrap bcp-metrics-grid">
+        
+          <div class="bcp-metric-cell">
+            <strong>400+</strong>
+            <span>Brand, packaging & web projects delivered across India and abroad</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>80+</strong>
+            <span>Product & service categories from FMCG & pharma to real estate & tech</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>2–4 Wks</strong>
+            <span>Focused branding sprints led directly by Senior Creative Directors</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>95%</strong>
+            <span>Long-term client retention across multi-year rebrands & campaigns</span>
+          </div>
+      </div>
+    </section>
+
+      <!-- Deep Interactive Discipline Overview -->
+      <section class="bcp-band bcp-band--cream">
         <div class="bcp-wrap">
           <div style="max-width:740px;margin-bottom:44px;">
-            <div class="bcp-kicker">End-to-End Studio Capabilities</div>
-            <h2 class="bcp-h2">One Ahmedabad Studio Across Every <em>Touchpoint</em></h2>
-            <p class="bcp-lead" style="margin-bottom:0 !important;">Hover or click any discipline below to preview our work and dive directly into our specialized team’s deliverables.</p>
+            <div class="bcp-kicker">What We Do in Ahmedabad</div>
+            <h2 class="bcp-h2">Every Branding Discipline Working Together Under <em>One Roof</em></h2>
+            <p class="bcp-lead" style="margin-bottom:0 !important;">Instead of coordinating five separate vendors who pull your brand in different directions, click any pillar below to preview how our team connects strategy to execution.</p>
           </div>
           <div class="bcp-switcher">
             <div class="bcp-switcher__stage">
-              <div class="bcp-switcher__img-wrap">
-                <img id="bcpSwImg" src="images/brand-strategy-chessboard.webp" alt="Brand Strategy & Positioning Ahmedabad" />
-              </div>
+              <div class="bcp-switcher__img-wrap"><img id="bcpSwImg" src="images/brand-strategy-chessboard.webp" alt="Brand Strategy & Positioning Ahmedabad" /></div>
               <div class="bcp-switcher__meta">
                 <h3 id="bcpSwTitle">Brand Strategy, Naming &amp; Rebranding</h3>
                 <p id="bcpSwDesc">Market whitespace mapping, trademark-screened brand naming, brand stories, and commercial positioning built in 2–4 week sprints.</p>
@@ -710,185 +730,171 @@
               </div>
             </div>
             <div class="bcp-switcher__rows" id="bcpSwList">
-              <button type="button" class="bcp-sw-row is-active"
-                data-img="images/brand-strategy-chessboard.webp"
-                data-title="Brand Strategy, Naming & Rebranding"
-                data-desc="Market whitespace mapping, trademark-screened brand naming, brand stories, and commercial positioning built in 2–4 week sprints."
-                data-href="pages/services/brand-strategy/index.html"
-                data-cta="Explore Brand Strategy →">
-                <span class="bcp-sw-row__num">01</span>
-                <div><span class="bcp-sw-row__title">Brand Strategy &amp; Naming</span><span class="bcp-sw-row__sub">Positioning · Brand Architecture · Story · Rebranding</span></div>
-                <span class="bcp-sw-row__arrow">↗</span>
+              <button type="button" class="bcp-sw-row is-active" data-img="images/brand-strategy-chessboard.webp" data-title="Brand Strategy, Naming & Rebranding" data-desc="Market whitespace mapping, trademark-screened brand naming, brand stories, and commercial positioning built in 2–4 week sprints." data-href="pages/services/brand-strategy/index.html" data-cta="Explore Brand Strategy →">
+                <span class="bcp-sw-row__num">01</span><div><span class="bcp-sw-row__title">Brand Strategy &amp; Naming</span><span class="bcp-sw-row__sub">Positioning · Brand Architecture · Story · Rebranding</span></div><span class="bcp-sw-row__arrow">↗</span>
               </button>
-              <button type="button" class="bcp-sw-row"
-                data-img="images/visual-identity-design-studio.webp"
-                data-title="Logo Marks & Visual Identity Systems"
-                data-desc="Ownable logo marks, typography, color psychology, stationery, corporate profiles, and living brand guidelines built for recall."
-                data-href="pages/services/visual-identity/index.html"
-                data-cta="Explore Visual Identity →">
-                <span class="bcp-sw-row__num">02</span>
-                <div><span class="bcp-sw-row__title">Logo &amp; Visual Identity</span><span class="bcp-sw-row__sub">Brand Book · Typography · Corporate Guidelines</span></div>
-                <span class="bcp-sw-row__arrow">↗</span>
+              <button type="button" class="bcp-sw-row" data-img="images/visual-identity-design-studio.webp" data-title="Logo Marks & Visual Identity Systems" data-desc="Ownable logo marks, typography, color psychology, stationery, corporate profiles, and living brand guidelines built for recall." data-href="pages/services/visual-identity/index.html" data-cta="Explore Visual Identity →">
+                <span class="bcp-sw-row__num">02</span><div><span class="bcp-sw-row__title">Logo &amp; Visual Identity</span><span class="bcp-sw-row__sub">Brand Book · Typography · Corporate Guidelines</span></div><span class="bcp-sw-row__arrow">↗</span>
               </button>
-              <button type="button" class="bcp-sw-row"
-                data-img="images/case-studies/grabz/01-BAS-Grabz.jpg"
-                data-title="Shelf-Dominating 3D Packaging Design"
-                data-desc="Structural die-lines, photo-realistic 3D CGI mockups, embossing/foil print specs, and FSSAI-compliant FMCG & pharma packaging."
-                data-href="packaging-design-services-india.php"
-                data-cta="View Packaging Services →">
-                <span class="bcp-sw-row__num">03</span>
-                <div><span class="bcp-sw-row__title">3D Packaging Design</span><span class="bcp-sw-row__sub">FMCG · Pharma · Cosmetics · Die-Lines &amp; Foil Print</span></div>
-                <span class="bcp-sw-row__arrow">↗</span>
+              <button type="button" class="bcp-sw-row" data-img="images/case-studies/grabz/02-BAS-Grabz.jpg" data-title="Shelf-Dominating 3D Packaging Design" data-desc="Structural die-lines, photo-realistic 3D CGI mockups, embossing/foil print specs, and FSSAI-compliant FMCG & pharma packaging." data-href="packaging-design-services-india.php" data-cta="View Packaging Services →">
+                <span class="bcp-sw-row__num">03</span><div><span class="bcp-sw-row__title">3D Packaging Design</span><span class="bcp-sw-row__sub">FMCG · Pharma · Cosmetics · Die-Lines &amp; Foil Print</span></div><span class="bcp-sw-row__arrow">↗</span>
               </button>
-              <button type="button" class="bcp-sw-row"
-                data-img="images/case-studies/sunflex/Sunflex-3.jpg"
-                data-title="Corporate Brochures & Export Catalogues"
-                data-desc="High-conversion company profiles, multi-SKU industrial catalogues, real estate coffee-table books, and investor pitch decks."
-                data-href="brochure-design-company-india.php"
-                data-cta="View Brochure Design →">
-                <span class="bcp-sw-row__num">04</span>
-                <div><span class="bcp-sw-row__title">Brochures &amp; Catalogues</span><span class="bcp-sw-row__sub">Company Profiles · Lookbooks · Print Specifications</span></div>
-                <span class="bcp-sw-row__arrow">↗</span>
+              <button type="button" class="bcp-sw-row" data-img="images/case-studies/sunflex/Sunflex-3.jpg" data-title="Corporate Brochures & Export Catalogues" data-desc="High-conversion company profiles, multi-SKU industrial catalogues, real estate coffee-table books, and investor pitch decks." data-href="brochure-design-company-india.php" data-cta="View Brochure Design →">
+                <span class="bcp-sw-row__num">04</span><div><span class="bcp-sw-row__title">Brochures &amp; Catalogues</span><span class="bcp-sw-row__sub">Company Profiles · Lookbooks · Print Specifications</span></div><span class="bcp-sw-row__arrow">↗</span>
               </button>
-              <button type="button" class="bcp-sw-row"
-                data-img="images/marketing-communications-campaigns.webp"
-                data-title="360° Advertising & Social Campaigns"
-                data-desc="Hoardings across Ahmedabad & Gujarat, social creative retainers, high-ROAS performance ads, and studio product photography."
-                data-href="graphic-design-services-india.php"
-                data-cta="Explore Graphic Services →">
-                <span class="bcp-sw-row__num">05</span>
-                <div><span class="bcp-sw-row__title">Advertising &amp; Campaigns</span><span class="bcp-sw-row__sub">Outdoor OOH · Paid Social · Brand Shoots</span></div>
-                <span class="bcp-sw-row__arrow">↗</span>
+              <button type="button" class="bcp-sw-row" data-img="images/marketing-communications-campaigns.webp" data-title="360° Advertising & Social Campaigns" data-desc="Hoardings across Ahmedabad & Gujarat, social creative retainers, high-ROAS performance ads, and studio product photography." data-href="graphic-design-services-india.php" data-cta="Explore Graphic Services →">
+                <span class="bcp-sw-row__num">05</span><div><span class="bcp-sw-row__title">Advertising &amp; Campaigns</span><span class="bcp-sw-row__sub">Outdoor OOH · Paid Social · Brand Shoots</span></div><span class="bcp-sw-row__arrow">↗</span>
               </button>
-              <button type="button" class="bcp-sw-row"
-                data-img="images/website-development-studio.webp"
-                data-title="Brand-First Custom Website Engineering"
-                data-desc="Conversion-driven UI/UX, interactive 3D web experiences, Shopify D2C storefronts, and technical SEO/GEO web architecture."
-                data-href="pages/services/web-development/index.html"
-                data-cta="Explore Website Development →">
-                <span class="bcp-sw-row__num">06</span>
-                <div><span class="bcp-sw-row__title">Website &amp; UI/UX Design</span><span class="bcp-sw-row__sub">Corporate Sites · D2C Stores · 3D Motion Web</span></div>
-                <span class="bcp-sw-row__arrow">↗</span>
+              <button type="button" class="bcp-sw-row" data-img="images/website-development-studio.webp" data-title="Brand-First Custom Website Engineering" data-desc="Conversion-driven UI/UX, interactive 3D web experiences, Shopify D2C storefronts, and technical SEO/GEO web architecture." data-href="pages/services/web-development/index.html" data-cta="Explore Website Development →">
+                <span class="bcp-sw-row__num">06</span><div><span class="bcp-sw-row__title">Website &amp; UI/UX Design</span><span class="bcp-sw-row__sub">Corporate Sites · D2C Stores · 3D Motion Web</span></div><span class="bcp-sw-row__arrow">↗</span>
               </button>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Dark Obsidian Founder Leadership Manifesto (No ugly table!) -->
+      <!-- Plain-English Deep Explanation Guide -->
+      
+    <section class="bcp-band bcp-band--white">
+      <div class="bcp-wrap">
+        <div style="max-width:740px;margin-bottom:52px;">
+          <div class="bcp-kicker">Plain-English Guide for Founders</div>
+          <h2 class="bcp-h2">How Strong Branding Turns a Product Into a <em>Market Leader</em></h2>
+          <p class="bcp-lead" style="margin-bottom:0 !important;">Many businesses think branding only means making a logo. In reality, branding is the complete system of trust that makes customers choose you over cheaper competitors—and recommend you to others.</p>
+        </div>
+        <div>
+          
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">01</div>
+              <h3>Clear Positioning Before Design</h3>
+              <p class="bcp-guide-row__copy">Before drawing a single shape, we study your top 5 competitors in Ahmedabad and nationally. We find what they all look and sound like—and carve out an unmistakable space that belongs solely to your business.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Competitor Whitespace Audit</li><li>Target Customer Profiling</li><li>Core Promise & Taglines</li><li>Sub-brand Architecture</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">02</div>
+              <h3>Distinctive Identity & Brand Book</h3>
+              <p class="bcp-guide-row__copy">A logo should work effortlessly on a mobile favicon, a factory signboard, an exhibition wall, and a foil-stamped box. We engineer geometric logo families paired with curated typography and repeatable brand rules.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Primary & Responsive Logos</li><li>Color Palette (CMYK/RGB/Pantone)</li><li>Typography System</li><li>Stationery & Email Signatures</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">03</div>
+              <h3>Packaging & Sales Collateral That Sells</h3>
+              <p class="bcp-guide-row__copy">Whether your buyer picks up a snack pouch in a supermarket or opens a technical industrial catalogue in Dubai, your tactile presentation determines whether they trust your quality in the first 3 seconds.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>3D Mockups & CAD Die-Lines</li><li>Corporate Brochures & Decks</li><li>Exhibition Stall Panels</li><li>Print Vendor Proofs</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">04</div>
+              <h3>Website & Campaign Continuity</h3>
+              <p class="bcp-guide-row__copy">Your website and social ads become your hardest-working sales representatives 24/7. We carry the exact same strategic story and visual polish into high-speed web pages, D2C storefronts, and ad creatives.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Custom Website UI/UX</li><li>Launch Campaign Visuals</li><li>Paid Social & OOH Assets</li><li>SEO & AI Discovery Markup</li>
+              </ul>
+            </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- Founder Manifesto (Dark Obsidian Band) -->
       <section class="bcp-band bcp-band--dark">
         <div class="bcp-wrap bcp-founder-grid">
           <div class="bcp-founder-photo">
             <img src="images/sneha-vakta.jpg" alt="Sneha Vakta Shah - Founder & Creative Director Buttercup Advertising Studio Ahmedabad" loading="lazy" />
-            <div class="bcp-founder-caption">
-              <strong>Sneha Vakta Shah</strong>
-              <span>Founder &amp; Creative Director · 10+ Years Brand Direction</span>
-            </div>
           </div>
           <div>
-            <div class="bcp-kicker bcp-kicker--light">Why Ahmedabad Enterprises Trust Buttercup</div>
-            <h2 class="bcp-h2 bcp-h2--white">Direct Senior Direction. <em>Zero</em> Agency Bureaucracy.</h2>
+            <div class="bcp-kicker bcp-kicker--light">Founder-Led Ahmedabad Studio</div>
+            <h2 class="bcp-h2 bcp-h2--white">Direct Senior Direction From <em>Sneha Vakta Shah</em></h2>
             <p class="bcp-lead bcp-lead--light">
-              Large agencies sell your project with senior partners and quietly hand it off to juniors. At Buttercup Advertising Studio in Ahmedabad, Founder Sneha Vakta Shah stays hands-on from the first whitespace audit to the final press proof.
+              Traditional agencies pitch you with senior directors and hand your actual work to junior teams. At Buttercup Advertising Studio in Ahmedabad, Founder Sneha Vakta Shah stays involved personally from the discovery workshop to final press approval.
             </p>
             <div class="bcp-pillar-list">
-              <div class="bcp-pillar-item">
-                <h3>Human Intelligence First</h3>
-                <p>No soulless stock logos or recycled templates. Every visual system starts from buyer psychology and cultural nuance.</p>
-              </div>
-              <div class="bcp-pillar-item">
-                <h3>Print &amp; Production Mastery</h3>
-                <p>Deep relationships with Gujarat packaging converters and offset printers ensure zero surprises between screen and shelf.</p>
-              </div>
-              <div class="bcp-pillar-item">
-                <h3>2–4 Week Focused Sprints</h3>
-                <p>Structured weekly creative milestones instead of multi-month agency delays and endless revision loops.</p>
-              </div>
-              <div class="bcp-pillar-item">
-                <h3>100% Ownership &amp; Files</h3>
-                <p>Complete native vector source files, open die-lines, Figma design tokens, and trademark-ready brand guidelines.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Verified Local & Pan-India Client Transformations -->
-      <section class="bcp-band bcp-band--cream">
-        <div class="bcp-wrap">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px;">
-            <div>
-              <div class="bcp-kicker">Featured Client Portfolio</div>
-              <h2 class="bcp-h2" style="margin-bottom:0 !important;">Crafted Right Here in <em>Ahmedabad</em></h2>
-            </div>
-            <a href="pages/case-studies/index.html" class="bcp-btn-outline">Explore Full Archive →</a>
-          </div>
-          <div class="bcp-work-masonry">
-            <a href="projects/grabz.html" class="bcp-work-tile">
-              <img src="images/project-grabz.jpg" alt="Grabz FMCG Branding and Packaging Ahmedabad" loading="lazy" />
-              <div class="bcp-work-tile__body">
-                <div class="bcp-work-tile__cat">FMCG · Packaging &amp; Identity</div>
-                <div class="bcp-work-tile__title">Grabz Snacks</div>
-                <p class="bcp-work-tile__desc">Bold retail pouch system built for instant supermarket shelf pickup.</p>
-              </div>
-            </a>
-            <a href="projects/sunflex.html" class="bcp-work-tile">
-              <img src="images/case-studies/sunflex/Sunflex-1.jpg" alt="Sunflex Ballistic Rubber Industrial Branding Gujarat" loading="lazy" />
-              <div class="bcp-work-tile__body">
-                <div class="bcp-work-tile__cat">Industrial · Export B2B</div>
-                <div class="bcp-work-tile__title">Sunflex</div>
-                <p class="bcp-work-tile__desc">Global industrial identity, technical catalogues, and multi-market collateral.</p>
-              </div>
-            </a>
-            <a href="projects/senal-diamonds.html" class="bcp-work-tile">
-              <img src="images/project-senal-diamonds.jpg" alt="Senal Diamonds Luxury Jewellery Branding Ahmedabad" loading="lazy" />
-              <div class="bcp-work-tile__body">
-                <div class="bcp-work-tile__cat">Luxury Jewellery · Identity</div>
-                <div class="bcp-work-tile__title">Senal Diamonds</div>
-                <p class="bcp-work-tile__desc">Fine jewellery monogram, packaging boxes, and editorial showroom collateral.</p>
-              </div>
-            </a>
-            <a href="projects/laxmi-infra.html" class="bcp-work-tile">
-              <img src="images/project-laxmi-infra.jpg" alt="Laxmi Infra Real Estate Branding Ahmedabad" loading="lazy" />
-              <div class="bcp-work-tile__body">
-                <div class="bcp-work-tile__cat">Real Estate · Architecture</div>
-                <div class="bcp-work-tile__title">Laxmi Infra</div>
-                <p class="bcp-work-tile__desc">Developer brand transformation, architectural brochures, and site hoardings.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Clean 3-Column GEO Service Belt -->
-      <section class="bcp-band bcp-band--white" style="padding-top:64px;padding-bottom:64px;">
-        <div class="bcp-wrap">
-          <div class="bcp-kicker">Geographic Footprint (GEO)</div>
-          <h2 class="bcp-h2">Serving Ahmedabad, Gujarat &amp; <em>Global Markets</em></h2>
-          <div class="bcp-geo-3col" style="margin-top:34px;">
-            <div class="bcp-geo-col">
-              <h3>Ahmedabad Commercial &amp; GIDC Hubs</h3>
-              <p>SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Navrangpura, C.G. Road, Science City, Bopal, Bareja, Sanand GIDC, Changodar, Naroda, Vatva, and GIFT City Gandhinagar.</p>
-            </div>
-            <div class="bcp-geo-col">
-              <h3>Gujarat &amp; Pan-India Enterprises</h3>
-              <p>Vadodara, Surat, Rajkot, Morbi Ceramic Hub, Bhavnagar, Vapi, Ankleshwar — plus Mumbai, Delhi NCR, Bengaluru, Pune, Hyderabad, Jaipur, and Chennai.</p>
-            </div>
-            <div class="bcp-geo-col">
-              <h3>International Brands</h3>
-              <p>Remote strategy and brand identity sprints delivered smoothly across Dubai &amp; Abu Dhabi (UAE), London (UK), New York &amp; California (USA), Toronto (Canada), and Singapore.</p>
+              <div class="bcp-pillar-item"><h3>Human Intelligence First</h3><p>Original thinking rooted in Gujarat culture and global design standards—never recycled stock vectors.</p></div>
+              <div class="bcp-pillar-item"><h3>Gujarat Manufacturing Fluency</h3><p>Hands-on coordination with Sanand, Changodar, Sivakasi & Mumbai packaging converters and printers.</p></div>
+              <div class="bcp-pillar-item"><h3>Honest Sprint Milestones</h3><p>Weekly transparent checkpoints so founders never wonder where their brand project stands.</p></div>
+              <div class="bcp-pillar-item"><h3>100% Ownership Guarantee</h3><p>Every open vector source file, font license spec, and high-res artwork belongs completely to your company.</p></div>
             </div>
           </div>
         </div>
       </section>
 
       
-    <section class="bcp-band bcp-band--white" id="faq">
+    <section class="bcp-band bcp-band--white">
+      <div class="bcp-wrap">
+        <div style="max-width:740px;">
+          <div class="bcp-kicker ">Step-by-Step Studio Roadmap</div>
+          <h2 class="bcp-h2 ">What Working With Buttercup Looks Like <em>Week by Week</em></h2>
+          <p class="bcp-lead " style="margin-bottom:0 !important;">Zero guesswork, zero endless agency bureaucracy. Here is exactly how a typical branding engagement progresses from kickoff to launch.</p>
+        </div>
+        <div class="bcp-roadmap">
+          
+            <div class="bcp-road-step bcp-road-step--light">
+              <span class="bcp-mono">WEEK 01 · IMMERSION</span>
+              <h3>Discovery & Research</h3>
+              <p>Founder workshop in Ahmedabad (or Google Meet), competitor audit, and category whitespace definition.</p>
+            </div>
+            <div class="bcp-road-step bcp-road-step--light">
+              <span class="bcp-mono">WEEK 02 · DIRECTION</span>
+              <h3>Strategy & Concepts</h3>
+              <p>Positioning narrative, verbal tone, and 2–3 distinct visual mood & logo concept directions.</p>
+            </div>
+            <div class="bcp-road-step bcp-road-step--light">
+              <span class="bcp-mono">WEEK 03 · CRAFTING</span>
+              <h3>System & Real Mockups</h3>
+              <p>Refining the winning identity across real packaging, brochures, signage, website screens, and social posts.</p>
+            </div>
+            <div class="bcp-road-step bcp-road-step--light">
+              <span class="bcp-mono">WEEK 04 · LAUNCH</span>
+              <h3>Guidelines & Master Files</h3>
+              <p>Comprehensive Brand Book, CMYK print files, vector suites, and rollout briefing for your internal or vendor teams.</p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- Client Portfolio Showcase -->
+      <section class="bcp-band bcp-band--cream">
+        <div class="bcp-wrap">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:44px;">
+            <div>
+              <div class="bcp-kicker">Verified Ahmedabad &amp; Pan-India Work</div>
+              <h2 class="bcp-h2" style="margin-bottom:0 !important;">Real Brands Crafted in Our <em>Studio</em></h2>
+            </div>
+            <a href="pages/case-studies/index.html" class="bcp-btn-outline">Explore All Case Studies →</a>
+          </div>
+          <div class="bcp-work-masonry">
+            <a href="projects/grabz.html" class="bcp-work-tile"><img src="images/project-grabz.jpg" alt="Grabz FMCG Branding Ahmedabad" loading="lazy" /><div class="bcp-work-tile__body"><div class="bcp-work-tile__cat">FMCG Packaging</div><div class="bcp-work-tile__title">Grabz Snacks</div><p class="bcp-work-tile__desc">Complete naming, pouch architecture & retail shelf identity.</p></div></a>
+            <a href="projects/sunflex.html" class="bcp-work-tile"><img src="images/case-studies/sunflex/Sunflex-1.jpg" alt="Sunflex Industrial Branding Gujarat" loading="lazy" /><div class="bcp-work-tile__body"><div class="bcp-work-tile__cat">Industrial B2B</div><div class="bcp-work-tile__title">Sunflex</div><p class="bcp-work-tile__desc">Global export identity system, catalogues & exhibition collateral.</p></div></a>
+            <a href="projects/senal-diamonds.html" class="bcp-work-tile"><img src="images/project-senal-diamonds.jpg" alt="Senal Diamonds Luxury Jewellery Branding Ahmedabad" loading="lazy" /><div class="bcp-work-tile__body"><div class="bcp-work-tile__cat">Fine Jewellery</div><div class="bcp-work-tile__title">Senal Diamonds</div><p class="bcp-work-tile__desc">Bespoke monogram, rigid velvet boxes & showroom visuals.</p></div></a>
+            <a href="projects/laxmi-infra.html" class="bcp-work-tile"><img src="images/project-laxmi-infra.jpg" alt="Laxmi Infra Real Estate Branding Ahmedabad" loading="lazy" /><div class="bcp-work-tile__body"><div class="bcp-work-tile__cat">Real Estate</div><div class="bcp-work-tile__title">Laxmi Infra</div><p class="bcp-work-tile__desc">Developer brand repositioning, brochures & launch hoardings.</p></div></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Regional Coverage -->
+      <section class="bcp-band bcp-band--white">
+        <div class="bcp-wrap">
+          <div class="bcp-kicker">Geographic Footprint (GEO)</div>
+          <h2 class="bcp-h2">Serving Ahmedabad, Gujarat &amp; <em>Global Markets</em></h2>
+          <div class="bcp-geo-3col" style="margin-top:38px;">
+            <div class="bcp-geo-col"><h3>Ahmedabad Commercial &amp; Industrial Corridors</h3><p>SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Navrangpura, C.G. Road, Science City, Bopal, Bareja, Sanand GIDC, Changodar, Naroda, Vatva, and GIFT City Gandhinagar.</p></div>
+            <div class="bcp-geo-col"><h3>Gujarat &amp; Pan-India Hubs</h3><p>Vadodara, Surat, Rajkot, Morbi Ceramic Belt, Bhavnagar, Vapi, Ankleshwar — plus Mumbai, Delhi NCR, Bengaluru, Pune, Hyderabad, Jaipur, and Chennai.</p></div>
+            <div class="bcp-geo-col"><h3>International Client Sprints</h3><p>Seamless remote branding sprints for founders across Dubai &amp; Abu Dhabi (UAE), London (UK), New York &amp; California (USA), Toronto (Canada), and Singapore.</p></div>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="bcp-band bcp-band--cream" id="faq">
       <div class="bcp-wrap bcp-faq-split">
         <div class="bcp-faq-sticky">
           <div class="bcp-kicker">Local Studio FAQs</div>
           <h2 class="bcp-h2">Everything About Hiring Our <em>Ahmedabad</em> Studio</h2>
-          <p class="bcp-lead">Clear studio processes, pricing transparency, and timelines for founders evaluating Buttercup.</p>
+          <p class="bcp-lead">Plain-English answers about timelines, deliverables, and working with Buttercup.</p>
           <div class="bcp-btn-row" style="margin-top:24px;">
             <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
             <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
@@ -897,20 +903,24 @@
         <div class="bcp-faq-items">
           
             <details class="bcp-faq-item" open>
-              <summary>How is this Ahmedabad Branding Studio page different from Brand Strategy?</summary>
-              <div class="bcp-faq-item__ans">This is Buttercup Advertising Studio’s complete Ahmedabad agency overview—covering our local studio location, founder leadership by Sneha Vakta Shah, multi-discipline capabilities across visual identity, packaging, campaigns and web, and Gujarat/pan-India client transformations under one roof.</div>
+              <summary>How is this Ahmedabad Branding Studio page different from the Brand Strategy page?</summary>
+              <div class="bcp-faq-item__ans">Our Brand Strategy page zooms into positioning and naming alone. This page showcases Buttercup Advertising Studio’s complete Ahmedabad agency studio—covering strategy, logo identity, packaging, catalogues, advertising campaigns, and websites under one local roof led by Sneha Vakta Shah.</div>
             </details>
             <details class="bcp-faq-item">
               <summary>Where is Buttercup Advertising Studio located in Ahmedabad?</summary>
-              <div class="bcp-faq-item__ans">Our studio operates from Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425, India. We host in-person client workshops across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and Gandhinagar.</div>
+              <div class="bcp-faq-item__ans">Our studio operates from Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425, India. We host in-person strategy sessions for clients across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and Gandhinagar.</div>
             </details>
             <details class="bcp-faq-item">
               <summary>How are branding and packaging projects scoped at Buttercup Ahmedabad?</summary>
-              <div class="bcp-faq-item__ans">Every engagement is custom-scoped based on brand architecture complexity, SKU count, and deliverables. Book a quick discovery call or request a free quote for a transparent project roadmap and tailored proposal.</div>
+              <div class="bcp-faq-item__ans">Every engagement is custom-scoped based on brand architecture complexity, SKU count, and deliverables. Book a quick discovery call or request a free quote for a transparent milestone roadmap.</div>
             </details>
             <details class="bcp-faq-item">
-              <summary>Do you work with both Gujarat manufacturers and D2C startups?</summary>
-              <div class="bcp-faq-item__ans">Yes. With 400+ completed projects across 30+ service industries and 50+ product categories, we serve legacy industrial groups, pharma, real estate developers, jewellery houses, and venture-backed D2C consumer startups.</div>
+              <summary>How long does a complete branding project take in Ahmedabad?</summary>
+              <div class="bcp-faq-item__ans">Lean identity sprints typically complete in 2–4 weeks, while full corporate rebrands including packaging lines and websites run 5–8 weeks with clear weekly check-ins.</div>
+            </details>
+            <details class="bcp-faq-item">
+              <summary>Do you handle trademark-safe brand naming and rebranding?</summary>
+              <div class="bcp-faq-item__ans">Yes. We build phonetically memorable, culturally grounded names and conduct preliminary domain and Indian Trademark Class feasibility checks before final identity design.</div>
             </details>
         </div>
       </div>
@@ -920,46 +930,29 @@
       <div class="bcp-wrap">
         <div class="bcp-brief-split">
           <div>
-            <div class="bcp-kicker">Start in Ahmedabad</div>
-            <h2 class="bcp-h2">Request an <em>Ahmedabad Branding</em> Quote</h2>
-            <p class="bcp-lead">Tell us where your brand stands today and what you want to achieve. Our senior creative director replies within 24 hours.</p>
-            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+            <div class="bcp-kicker">Ahmedabad Studio Inquiry</div>
+            <h2 class="bcp-h2">Start Your <em>Brand Conversation</em></h2>
+            <p class="bcp-lead">Tell us about your business and what you want to build next. Creative Director Sneha Vakta Shah’s team replies within 24 hours.</p>
+            <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
               <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
               <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
               <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
           </div>
           <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Branding Agency Ahmedabad">
-            <div class="bcp-field">
-              <label for="bfName">Your Name *</label>
-              <input id="bfName" type="text" required placeholder="Full name" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfEmail">Work Email *</label>
-              <input id="bfEmail" type="email" required placeholder="name@company.com" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfPhone">Phone / WhatsApp *</label>
-              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfScope">Primary Requirement</label>
-              <select id="bfScope"><option value="Complete Brand Identity (Logo + Strategy)">Complete Brand Identity (Logo + Strategy)</option><option value="Company Rebranding in Ahmedabad">Company Rebranding in Ahmedabad</option><option value="FMCG / Product Packaging Design">FMCG / Product Packaging Design</option><option value="Corporate Brochure / Catalogue">Corporate Brochure / Catalogue</option><option value="Advertising &amp; Social Retainer">Advertising & Social Retainer</option><option value="Custom Website + SEO">Custom Website + SEO</option></select>
-            </div>
-            <div class="bcp-field is-full">
-              <label for="bfMsg">Project Details & Timeline *</label>
-              <textarea id="bfMsg" required placeholder="Share your business industry, Ahmedabad/Gujarat or global market focus, and target timeline..."></textarea>
-            </div>
-            <div class="bcp-field is-full">
-              <button type="submit" class="bcp-submit-btn">Request Free Ahmedabad Quote →</button>
-            </div>
+            <div class="bcp-field"><label for="bfName">Your Name *</label><input id="bfName" type="text" required placeholder="Full name" /></div>
+            <div class="bcp-field"><label for="bfEmail">Work Email *</label><input id="bfEmail" type="email" required placeholder="name@company.com" /></div>
+            <div class="bcp-field"><label for="bfPhone">Phone / WhatsApp *</label><input id="bfPhone" type="tel" required placeholder="+91 98250 00000" /></div>
+            <div class="bcp-field"><label for="bfScope">What Are You Building?</label><select id="bfScope"><option value="Complete New Brand Identity">Complete New Brand Identity</option><option value="Company Rebranding in Ahmedabad">Company Rebranding in Ahmedabad</option><option value="FMCG / Product Packaging Launch">FMCG / Product Packaging Launch</option><option value="Corporate Brochure / Catalogue">Corporate Brochure / Catalogue</option><option value="Website &amp; Digital Presence">Website & Digital Presence</option><option value="Monthly Creative Retainer">Monthly Creative Retainer</option></select></div>
+            <div class="bcp-field is-full"><label for="bfMsg">Project Details & Timeline *</label><textarea id="bfMsg" required placeholder="Tell us briefly about your business, location, and target timeline..."></textarea></div>
+            <div class="bcp-field is-full"><button type="submit" class="bcp-submit-btn">Send Ahmedabad Studio Brief →</button></div>
             <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
     
-    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+    <section class="bcp-band bcp-band--cream" style="padding-top:56px;padding-bottom:72px;">
       <div class="bcp-wrap">
         <div class="bcp-kicker">Explore More Buttercup Pages</div>
         <div class="bcp-related-strip">
@@ -1178,31 +1171,7 @@
         });
       });
 
-      
-      (function(){
-        var list = document.getElementById('bcpSwList');
-        if (!list) return;
-        var img = document.getElementById('bcpSwImg');
-        var title = document.getElementById('bcpSwTitle');
-        var desc = document.getElementById('bcpSwDesc');
-        var link = document.getElementById('bcpSwLink');
-        list.querySelectorAll('.bcp-sw-row').forEach(function(btn){
-          function activate(){
-            list.querySelectorAll('.bcp-sw-row').forEach(function(b){ b.classList.remove('is-active'); });
-            btn.classList.add('is-active');
-            if (img && btn.dataset.img) img.src = btn.dataset.img;
-            if (title) title.textContent = btn.dataset.title;
-            if (desc) desc.textContent = btn.dataset.desc;
-            if (link) { link.href = btn.dataset.href; link.textContent = btn.dataset.cta; }
-          }
-          btn.addEventListener('mouseenter', activate);
-          btn.addEventListener('click', function(e){
-            if (btn.classList.contains('is-active')) { window.location.href = btn.dataset.href; }
-            else { e.preventDefault(); activate(); }
-          });
-        });
-      })();
-    
+      (function(){var list=document.getElementById('bcpSwList');if(!list)return;var img=document.getElementById('bcpSwImg'),title=document.getElementById('bcpSwTitle'),desc=document.getElementById('bcpSwDesc'),link=document.getElementById('bcpSwLink');list.querySelectorAll('.bcp-sw-row').forEach(function(btn){function activate(){list.querySelectorAll('.bcp-sw-row').forEach(function(b){b.classList.remove('is-active');});btn.classList.add('is-active');if(img&&btn.dataset.img)img.src=btn.dataset.img;if(title)title.textContent=btn.dataset.title;if(desc)desc.textContent=btn.dataset.desc;if(link){link.href=btn.dataset.href;link.textContent=btn.dataset.cta;}}btn.addEventListener('mouseenter',activate);btn.addEventListener('click',function(e){if(btn.classList.contains('is-active')){window.location.href=btn.dataset.href;}else{e.preventDefault();activate();}});});})();
 
       var form = document.getElementById('bcpBriefForm');
       if (form) {
@@ -1215,14 +1184,12 @@
           var msg = (document.getElementById('bfMsg').value || '').trim();
           var statusEl = document.getElementById('bcpFormStatus');
           var ctx = form.dataset.pageContext || 'Website Inquiry';
-
           var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
           fetch('https://formsubmit.co/ajax/info@buttercup.in', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
           }).catch(function () {});
-
           if (statusEl) {
             statusEl.style.display = 'block';
             statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';

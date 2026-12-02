@@ -6,7 +6,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Careers at Buttercup Advertising Studio Ahmedabad | Talent &amp; Culture</title>
-  <meta name="description" content="Explore studio culture, craft values, and our future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities." />
+  <meta name="description" content="Explore studio culture, craft values, and future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities." />
   <meta name="keywords" content="careers at buttercup, creative studio jobs ahmedabad, graphic designer careers gujarat, branding agency ahmedabad careers, packaging designer talent pool" />
   <link rel="canonical" href="https://buttercup.in/career.php" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -19,14 +19,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Buttercup Advertising Studio" />
   <meta property="og:title" content="Careers at Buttercup Advertising Studio Ahmedabad | Talent &amp; Culture" />
-  <meta property="og:description" content="Explore studio culture, craft values, and our future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities." />
+  <meta property="og:description" content="Explore studio culture, craft values, and future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities." />
   <meta property="og:url" content="https://buttercup.in/career.php" />
   <meta property="og:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
   <meta property="og:locale" content="en_IN" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Careers at Buttercup Advertising Studio Ahmedabad | Talent &amp; Culture" />
-  <meta name="twitter:description" content="Explore studio culture, craft values, and our future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities." />
+  <meta name="twitter:description" content="Explore studio culture, craft values, and future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities." />
   <meta name="twitter:image" content="https://buttercup.in/images/gravity/portrait.jpg" />
 
   <link rel="icon" type="image/x-icon" href="https://buttercup.in/favicon.ico?v=202611" />
@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=4" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -149,7 +149,7 @@
       "@type": "WebPage",
       "@id": "https://buttercup.in/career.php#primary",
       "name": "Careers & Culture at Buttercup Advertising Studio Ahmedabad",
-      "description": "Explore studio culture, craft values, and our future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities.",
+      "description": "Explore studio culture, craft values, and future talent pool at Buttercup Advertising Studio, Ahmedabad. No open roles right now — submit your portfolio for upcoming opportunities.",
       "url": "https://buttercup.in/career.php",
       "provider": {
         "@id": "https://buttercup.in/#organization"
@@ -162,18 +162,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Are there any open positions at Buttercup Advertising Studio right now?",
+          "name": "Are any full-time roles open right now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No — we do not have any open positions at the moment. All seats in our Ahmedabad studio are currently filled, and this page serves as our talent pool showcase for future openings."
+            "text": "No — all seats in our Ahmedabad studio are currently filled and there are no open positions at the moment."
           }
         },
         {
           "@type": "Question",
-          "name": "Can designers, strategists, or interns still share their portfolio?",
+          "name": "Why should I still submit my portfolio?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Whenever a new role opens in Brand Design, 3D Packaging, Copywriting, or Web UI/Engineering, we review saved portfolios from this page before posting publicly."
+            "text": "Whenever a role opens across Brand Design, 3D Packaging, Copywriting, or Creative Web Engineering, we invite standout designers from our private talent pool first."
           }
         }
       ]
@@ -639,71 +639,82 @@
   </div>
 
   <main id="bcpMain">
-    <section class="bcp-hero-split" style="padding-bottom:64px;">
+    <section class="bcp-hero-split" style="padding-bottom:76px;">
         <div class="bcp-wrap">
           <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Careers at Buttercup</span></nav>
-          <div class="bcp-status-notice">
-            <span class="bcp-status-notice__dot"></span>
-            <span><strong>Studio Hiring Status:</strong> No open positions right now — future portfolio drops welcome</span>
-          </div>
-          <h1 class="bcp-h1" style="max-width:960px;">Craft With <em>Heart</em>. Build Iconic Brands Without Agency Templates.</h1>
-          <p class="bcp-lead" style="max-width:740px;">
-            Buttercup Advertising Studio is a tight-knit, founder-led studio in Ahmedabad obsessed with conceptual originality, print craft, and thoughtful digital engineering. While we have <strong>no active job openings today</strong>, we love meeting standout thinkers early.
+          <div class="bcp-status-notice"><span class="bcp-status-notice__dot"></span><span><strong>Studio Status:</strong> No open positions right now — future portfolio drops welcome</span></div>
+          <h1 class="bcp-h1" style="max-width:880px;">Craft With <em>Heart</em>. Think Without Agency Templates.</h1>
+          <p class="bcp-lead" style="max-width:660px;margin-bottom:0 !important;">
+            Buttercup Advertising Studio is an independent, founder-led team in Ahmedabad focused on conceptual originality, print mastery, and thoughtful digital work. While we have <strong>no active job openings today</strong>, we love meeting curious talent early.
           </p>
-
           <div class="bcp-culture-collage">
-            <figure><img src="images/about-heart-share.jpg" alt="Buttercup Advertising Studio Philosophy Heart Share First" /></figure>
-            <figure><img src="images/about-brand-story.jpg" alt="Brand Storytelling Craft Ahmedabad" /></figure>
-            <figure><img src="images/about-distinct-identity.jpg" alt="Distinctive Brand Identity Work Culture" /></figure>
+            <figure><img src="images/about-heart-share.jpg" alt="Heart Share Philosophy Buttercup Studio" /></figure>
+            <figure><img src="images/about-brand-story.jpg" alt="Brand Storytelling Studio Culture" /></figure>
+            <figure><img src="images/about-distinct-identity.jpg" alt="Distinct Identity Craft" /></figure>
           </div>
         </div>
       </section>
 
       <section class="bcp-band bcp-band--dark">
         <div class="bcp-wrap">
-          <div class="bcp-kicker bcp-kicker--light">Life Inside Buttercup</div>
-          <h2 class="bcp-h2 bcp-h2--white">Six Principles That Shape Our <em>Studio</em></h2>
-          <div class="bcp-pillar-list" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:38px;">
-            <div class="bcp-pillar-item"><h3>Portfolio Over Pedigree</h3><p>Strong curiosity, typography taste, and visual thinking matter more than college degrees.</p></div>
-            <div class="bcp-pillar-item"><h3>Human Intelligence First</h3><p>We sketch, debate positioning, and challenge briefs with real cultural insight before opening AI or tools.</p></div>
-            <div class="bcp-pillar-item"><h3>Zero Sweatshop Culture</h3><p>Deep thoughtful craft requires focus and sustainable pace — never chaotic last-minute panic.</p></div>
-            <div class="bcp-pillar-item"><h3>Cross-Category Variety</h3><p>Work spans gourmet FMCG packaging, fine jewellery, industrial manufacturing, and interactive web.</p></div>
-            <div class="bcp-pillar-item"><h3>Founder Critique &amp; Growth</h3><p>Direct mentorship from Creative Director Sneha Vakta Shah on every flagship campaign.</p></div>
-            <div class="bcp-pillar-item"><h3>Print-to-Pixel Respect</h3><p>We care just as deeply about paper texture and die-lines as 60fps interactive scroll motion.</p></div>
+          <div class="bcp-kicker bcp-kicker--light">Inside Buttercup Studio</div>
+          <h2 class="bcp-h2 bcp-h2--white">Six Principles That Shape How We <em>Work</em></h2>
+          <div class="bcp-pillar-list" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px;">
+            <div class="bcp-pillar-item"><h3>Portfolio Over Pedigree</h3><p>Strong curiosity, typography taste, and visual thinking matter far more than rigid college degrees.</p></div>
+            <div class="bcp-pillar-item"><h3>Human Intelligence First</h3><p>We sketch, research positioning, and debate real buyer psychology before opening any design tool.</p></div>
+            <div class="bcp-pillar-item"><h3>Calm Focus Over Burnout</h3><p>Great branding takes uninterrupted thought and sustainable pace—never late-night factory chaos.</p></div>
+            <div class="bcp-pillar-item"><h3>Real Industry Variety</h3><p>From fine jewellery and Ayurvedic wellness to heavy industrial manufacturing and interactive web.</p></div>
+            <div class="bcp-pillar-item"><h3>Direct Founder Mentorship</h3><p>Every designer learns typography, strategy, and print craft directly alongside Founder Sneha Vakta Shah.</p></div>
+            <div class="bcp-pillar-item"><h3>Print-to-Pixel Respect</h3><p>We obsess equally over physical paper stocks, die-lines, and 60fps web transitions.</p></div>
           </div>
         </div>
       </section>
 
-      <section class="bcp-band bcp-band--white">
-        <div class="bcp-wrap">
-          <div class="bcp-kicker">Future Talent Pool Tracks (Not Currently Hiring)</div>
-          <h2 class="bcp-h2" style="margin-bottom:34px !important;">Disciplines We <em>Grow</em> Into</h2>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">01</div>
-            <h3 class="bcp-index-row__title">Brand Identity &amp; Typography Designers</h3>
-            <p>Logo construction, modular brand guidelines, grid discipline, and corporate stationery craft.</p>
-            <div class="bcp-index-row__specs bcp-mono" style="color:#b45309;">No Current Opening<br/>Talent Pool Open</div>
-          </div>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">02</div>
-            <h3 class="bcp-index-row__title">3D Packaging &amp; Pre-Press Specialists</h3>
-            <p>FMCG label layout, Blender/C4D CGI renders, structural die-lines, and foil/emboss specs.</p>
-            <div class="bcp-index-row__specs bcp-mono" style="color:#b45309;">No Current Opening<br/>Talent Pool Open</div>
-          </div>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">03</div>
-            <h3 class="bcp-index-row__title">Brand Copywriters &amp; Strategists</h3>
-            <p>Verbal voice systems, consumer research, naming candidates, and campaign narrative writing.</p>
-            <div class="bcp-index-row__specs bcp-mono" style="color:#b45309;">No Current Opening<br/>Talent Pool Open</div>
-          </div>
-          <div class="bcp-index-row">
-            <div class="bcp-index-row__num">04</div>
-            <h3 class="bcp-index-row__title">Creative Web &amp; Motion Developers</h3>
-            <p>GSAP motion choreography, WebGL shaders, responsive frontend craft, and clean SEO/GEO markup.</p>
-            <div class="bcp-index-row__specs bcp-mono" style="color:#b45309;">No Current Opening<br/>Talent Pool Open</div>
-          </div>
+      
+    <section class="bcp-band bcp-band--white">
+      <div class="bcp-wrap">
+        <div style="max-width:740px;margin-bottom:52px;">
+          <div class="bcp-kicker">Future Talent Pool</div>
+          <h2 class="bcp-h2">Disciplines We Grow Into <em>When Roles Open</em></h2>
+          <p class="bcp-lead" style="margin-bottom:0 !important;">None of these roles are open right now, but sharing your portfolio puts you on our priority shortlist for future studio growth in Ahmedabad.</p>
         </div>
-      </section>
+        <div>
+          
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">01</div>
+              <h3>Brand Identity & Typography Designers</h3>
+              <p class="bcp-guide-row__copy">For designers who love geometric grids, custom wordmarks, editorial hierarchy, and tactile brand guideline books.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Future Intake Track</li><li>Ahmedabad Studio</li><li>Behance / PDF Portfolio</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">02</div>
+              <h3>3D Packaging & Pre-Press Specialists</h3>
+              <p class="bcp-guide-row__copy">For creators fluent in structural die-lines, Blender/C4D CGI mockups, rotogravure packaging, and spot-foil print craft.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Future Intake Track</li><li>FMCG & Luxury Focus</li><li>3D + AI/CAD Strength</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">03</div>
+              <h3>Brand Copywriters & Strategists</h3>
+              <p class="bcp-guide-row__copy">For writers who can distill a messy 20-page company overview into a sharp headline, brand story, and clear positioning.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Future Intake Track</li><li>Strategy & Verbal Voice</li><li>Long & Short Form Copy</li>
+              </ul>
+            </div>
+            <div class="bcp-guide-row">
+              <div class="bcp-guide-row__num">04</div>
+              <h3>Creative Web & Motion Developers</h3>
+              <p class="bcp-guide-row__copy">For builders crafting clean HTML/CSS/GSAP motion, fast mobile layouts, and SEO/GEO-ready interactive brand sites.</p>
+              <ul class="bcp-guide-row__bullets">
+                <li>Future Intake Track</li><li>Frontend & Motion</li><li>GitHub / Live Links</li>
+              </ul>
+            </div>
+        </div>
+      </div>
+    </section>
     
     <section class="bcp-band bcp-band--cream" id="quote-form">
       <div class="bcp-wrap">
@@ -711,44 +722,27 @@
           <div>
             <div class="bcp-kicker">Open Portfolio Drop</div>
             <h2 class="bcp-h2">Share Your <em>Portfolio</em> for Future Openings</h2>
-            <p class="bcp-lead">No positions are open right now, but drop your Behance, Dribbble, GitHub, or Google Drive link below so we keep you on file.</p>
-            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+            <p class="bcp-lead">No openings right now—drop your portfolio link so we reach out first whenever a seat opens at Buttercup Ahmedabad.</p>
+            <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
               <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
               <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
               <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
           </div>
           <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Buttercup Careers Talent Pool">
-            <div class="bcp-field">
-              <label for="bfName">Your Name *</label>
-              <input id="bfName" type="text" required placeholder="Full name" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfEmail">Work Email *</label>
-              <input id="bfEmail" type="email" required placeholder="name@company.com" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfPhone">Phone / WhatsApp *</label>
-              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfScope">Primary Discipline</label>
-              <select id="bfScope"><option value="Brand Identity Designer">Brand Identity Designer</option><option value="Packaging &amp; 3D Designer">Packaging & 3D Designer</option><option value="Brand Copywriter &amp; Strategist">Brand Copywriter & Strategist</option><option value="Creative Web / Motion Developer">Creative Web / Motion Developer</option><option value="General Studio Internship (Future Intake)">General Studio Internship (Future Intake)</option></select>
-            </div>
-            <div class="bcp-field is-full">
-              <label for="bfMsg">Portfolio URL & Short Intro *</label>
-              <textarea id="bfMsg" required placeholder="Paste your Behance / Portfolio / Drive / GitHub URL and a couple lines on your strongest project..."></textarea>
-            </div>
-            <div class="bcp-field is-full">
-              <button type="submit" class="bcp-submit-btn">Join Future Talent Pool →</button>
-            </div>
+            <div class="bcp-field"><label for="bfName">Your Name *</label><input id="bfName" type="text" required placeholder="Full name" /></div>
+            <div class="bcp-field"><label for="bfEmail">Work Email *</label><input id="bfEmail" type="email" required placeholder="name@company.com" /></div>
+            <div class="bcp-field"><label for="bfPhone">Phone / WhatsApp *</label><input id="bfPhone" type="tel" required placeholder="+91 98250 00000" /></div>
+            <div class="bcp-field"><label for="bfScope">Primary Discipline</label><select id="bfScope"><option value="Brand Identity Designer">Brand Identity Designer</option><option value="Packaging &amp; 3D Designer">Packaging & 3D Designer</option><option value="Brand Copywriter &amp; Strategist">Brand Copywriter & Strategist</option><option value="Creative Web / Motion Developer">Creative Web / Motion Developer</option><option value="Future Studio Internship">Future Studio Internship</option></select></div>
+            <div class="bcp-field is-full"><label for="bfMsg">Portfolio URL & Short Intro *</label><textarea id="bfMsg" required placeholder="Paste your Behance / Portfolio / Drive / GitHub URL and a couple lines on your strongest project..."></textarea></div>
+            <div class="bcp-field is-full"><button type="submit" class="bcp-submit-btn">Join Future Talent Pool →</button></div>
             <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
     
-    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+    <section class="bcp-band bcp-band--cream" style="padding-top:56px;padding-bottom:72px;">
       <div class="bcp-wrap">
         <div class="bcp-kicker">Explore More Buttercup Pages</div>
         <div class="bcp-related-strip">
@@ -980,14 +974,12 @@
           var msg = (document.getElementById('bfMsg').value || '').trim();
           var statusEl = document.getElementById('bcpFormStatus');
           var ctx = form.dataset.pageContext || 'Website Inquiry';
-
           var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
           fetch('https://formsubmit.co/ajax/info@buttercup.in', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
           }).catch(function () {});
-
           if (statusEl) {
             statusEl.style.display = 'block';
             statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';

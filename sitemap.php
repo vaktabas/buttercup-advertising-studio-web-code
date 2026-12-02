@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=4" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -617,20 +617,15 @@
   </div>
 
   <main id="bcpMain">
-    <section class="bcp-hero-dark" style="padding-bottom:68px;">
+    <section class="bcp-hero-dark" style="padding-bottom:76px;">
           <div class="bcp-wrap">
             <nav class="bcp-crumb bcp-crumb--dark" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>HTML Sitemap</span></nav>
             <div class="bcp-kicker bcp-kicker--light">Complete Site Architecture · buttercup.in</div>
             <h1 class="bcp-h1 bcp-h1--white">Architectural <em>HTML Sitemap</em></h1>
-            <p class="bcp-lead bcp-lead--light" style="max-width:740px;">
-              Every service pillar, regional Ahmedabad page, client case study, research article, and machine-readable AI feed on buttercup.in — organized for instant human navigation and search indexing.
-            </p>
-            <div class="bcp-sitemap-search-wrap">
-              <input id="bcpMapFilter" type="search" class="bcp-sitemap-search" placeholder="Search pages, services, case studies or .php URLs..." aria-label="Filter sitemap links" />
-            </div>
+            <p class="bcp-lead bcp-lead--light" style="max-width:680px;">Every service pillar, regional Ahmedabad page, client case study, research article, and AI feed on buttercup.in—organized clearly for humans and search engines.</p>
+            <div class="bcp-sitemap-search-wrap"><input id="bcpMapFilter" type="search" class="bcp-sitemap-search" placeholder="Filter pages, services, case studies or .php URLs..." aria-label="Filter sitemap links" /></div>
           </div>
         </section>
-
         <section class="bcp-band bcp-band--cream">
           <div class="bcp-wrap">
             <div class="bcp-sitemap-cols" id="bcpMapGrid">
@@ -638,277 +633,37 @@
                 <div class="bcp-sitemap-group">
                   <h2>Core Studio Pages</h2>
                   <ul class="bcp-sitemap-list">
-                    
-                      <li>
-                        <a href="index.html">
-                          <span>Homepage</span>
-                          <span class="bcp-code-path">/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/about/index.html">
-                          <span>About Buttercup Studio</span>
-                          <span class="bcp-code-path">/pages/about/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/case-studies/index.html">
-                          <span>Case Studies Archive</span>
-                          <span class="bcp-code-path">/pages/case-studies/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/contact/index.html">
-                          <span>Contact & Discovery Call</span>
-                          <span class="bcp-code-path">/pages/contact/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="career.php">
-                          <span>Careers & Talent Pool</span>
-                          <span class="bcp-code-path">/career.php</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/blogs/index.html">
-                          <span>Editorial Journal (Blogs)</span>
-                          <span class="bcp-code-path">/pages/blogs/</span>
-                        </a>
-                      </li>
+                    <li><a href="index.html"><span>Homepage</span><span class="bcp-code-path">/</span></a></li><li><a href="pages/about/index.html"><span>About Buttercup Studio</span><span class="bcp-code-path">/pages/about/</span></a></li><li><a href="pages/case-studies/index.html"><span>Case Studies Archive</span><span class="bcp-code-path">/pages/case-studies/</span></a></li><li><a href="pages/contact/index.html"><span>Contact & Discovery Call</span><span class="bcp-code-path">/pages/contact/</span></a></li><li><a href="career.php"><span>Careers & Talent Pool</span><span class="bcp-code-path">/career.php</span></a></li><li><a href="pages/blogs/index.html"><span>Editorial Journal (Blogs)</span><span class="bcp-code-path">/pages/blogs/</span></a></li>
                   </ul>
                 </div>
                 <div class="bcp-sitemap-group">
                   <h2>Specialized SEO & GEO Solutions</h2>
                   <ul class="bcp-sitemap-list">
-                    
-                      <li>
-                        <a href="branding-agency-ahmedabad.php">
-                          <span>Branding Agency in Ahmedabad</span>
-                          <span class="bcp-code-path">/branding-agency-ahmedabad.php</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="packaging-design-services-india.php">
-                          <span>Packaging Design Services India</span>
-                          <span class="bcp-code-path">/packaging-design-services-india.php</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="brochure-design-company-india.php">
-                          <span>Brochure Design Company India</span>
-                          <span class="bcp-code-path">/brochure-design-company-india.php</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="graphic-design-company-india.php">
-                          <span>Graphic Design Company India</span>
-                          <span class="bcp-code-path">/graphic-design-company-india.php</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="graphic-design-services-india.php">
-                          <span>Graphic Design Services India</span>
-                          <span class="bcp-code-path">/graphic-design-services-india.php</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="career.php">
-                          <span>Careers at Buttercup</span>
-                          <span class="bcp-code-path">/career.php</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="sitemap.php">
-                          <span>HTML Sitemap Directory</span>
-                          <span class="bcp-code-path">/sitemap.php</span>
-                        </a>
-                      </li>
+                    <li><a href="branding-agency-ahmedabad.php"><span>Branding Agency in Ahmedabad</span><span class="bcp-code-path">/branding-agency-ahmedabad.php</span></a></li><li><a href="packaging-design-services-india.php"><span>Packaging Design Services India</span><span class="bcp-code-path">/packaging-design-services-india.php</span></a></li><li><a href="brochure-design-company-india.php"><span>Brochure Design Company India</span><span class="bcp-code-path">/brochure-design-company-india.php</span></a></li><li><a href="graphic-design-company-india.php"><span>Graphic Design Company India</span><span class="bcp-code-path">/graphic-design-company-india.php</span></a></li><li><a href="graphic-design-services-india.php"><span>Graphic Design Services India</span><span class="bcp-code-path">/graphic-design-services-india.php</span></a></li><li><a href="career.php"><span>Careers at Buttercup</span><span class="bcp-code-path">/career.php</span></a></li><li><a href="sitemap.php"><span>HTML Sitemap Directory</span><span class="bcp-code-path">/sitemap.php</span></a></li>
                   </ul>
                 </div>
                 <div class="bcp-sitemap-group">
                   <h2>Four Core Service Pillars & Industries</h2>
                   <ul class="bcp-sitemap-list">
-                    
-                      <li>
-                        <a href="pages/services/brand-strategy/index.html">
-                          <span>01 · Brand Strategy & Positioning</span>
-                          <span class="bcp-code-path">/pages/services/brand-strategy/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/services/visual-identity/index.html">
-                          <span>02 · Visual Identity Design</span>
-                          <span class="bcp-code-path">/pages/services/visual-identity/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/services/marketing-communication/index.html">
-                          <span>03 · Marketing Communication</span>
-                          <span class="bcp-code-path">/pages/services/marketing-communication/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/services/web-development/index.html">
-                          <span>04 · Website Development</span>
-                          <span class="bcp-code-path">/pages/services/web-development/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/industries/product-base/index.html">
-                          <span>Product Base Industries (50+)</span>
-                          <span class="bcp-code-path">/pages/industries/product-base/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/industries/service-base/index.html">
-                          <span>Service Base Industries (30+)</span>
-                          <span class="bcp-code-path">/pages/industries/service-base/</span>
-                        </a>
-                      </li>
+                    <li><a href="pages/services/brand-strategy/index.html"><span>01 · Brand Strategy & Positioning</span><span class="bcp-code-path">/pages/services/brand-strategy/</span></a></li><li><a href="pages/services/visual-identity/index.html"><span>02 · Visual Identity Design</span><span class="bcp-code-path">/pages/services/visual-identity/</span></a></li><li><a href="pages/services/marketing-communication/index.html"><span>03 · Marketing Communication</span><span class="bcp-code-path">/pages/services/marketing-communication/</span></a></li><li><a href="pages/services/web-development/index.html"><span>04 · Website Development</span><span class="bcp-code-path">/pages/services/web-development/</span></a></li><li><a href="pages/industries/product-base/index.html"><span>Product Base Industries (50+)</span><span class="bcp-code-path">/pages/industries/product-base/</span></a></li><li><a href="pages/industries/service-base/index.html"><span>Service Base Industries (30+)</span><span class="bcp-code-path">/pages/industries/service-base/</span></a></li>
                   </ul>
                 </div>
                 <div class="bcp-sitemap-group">
                   <h2>Selected Client Case Studies</h2>
                   <ul class="bcp-sitemap-list">
-                    
-                      <li>
-                        <a href="projects/grabz.html">
-                          <span>Grabz — FMCG Packaging & Identity</span>
-                          <span class="bcp-code-path">/projects/grabz.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/sunflex.html">
-                          <span>Sunflex — Industrial B2B Branding</span>
-                          <span class="bcp-code-path">/projects/sunflex.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/tastycrafts.html">
-                          <span>Tastycrafts — Food Brand Packaging</span>
-                          <span class="bcp-code-path">/projects/tastycrafts.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/food-and-faith.html">
-                          <span>Food & Faith — Artisanal Foods</span>
-                          <span class="bcp-code-path">/projects/food-and-faith.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/ark-hair-oil.html">
-                          <span>ARK Hair Oil — Botanical Wellness</span>
-                          <span class="bcp-code-path">/projects/ark-hair-oil.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/senal-diamonds.html">
-                          <span>Senal Diamonds — Fine Jewellery</span>
-                          <span class="bcp-code-path">/projects/senal-diamonds.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/titano-led.html">
-                          <span>Titano LED — Architectural Lighting</span>
-                          <span class="bcp-code-path">/projects/titano-led.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/laxmi-infra.html">
-                          <span>Laxmi Infra — Real Estate Branding</span>
-                          <span class="bcp-code-path">/projects/laxmi-infra.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/abode.html">
-                          <span>Abode — Architecture Monograph</span>
-                          <span class="bcp-code-path">/projects/abode.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="projects/coin-dhan.html">
-                          <span>Coin Dhan — FinTech SaaS UI</span>
-                          <span class="bcp-code-path">/projects/coin-dhan.html</span>
-                        </a>
-                      </li>
+                    <li><a href="projects/grabz.html"><span>Grabz — FMCG Packaging & Identity</span><span class="bcp-code-path">/projects/grabz.html</span></a></li><li><a href="projects/sunflex.html"><span>Sunflex — Industrial B2B Branding</span><span class="bcp-code-path">/projects/sunflex.html</span></a></li><li><a href="projects/tastycrafts.html"><span>Tastycrafts — Food Brand Packaging</span><span class="bcp-code-path">/projects/tastycrafts.html</span></a></li><li><a href="projects/food-and-faith.html"><span>Food & Faith — Artisanal Foods</span><span class="bcp-code-path">/projects/food-and-faith.html</span></a></li><li><a href="projects/ark-hair-oil.html"><span>ARK Hair Oil — Botanical Wellness</span><span class="bcp-code-path">/projects/ark-hair-oil.html</span></a></li><li><a href="projects/senal-diamonds.html"><span>Senal Diamonds — Fine Jewellery</span><span class="bcp-code-path">/projects/senal-diamonds.html</span></a></li><li><a href="projects/titano-led.html"><span>Titano LED — Architectural Lighting</span><span class="bcp-code-path">/projects/titano-led.html</span></a></li><li><a href="projects/laxmi-infra.html"><span>Laxmi Infra — Real Estate Branding</span><span class="bcp-code-path">/projects/laxmi-infra.html</span></a></li><li><a href="projects/abode.html"><span>Abode — Architecture Monograph</span><span class="bcp-code-path">/projects/abode.html</span></a></li><li><a href="projects/coin-dhan.html"><span>Coin Dhan — FinTech SaaS UI</span><span class="bcp-code-path">/projects/coin-dhan.html</span></a></li>
                   </ul>
                 </div>
                 <div class="bcp-sitemap-group">
                   <h2>Insights & Brand Research</h2>
                   <ul class="bcp-sitemap-list">
-                    
-                      <li>
-                        <a href="blogs/psychology-of-packaging-design.html">
-                          <span>Psychology of Packaging Design</span>
-                          <span class="bcp-code-path">/blogs/psychology-of-packaging-design.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="blogs/brand-positioning-strategy-guide.html">
-                          <span>Brand Positioning Strategy Guide</span>
-                          <span class="bcp-code-path">/blogs/brand-positioning-strategy-guide.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="blogs/color-theory-for-luxury-brands.html">
-                          <span>Color Theory for Luxury Brands</span>
-                          <span class="bcp-code-path">/blogs/color-theory-for-luxury-brands.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="blogs/fmcg-brand-strategy-differentiation.html">
-                          <span>FMCG Brand Strategy Differentiation</span>
-                          <span class="bcp-code-path">/blogs/fmcg-brand-strategy-differentiation.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="blogs/building-functional-brand-guidelines.html">
-                          <span>Building Functional Brand Guidelines</span>
-                          <span class="bcp-code-path">/blogs/building-functional-brand-guidelines.html</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="blogs/web-design-development-insights.html">
-                          <span>Web Design & Development Insights</span>
-                          <span class="bcp-code-path">/blogs/web-design-development-insights.html</span>
-                        </a>
-                      </li>
+                    <li><a href="blogs/psychology-of-packaging-design.html"><span>Psychology of Packaging Design</span><span class="bcp-code-path">/blogs/psychology-of-packaging-design.html</span></a></li><li><a href="blogs/brand-positioning-strategy-guide.html"><span>Brand Positioning Strategy Guide</span><span class="bcp-code-path">/blogs/brand-positioning-strategy-guide.html</span></a></li><li><a href="blogs/color-theory-for-luxury-brands.html"><span>Color Theory for Luxury Brands</span><span class="bcp-code-path">/blogs/color-theory-for-luxury-brands.html</span></a></li><li><a href="blogs/fmcg-brand-strategy-differentiation.html"><span>FMCG Brand Strategy Differentiation</span><span class="bcp-code-path">/blogs/fmcg-brand-strategy-differentiation.html</span></a></li><li><a href="blogs/building-functional-brand-guidelines.html"><span>Building Functional Brand Guidelines</span><span class="bcp-code-path">/blogs/building-functional-brand-guidelines.html</span></a></li><li><a href="blogs/web-design-development-insights.html"><span>Web Design & Development Insights</span><span class="bcp-code-path">/blogs/web-design-development-insights.html</span></a></li>
                   </ul>
                 </div>
                 <div class="bcp-sitemap-group">
                   <h2>AI Crawlers, Legal & XML Maps</h2>
                   <ul class="bcp-sitemap-list">
-                    
-                      <li>
-                        <a href="sitemap.xml">
-                          <span>XML Sitemap (Search Engines)</span>
-                          <span class="bcp-code-path">/sitemap.xml</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="llms.txt">
-                          <span>LLMs Context Profile (llms.txt)</span>
-                          <span class="bcp-code-path">/llms.txt</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="llms-full.txt">
-                          <span>Full AI Studio Dossier (llms-full.txt)</span>
-                          <span class="bcp-code-path">/llms-full.txt</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="pages/terms/index.html">
-                          <span>Terms of Service</span>
-                          <span class="bcp-code-path">/pages/terms/</span>
-                        </a>
-                      </li>
-                      <li>
-                        <a href="utilities/licenses.html">
-                          <span>Privacy Policy & Licenses</span>
-                          <span class="bcp-code-path">/utilities/licenses.html</span>
-                        </a>
-                      </li>
+                    <li><a href="sitemap.xml"><span>XML Sitemap (Search Engines)</span><span class="bcp-code-path">/sitemap.xml</span></a></li><li><a href="llms.txt"><span>LLMs Context Profile (llms.txt)</span><span class="bcp-code-path">/llms.txt</span></a></li><li><a href="llms-full.txt"><span>Full AI Studio Dossier (llms-full.txt)</span><span class="bcp-code-path">/llms-full.txt</span></a></li><li><a href="pages/terms/index.html"><span>Terms of Service</span><span class="bcp-code-path">/pages/terms/</span></a></li><li><a href="utilities/licenses.html"><span>Privacy Policy & Licenses</span><span class="bcp-code-path">/utilities/licenses.html</span></a></li>
                   </ul>
                 </div>
             </div>
@@ -916,7 +671,7 @@
         </section>
     
     
-    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+    <section class="bcp-band bcp-band--cream" style="padding-top:56px;padding-bottom:72px;">
       <div class="bcp-wrap">
         <div class="bcp-kicker">Explore More Buttercup Pages</div>
         <div class="bcp-related-strip">
@@ -1135,19 +890,7 @@
         });
       });
 
-      
-      (function(){
-        var inp = document.getElementById('bcpMapFilter');
-        var grid = document.getElementById('bcpMapGrid');
-        if (!inp || !grid) return;
-        inp.addEventListener('input', function(){
-          var q = inp.value.trim().toLowerCase();
-          grid.querySelectorAll('.bcp-sitemap-list li').forEach(function(li){
-            li.style.display = (!q || li.textContent.toLowerCase().includes(q)) ? '' : 'none';
-          });
-        });
-      })();
-    
+      (function(){var inp=document.getElementById('bcpMapFilter'),grid=document.getElementById('bcpMapGrid');if(!inp||!grid)return;inp.addEventListener('input',function(){var q=inp.value.trim().toLowerCase();grid.querySelectorAll('.bcp-sitemap-list li').forEach(function(li){li.style.display=(!q||li.textContent.toLowerCase().includes(q))?'':'none';});});})();
 
       var form = document.getElementById('bcpBriefForm');
       if (form) {
@@ -1160,14 +903,12 @@
           var msg = (document.getElementById('bfMsg').value || '').trim();
           var statusEl = document.getElementById('bcpFormStatus');
           var ctx = form.dataset.pageContext || 'Website Inquiry';
-
           var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
           fetch('https://formsubmit.co/ajax/info@buttercup.in', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
           }).catch(function () {});
-
           if (statusEl) {
             statusEl.style.display = 'block';
             statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';

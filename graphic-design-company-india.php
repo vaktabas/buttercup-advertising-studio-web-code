@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="css/extra.css?v=251" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=9" />
-  <link rel="stylesheet" href="css/seo-pages.css?v=3" />
+  <link rel="stylesheet" href="css/seo-pages.css?v=4" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -162,26 +162,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How is hiring Buttercup as a Graphic Design Company better than managing multiple freelancers?",
+          "name": "Why choose a dedicated Graphic Design Company instead of hiring freelancers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of coordinating separate logo freelancers, print designers, and social media editors who drift off-brand, you get a cohesive studio team led by a Senior Creative Director enforcing one strict visual standard across everything."
+            "text": "Freelancers often focus on isolated tasks—one makes social posts, another handles print—leaving your brand disjointed. A graphic design company gives you a multi-disciplinary creative pod enforcing one cohesive brand book across every medium."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you offer ongoing monthly graphic design retainers?",
+          "name": "How do monthly graphic design retainers work at Buttercup?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. High-growth consumer and B2B companies partner with us on monthly retainers covering campaign banners, dealer kits, packaging line extensions, pitch decks, and exhibition booths."
+            "text": "You get a dedicated Senior Art Director + design pod delivering priority 48–72 hour turnarounds for monthly campaign banners, packaging adaptations, dealer kits, exhibition booths, and pitch decks."
           }
         },
         {
           "@type": "Question",
-          "name": "Can our in-house team edit templates after handover?",
+          "name": "Will my in-house team receive editable templates and native source files?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Beyond Adobe Illustrator/InDesign/Photoshop master files, we can supply locked editable Figma or Canva brand templates for routine internal social/sales updates."
+            "text": "Yes. Beyond open Adobe Illustrator, InDesign, Photoshop, and Figma master files, we can supply brand-locked editable templates so your sales or HR teams can adjust everyday text safely."
           }
         }
       ]
@@ -651,52 +651,76 @@
         <div class="bcp-wrap bcp-hero-split__grid">
           <div>
             <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Graphic Design Company India</span></nav>
-            <div class="bcp-kicker">Full-Service Creative Studio · Est. Ahmedabad</div>
-            <h1 class="bcp-h1">A <em>Graphic Design Company</em> Built as Your Long-Term Visual Department</h1>
+            <div class="bcp-kicker">Full-Service Creative Studio · India</div>
+            <h1 class="bcp-h1">A <em>Graphic Design Company</em> Built as Your Visual Department</h1>
             <p class="bcp-lead">
-              Consistency compounds trust. Buttercup Advertising Studio replaces fragmented freelance workflows with one strategic design partner handling your corporate identity, packaging extensions, trade show walls, investor decks, and daily digital creative velocity across India.
+              Consistency builds brand recall. Buttercup Advertising Studio replaces scattered freelancers with one cohesive design company managing your identity, packaging rollouts, trade show booths, pitch decks, and digital campaigns.
             </p>
             <div class="bcp-btn-row">
-              <a href="#engagement-models" class="bcp-btn-emerald">See Retainer &amp; Project Models ↓</a>
-              <a href="#quote-form" class="bcp-btn-dark">Request Studio Proposal</a>
+              <a href="#engagement-models" class="bcp-btn-emerald">Explore Agency Models ↓</a>
+              <a href="#quote-form" class="bcp-btn-outline">Request Studio Proposal</a>
             </div>
           </div>
           <div class="bcp-bento-mosaic">
-            <div class="bcp-bento-photo"><img src="images/blogs/blog-3.jpg" alt="Corporate Brand Identity System" /><span>Brand Systems</span></div>
+            <div class="bcp-bento-photo"><img src="images/blogs/blog-3.jpg" alt="Brand Design Systems" /><span>Brand Identity Systems</span></div>
             <div class="bcp-bento-photo"><img src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="FMCG Packaging Architecture" /><span>FMCG Packaging</span></div>
-            <div class="bcp-bento-photo"><img src="images/case-studies/spont/Spont-1.jpg" alt="Brand Collateral & Stationery" /><span>Print &amp; Collateral</span></div>
-            <div class="bcp-bento-photo"><img src="images/case-studies/sunflex/Sunflex-3.jpg" alt="Product Catalogue & Exhibition Graphics" /><span>Trade &amp; Catalogues</span></div>
+            <div class="bcp-bento-photo"><img src="images/case-studies/spont/Spont-1.jpg" alt="Print & Corporate Stationery" /><span>Print &amp; Collateral</span></div>
+            <div class="bcp-bento-photo"><img src="images/case-studies/sunflex/Sunflex-3.jpg" alt="Export Catalogues & Exhibitions" /><span>Trade &amp; Catalogues</span></div>
           </div>
         </div>
       </section>
 
-      <!-- Architectural Edge Bento (Replaced Boring Comparison Table!) -->
+      
+    <section class="bcp-metrics-minimal">
+      <div class="bcp-wrap bcp-metrics-grid">
+        
+          <div class="bcp-metric-cell">
+            <strong>48–72h</strong>
+            <span>Priority sprint turnaround on ongoing monthly agency retainers</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>100%</strong>
+            <span>Native Illustrator, InDesign, Figma & print-ready source handover</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>4 Pillars</strong>
+            <span>Strategy, Visual Identity, Print/Packaging & Digital UI under one team</span>
+          </div>
+          <div class="bcp-metric-cell">
+            <strong>Zero Drift</strong>
+            <span>Strict Brand Book compliance across dealers, ads & exhibitions</span>
+          </div>
+      </div>
+    </section>
+
+      <!-- Architectural Edge Bento -->
       <section class="bcp-band bcp-band--cream">
         <div class="bcp-wrap">
-          <div style="max-width:740px;margin-bottom:36px;">
-            <div class="bcp-kicker">The Agency Advantage</div>
-            <h2 class="bcp-h2">Why Scaling Brands Upgrade to a <em>Dedicated Design Company</em></h2>
+          <div style="max-width:740px;margin-bottom:44px;">
+            <div class="bcp-kicker">Why Businesses Upgrade</div>
+            <h2 class="bcp-h2">What Changes When You Partner With a <em>Dedicated Design Company</em></h2>
+            <p class="bcp-lead" style="margin-bottom:0 !important;">Growing brands hit a wall when every marketing manager hires a different contractor. Here is how a single design company eliminates visual inconsistency.</p>
           </div>
           <div class="bcp-edge-bento">
             <div class="bcp-edge-card bcp-edge-card--dark">
-              <span class="bcp-mono" style="color:#34d399;font-size:11.5px;display:block;margin-bottom:10px;">01 · SINGLE BRAND GUARDIAN</span>
-              <h3>Every Touchpoint Speaks the Same Language</h3>
-              <p>From a 40-foot exhibition pavilion to a 1080×1080 Instagram carousel or a dealer price book, every asset pulls from one rigorous brand architecture — eliminating amateur visual drift.</p>
+              <span class="bcp-mono" style="color:#34d399;font-size:11.5px;display:block;margin-bottom:12px;">01 · SINGLE BRAND GUARDIAN</span>
+              <h3>One Unmistakable Look Everywhere</h3>
+              <p>From a 40-foot industrial exhibition pavilion to an Instagram carousel or dealer price book, every pixel pulls from one shared typography, color, and layout system—building instant brand authority.</p>
             </div>
             <div class="bcp-edge-card bcp-edge-card--emerald">
-              <span class="bcp-mono" style="color:rgba(255,255,255,0.8);font-size:11.5px;display:block;margin-bottom:10px;">02 · MULTI-DISCIPLINARY POD</span>
-              <h3>Brand, Print, 3D &amp; Motion Together</h3>
-              <p>Strategy, illustration, typography, 3D packaging CGI, and web UI specialists sit in one studio — saving months of vendor coordination.</p>
+              <span class="bcp-mono" style="color:rgba(255,255,255,0.8);font-size:11.5px;display:block;margin-bottom:12px;">02 · COMPLETE STUDIO POD</span>
+              <h3>Identity, Packaging, 3D &amp; Print Together</h3>
+              <p>Illustrators, typographers, 3D packaging CGI specialists, and web UI designers collaborate under one roof—saving weeks of coordination.</p>
             </div>
             <div class="bcp-edge-card">
-              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;display:block;margin-bottom:10px;">03 · ZERO CONTRACTOR GHOSTING</span>
-              <h3>Predictable 48–72 Hour Sprint Cadence</h3>
-              <p>Dedicated project ownership with structured milestone reviews, backup continuity, and reliable delivery before major trade shows or launches.</p>
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;display:block;margin-bottom:12px;">03 · RELIABLE VELOCITY</span>
+              <h3>No Ghosting Before Deadlines</h3>
+              <p>Structured production calendars and creative director oversight guarantee your trade show panels, launch banners, and catalogues finish well ahead of print cutoffs.</p>
             </div>
             <div class="bcp-edge-card">
-              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;display:block;margin-bottom:10px;">04 · COMMERCIAL OWNERSHIP</span>
-              <h3>Full Native Copyright &amp; Source Library</h3>
-              <p>100% organized cloud repository with open AI/EPS/INDD/Figma master files, Pantone codes, and print vendor specs owned outright by your company.</p>
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;display:block;margin-bottom:12px;">04 · ASSET GOVERNANCE</span>
+              <h3>Organized Cloud Master Library</h3>
+              <p>Every approved artwork lives inside a clean structured cloud repository with version history, font lists, and Pantone specs for all internal teams.</p>
             </div>
           </div>
         </div>
@@ -705,16 +729,16 @@
       <!-- Engagement Tiers -->
       <section class="bcp-band bcp-band--white" id="engagement-models">
         <div class="bcp-wrap">
-          <div style="text-align:center;max-width:700px;margin:0 auto 44px;">
-            <div class="bcp-kicker">Flexible Engagement Models</div>
-            <h2 class="bcp-h2">Built Around Your <em>Growth Stage</em></h2>
-            <p class="bcp-lead" style="margin-bottom:0 !important;">Engage us for a high-stakes launch sprint or plug our studio directly into your monthly marketing operations.</p>
+          <div style="text-align:center;max-width:700px;margin:0 auto 52px;">
+            <div class="bcp-kicker">Agency Engagement Models</div>
+            <h2 class="bcp-h2">Flexible Ways to Plug Buttercup Into Your <em>Team</em></h2>
+            <p class="bcp-lead" style="margin:0 auto !important;">Start with a single milestone launch or bring our studio in as your ongoing creative department.</p>
           </div>
           <div class="bcp-tiers-grid">
             <div class="bcp-tier-card">
-              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;">OPTION 01 · FIXED SCOPE</span>
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;">MODEL 01 · FIXED SCOPE</span>
               <h3>Launch Sprint</h3>
-              <p>Ideal for startups or product lines needing complete identity, packaging, or a flagship corporate brochure on a defined deadline.</p>
+              <p>Ideal for startups or new product lines needing complete identity, packaging, or a flagship corporate brochure on a crisp deadline.</p>
               <ul class="bcp-tier-list">
                 <li>2–4 week focused creative execution</li>
                 <li>Concept exploration + refinement rounds</li>
@@ -738,9 +762,9 @@
             </div>
 
             <div class="bcp-tier-card">
-              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;">OPTION 03 · ENTERPRISE</span>
+              <span class="bcp-mono" style="color:#0b7a57;font-size:11.5px;">MODEL 03 · ENTERPRISE</span>
               <h3>Multi-Brand Transformation</h3>
-              <p>Built for corporate conglomerates, legacy industrial groups, and funded scale-ups re-architecting subsidiaries across India &amp; exports.</p>
+              <p>Built for corporate conglomerates, legacy industrial groups, and funded scale-ups unifying subsidiaries across India &amp; exports.</p>
               <ul class="bcp-tier-list">
                 <li>Portfolio &amp; sub-brand architecture</li>
                 <li>Full digital + packaging ecosystem</li>
@@ -754,12 +778,12 @@
       </section>
 
       
-    <section class="bcp-band bcp-band--white" id="faq">
+    <section class="bcp-band bcp-band--cream" id="faq">
       <div class="bcp-wrap bcp-faq-split">
         <div class="bcp-faq-sticky">
           <div class="bcp-kicker">Agency Partnership FAQs</div>
-          <h2 class="bcp-h2">Working with Our <em>Graphic Design</em> Company</h2>
-          <p class="bcp-lead">Clear operational answers for founders, brand managers, and procurement heads.</p>
+          <h2 class="bcp-h2">Working With Our <em>Graphic Design</em> Company</h2>
+          <p class="bcp-lead">Clear answers for founders, brand heads, and procurement teams.</p>
           <div class="bcp-btn-row" style="margin-top:24px;">
             <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
             <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
@@ -768,16 +792,16 @@
         <div class="bcp-faq-items">
           
             <details class="bcp-faq-item" open>
-              <summary>How is hiring Buttercup as a Graphic Design Company better than managing multiple freelancers?</summary>
-              <div class="bcp-faq-item__ans">Instead of coordinating separate logo freelancers, print designers, and social media editors who drift off-brand, you get a cohesive studio team led by a Senior Creative Director enforcing one strict visual standard across everything.</div>
+              <summary>Why choose a dedicated Graphic Design Company instead of hiring freelancers?</summary>
+              <div class="bcp-faq-item__ans">Freelancers often focus on isolated tasks—one makes social posts, another handles print—leaving your brand disjointed. A graphic design company gives you a multi-disciplinary creative pod enforcing one cohesive brand book across every medium.</div>
             </details>
             <details class="bcp-faq-item">
-              <summary>Do you offer ongoing monthly graphic design retainers?</summary>
-              <div class="bcp-faq-item__ans">Yes. High-growth consumer and B2B companies partner with us on monthly retainers covering campaign banners, dealer kits, packaging line extensions, pitch decks, and exhibition booths.</div>
+              <summary>How do monthly graphic design retainers work at Buttercup?</summary>
+              <div class="bcp-faq-item__ans">You get a dedicated Senior Art Director + design pod delivering priority 48–72 hour turnarounds for monthly campaign banners, packaging adaptations, dealer kits, exhibition booths, and pitch decks.</div>
             </details>
             <details class="bcp-faq-item">
-              <summary>Can our in-house team edit templates after handover?</summary>
-              <div class="bcp-faq-item__ans">Yes. Beyond Adobe Illustrator/InDesign/Photoshop master files, we can supply locked editable Figma or Canva brand templates for routine internal social/sales updates.</div>
+              <summary>Will my in-house team receive editable templates and native source files?</summary>
+              <div class="bcp-faq-item__ans">Yes. Beyond open Adobe Illustrator, InDesign, Photoshop, and Figma master files, we can supply brand-locked editable templates so your sales or HR teams can adjust everyday text safely.</div>
             </details>
         </div>
       </div>
@@ -790,43 +814,26 @@
             <div class="bcp-kicker">Company Partnership</div>
             <h2 class="bcp-h2">Request an <em>Agency Proposal</em></h2>
             <p class="bcp-lead">Tell us whether you need a fixed-scope branding sprint or an ongoing monthly creative retainer.</p>
-            <div style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(20,20,20,0.1);font-size:14px;color:#4b5563;line-height:1.8;">
+            <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
               <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
               <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
               <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
             </div>
           </div>
           <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Graphic Design Company India">
-            <div class="bcp-field">
-              <label for="bfName">Your Name *</label>
-              <input id="bfName" type="text" required placeholder="Full name" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfEmail">Work Email *</label>
-              <input id="bfEmail" type="email" required placeholder="name@company.com" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfPhone">Phone / WhatsApp *</label>
-              <input id="bfPhone" type="tel" required placeholder="+91 98250 00000" />
-            </div>
-            <div class="bcp-field">
-              <label for="bfScope">Engagement Preference</label>
-              <select id="bfScope"><option value="Monthly Creative Retainer">Monthly Creative Retainer</option><option value="Complete Brand Identity + Collateral Sprint">Complete Brand Identity + Collateral Sprint</option><option value="Enterprise Rebrand &amp; Brand Guidelines">Enterprise Rebrand & Brand Guidelines</option><option value="Packaging + Exhibition + Print Suite">Packaging + Exhibition + Print Suite</option></select>
-            </div>
-            <div class="bcp-field is-full">
-              <label for="bfMsg">Project Details & Timeline *</label>
-              <textarea id="bfMsg" required placeholder="Monthly asset volume, current brand bottlenecks, or upcoming exhibition/launch timelines..."></textarea>
-            </div>
-            <div class="bcp-field is-full">
-              <button type="submit" class="bcp-submit-btn">Request Agency Proposal →</button>
-            </div>
+            <div class="bcp-field"><label for="bfName">Your Name *</label><input id="bfName" type="text" required placeholder="Full name" /></div>
+            <div class="bcp-field"><label for="bfEmail">Work Email *</label><input id="bfEmail" type="email" required placeholder="name@company.com" /></div>
+            <div class="bcp-field"><label for="bfPhone">Phone / WhatsApp *</label><input id="bfPhone" type="tel" required placeholder="+91 98250 00000" /></div>
+            <div class="bcp-field"><label for="bfScope">Engagement Model</label><select id="bfScope"><option value="Monthly Creative Retainer">Monthly Creative Retainer</option><option value="Launch Sprint (Identity / Brochure / Pack)">Launch Sprint (Identity / Brochure / Pack)</option><option value="Enterprise Multi-Brand Rebrand">Enterprise Multi-Brand Rebrand</option><option value="Trade Exhibition + Dealer Kit Suite">Trade Exhibition + Dealer Kit Suite</option></select></div>
+            <div class="bcp-field is-full"><label for="bfMsg">Project Details & Timeline *</label><textarea id="bfMsg" required placeholder="Monthly asset volume, upcoming launch/exhibition dates, or current design bottlenecks..."></textarea></div>
+            <div class="bcp-field is-full"><button type="submit" class="bcp-submit-btn">Request Agency Proposal →</button></div>
             <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
           </form>
         </div>
       </div>
     </section>
     
-    <section class="bcp-band bcp-band--cream" style="padding-top:52px;padding-bottom:64px;">
+    <section class="bcp-band bcp-band--cream" style="padding-top:56px;padding-bottom:72px;">
       <div class="bcp-wrap">
         <div class="bcp-kicker">Explore More Buttercup Pages</div>
         <div class="bcp-related-strip">
@@ -1058,14 +1065,12 @@
           var msg = (document.getElementById('bfMsg').value || '').trim();
           var statusEl = document.getElementById('bcpFormStatus');
           var ctx = form.dataset.pageContext || 'Website Inquiry';
-
           var bodyText = 'Inquiry from ' + ctx + '\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nScope: ' + scope + '\nDetails: ' + msg;
           fetch('https://formsubmit.co/ajax/info@buttercup.in', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ _subject: '[buttercup.in] ' + ctx + ' — ' + name, name: name, email: email, phone: phone, scope: scope, message: msg }),
           }).catch(function () {});
-
           if (statusEl) {
             statusEl.style.display = 'block';
             statusEl.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your inquiry has been received. Want an instant WhatsApp follow-up? <a href="https://wa.me/919925034404?text=' + encodeURIComponent(bodyText) + '" target="_blank" rel="noopener noreferrer" style="color:#0b7a57;font-weight:700;text-decoration:underline;">Send on WhatsApp →</a>';
