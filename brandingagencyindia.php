@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" />
   <link rel="stylesheet" href="css/site.css?v=39" />
-  <link rel="stylesheet" href="css/extra.css?v=252" />
+  <link rel="stylesheet" href="css/extra.css?v=253" />
   <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=12" />
   <link rel="stylesheet" href="css/locomotive-scroll.css?v=1" />

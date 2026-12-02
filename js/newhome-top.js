@@ -322,10 +322,10 @@
       });
     });
 
-    // Dedicated Ask AI wiring across #oxNavWrap and #oxMobileDrawer + Escape key
+    // Dedicated Ask AI wiring across nav, mobile drawer & homepage FAQ + Escape key
     var moreWrap = document.querySelector("#oxNavWrap .nav-more-wrapper");
     var moreTrigger = document.getElementById("oxMoreTrigger");
-    document.querySelectorAll("#oxNavWrap [data-action='open-ai'], #oxMobileDrawer [data-action='open-ai']").forEach(function (aiBtn) {
+    document.querySelectorAll("[data-action='open-ai']").forEach(function (aiBtn) {
       aiBtn.addEventListener("click", function (e) {
         e.preventDefault();
         e.stopPropagation();
@@ -339,6 +339,19 @@
         }
       });
     });
+
+    // Homepage FAQ single-open accordion enhancement
+    var faqItems = document.querySelectorAll("#btrHomeFaqList .btr-home-faq-item");
+    if (faqItems.length) {
+      faqItems.forEach(function (item) {
+        item.addEventListener("toggle", function () {
+          if (!item.open) return;
+          faqItems.forEach(function (other) {
+            if (other !== item && other.open) other.removeAttribute("open");
+          });
+        });
+      });
+    }
     if (moreWrap && moreTrigger) {
       document.addEventListener("keydown", function (e) {
         if (e.key === "Escape" && moreWrap.classList.contains("is-open")) {
