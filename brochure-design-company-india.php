@@ -48,9 +48,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap" />
   <link rel="stylesheet" href="css/site.css?v=39" />
   <link rel="stylesheet" href="css/extra.css?v=250" />
+  <link rel="stylesheet" href="css/loader.css?v=9" />
   <link rel="stylesheet" href="css/newhome-top.css?v=8" />
   <link rel="stylesheet" href="css/seo-pages.css?v=1" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
   <!-- Structured Data (SEO + GEO Knowledge Graph) -->
   <script type="application/ld+json">
