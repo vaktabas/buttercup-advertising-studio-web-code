@@ -298,10 +298,11 @@
     // Navbar scroll state (at-top + dark footer contrast)
     var navWrap = document.getElementById("oxNavWrap");
     var footerEl = document.querySelector("footer.rwl-footer") || document.getElementById("contact");
+    var isSubnavDark = document.body.classList.contains("ox-subnav-dark");
     function onScrollNav() {
       if (!navWrap) return;
       navWrap.classList.toggle("at-top", window.scrollY < 32);
-      if (footerEl) {
+      if (footerEl && !isSubnavDark) {
         var fr = footerEl.getBoundingClientRect();
         navWrap.classList.toggle("is-over-dark", fr.top <= 72 && fr.bottom > 24);
       }
@@ -310,36 +311,93 @@
     window.addEventListener("resize", onScrollNav, { passive: true });
     onScrollNav();
 
-    // Smooth top scroll on Home / Logo click
+    // Smooth top scroll on Home / Logo click (only when already on homepage)
     document.querySelectorAll("[data-ox-scroll-top]").forEach(function (link) {
       link.addEventListener("click", function (e) {
-        if (window.location.pathname === "/" || window.location.pathname.endsWith("/index.html") || window.location.pathname === "") {
+        var p = window.location.pathname || "/";
+        if (p === "/" || p === "/index.html" || p === "") {
           e.preventDefault();
           window.scrollTo({ top: 0, behavior: "smooth" });
         }
       });
     });
 
-    // Dedicated click-to-toggle + Ask AI wiring for More Popup (.nav-more-wrapper)
+    // Dedicated Ask AI wiring across #oxNavWrap and #oxMobileDrawer + Escape key
     var moreWrap = document.querySelector("#oxNavWrap .nav-more-wrapper");
     var moreTrigger = document.getElementById("oxMoreTrigger");
-    if (moreWrap && moreTrigger) {
-      moreWrap.querySelectorAll("[data-action='open-ai']").forEach(function (aiBtn) {
-        aiBtn.addEventListener("click", function (e) {
-          e.preventDefault();
-          e.stopPropagation();
+    document.querySelectorAll("#oxNavWrap [data-action='open-ai'], #oxMobileDrawer [data-action='open-ai']").forEach(function (aiBtn) {
+      aiBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (moreWrap && moreTrigger) {
           moreWrap.classList.remove("is-open");
           moreTrigger.setAttribute("aria-expanded", "false");
-          if (typeof window.openButtercupAi === "function") {
-            window.openButtercupAi();
-          }
-        });
+        }
+        if (drawer) drawer.classList.remove("is-open");
+        if (typeof window.openButtercupAi === "function") {
+          window.openButtercupAi();
+        }
       });
-
+    });
+    if (moreWrap && moreTrigger) {
       document.addEventListener("keydown", function (e) {
         if (e.key === "Escape" && moreWrap.classList.contains("is-open")) {
           moreWrap.classList.remove("is-open");
           moreTrigger.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+
+    // Standalone mega-dropdown controller for pages without js/main.js
+    if (document.body.classList.contains("ox-standalone-dropdowns") && navWrap) {
+      var wrappers = navWrap.querySelectorAll(".nav-dropdown-wrapper");
+      wrappers.forEach(function (wrapper) {
+        var trigger = wrapper.querySelector(".nav-dropdown-trigger");
+        var popup = wrapper.querySelector(".industry-dropdown-popup");
+        var subpopup = wrapper.querySelector(".industry-subpopup");
+        var catCards = wrapper.querySelectorAll(".industry-cat-card[data-category]");
+        var closeTimer = null;
+
+        wrapper.addEventListener("mouseenter", function () {
+          if (window.innerWidth <= 991) return;
+          if (closeTimer) clearTimeout(closeTimer);
+          wrappers.forEach(function (o) { if (o !== wrapper) o.classList.remove("is-open"); });
+          wrapper.classList.add("is-open");
+        });
+        wrapper.addEventListener("mouseleave", function () {
+          if (window.innerWidth <= 991) return;
+          closeTimer = setTimeout(function () {
+            wrapper.classList.remove("is-open");
+            if (subpopup) subpopup.classList.remove("is-visible");
+            if (popup) popup.classList.remove("show-product-subpopup", "show-service-subpopup");
+          }, 180);
+        });
+        if (trigger) {
+          trigger.addEventListener("click", function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            var wasOpen = wrapper.classList.contains("is-open");
+            wrappers.forEach(function (o) { o.classList.remove("is-open"); });
+            wrapper.classList.toggle("is-open", !wasOpen);
+            trigger.setAttribute("aria-expanded", !wasOpen ? "true" : "false");
+          });
+        }
+        catCards.forEach(function (card) {
+          card.addEventListener("mouseenter", function () {
+            catCards.forEach(function (c) { c.classList.remove("is-active"); });
+            card.classList.add("is-active");
+            if (subpopup) {
+              subpopup.classList.add("is-visible");
+              subpopup.querySelectorAll(".subpopup-panel").forEach(function (p) { p.style.display = "none"; });
+              var targetPanel = subpopup.querySelector("[data-panel='" + card.dataset.category + "']");
+              if (targetPanel) targetPanel.style.display = "block";
+            }
+          });
+        });
+      });
+      document.addEventListener("click", function (e) {
+        if (!e.target.closest("#oxNavWrap .nav-dropdown-wrapper")) {
+          wrappers.forEach(function (w) { w.classList.remove("is-open"); });
         }
       });
     }
