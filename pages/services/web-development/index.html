@@ -1038,6 +1038,394 @@ html.custom-cursor-active, html.custom-cursor-active body, html.custom-cursor-ac
     </div>
   </section>
 
+  <!-- Technology Stack Section (Directly Above Contact Form) -->
+  <style>
+    .wd-tech-section {
+      padding: clamp(64px, 7.5vw, 110px) 0 !important;
+      background: #f9f8f6;
+      border-top: 1px solid rgba(17, 17, 21, 0.08);
+      border-bottom: 1px solid rgba(17, 17, 21, 0.08);
+      position: relative;
+      z-index: 3;
+    }
+    .wd-tech-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: clamp(28px, 3.5vw, 44px);
+    }
+    .wd-tech-head-copy {
+      max-width: 720px;
+    }
+    .wd-tech-title {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: clamp(2rem, 3.6vw, 3.15rem) !important;
+      font-weight: 500 !important;
+      line-height: 1.1 !important;
+      letter-spacing: -0.028em !important;
+      color: #111115 !important;
+      margin: 10px 0 14px !important;
+    }
+    .wd-tech-title em {
+      font-family: "Instrument Serif", Georgia, serif !important;
+      font-style: italic !important;
+      font-weight: 400 !important;
+      color: #0b7a57 !important;
+    }
+    .wd-tech-sub {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: clamp(15px, 1.15vw, 17px) !important;
+      line-height: 1.68 !important;
+      color: #52525b !important;
+      margin: 0 !important;
+    }
+    .wd-tech-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 32px;
+    }
+    .wd-tech-pill {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(17, 17, 21, 0.14);
+      background: #ffffff;
+      color: #3f3f46 !important;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: 13.5px !important;
+      font-weight: 500 !important;
+      cursor: pointer !important;
+      transition: all 0.2s ease;
+    }
+    .wd-tech-pill:hover {
+      border-color: #0b7a57;
+      color: #0b7a57 !important;
+    }
+    .wd-tech-pill.is-active {
+      background: #111115 !important;
+      border-color: #111115 !important;
+      color: #ffffff !important;
+    }
+    .wd-tech-group {
+      margin-bottom: 36px;
+    }
+    .wd-tech-group:last-child {
+      margin-bottom: 0;
+    }
+    .wd-tech-group.is-hidden {
+      display: none !important;
+    }
+    .wd-tech-group-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: 12px !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.12em !important;
+      text-transform: uppercase !important;
+      color: #0b7a57 !important;
+    }
+    .wd-tech-group-label::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(17, 17, 21, 0.09);
+    }
+    .wd-tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 12px;
+    }
+    .wd-tech-card {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1px solid rgba(17, 17, 21, 0.08);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .wd-tech-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(11, 122, 87, 0.36);
+      box-shadow: 0 12px 26px rgba(17, 17, 21, 0.06);
+    }
+    .wd-tech-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #f4f4f5;
+      border: 1px solid rgba(17, 17, 21, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .wd-tech-logo svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+    .wd-tech-info {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .wd-tech-name {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: 14.5px !important;
+      font-weight: 600 !important;
+      color: #111115 !important;
+      line-height: 1.25 !important;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .wd-tech-role {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: 12px !important;
+      font-weight: 400 !important;
+      color: #71717a !important;
+      line-height: 1.25 !important;
+    }
+    @media (max-width: 640px) {
+      .wd-tech-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .wd-tech-card {
+        padding: 12px;
+        gap: 10px;
+      }
+      .wd-tech-logo {
+        width: 34px;
+        height: 34px;
+      }
+      .wd-tech-logo svg {
+        width: 19px;
+        height: 19px;
+      }
+      .wd-tech-name {
+        font-size: 13.5px !important;
+      }
+      .wd-tech-role {
+        font-size: 11px !important;
+      }
+    }
+  </style>
+
+  <section class="section wd-tech-section" id="tech-stack" aria-label="Technologies We Build With">
+    <div class="w-layout-blockcontainer container is-full w-container">
+      <div class="wd-tech-head">
+        <div class="wd-tech-head-copy">
+          <div class="section-eyebrow">( Technology Stack &amp; Engineering )</div>
+          <h2 class="wd-tech-title">Modern Web, 3D Motion &amp; <em>Backend Stack</em></h2>
+          <p class="wd-tech-sub">
+            From interactive frontend frameworks and 60fps WebGL/Lenis experiences to scalable backend APIs, databases, and cloud infrastructure—we engineer with proven modern technologies.
+          </p>
+        </div>
+      </div>
+
+      <div class="wd-tech-filters" id="wdTechFilters" role="tablist" aria-label="Filter Technologies">
+        <button type="button" class="wd-tech-pill is-active" data-tech-filter="all">All Technologies (34)</button>
+        <button type="button" class="wd-tech-pill" data-tech-filter="frontend">Frontend (08)</button>
+        <button type="button" class="wd-tech-pill" data-tech-filter="motion">Motion &amp; 3D (07)</button>
+        <button type="button" class="wd-tech-pill" data-tech-filter="backend">Backend &amp; Databases (11)</button>
+        <button type="button" class="wd-tech-pill" data-tech-filter="cloud">CMS, Commerce &amp; Cloud (08)</button>
+      </div>
+
+      <!-- 01. Frontend & Core Web -->
+      <div class="wd-tech-group" data-tech-group="frontend">
+        <div class="wd-tech-group-label">01 &middot; Frontend &amp; Frameworks</div>
+        <div class="wd-tech-grid">
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#fef9c3;"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#F7DF1E"/><path d="M7.5 17.6c.4.8 1 1.4 2.1 1.4 1.1 0 1.8-.5 1.8-1.9V10h-2v6.9c0 .7-.3 1-.9 1-.5 0-.8-.3-1-.7l-1.5.9zm6.1-.2c.5 1 1.5 1.6 3.1 1.6 1.7 0 2.9-.9 2.9-2.4 0-1.4-.8-2-2.4-2.6l-.8-.3c-.7-.3-1-.5-1-1 0-.4.3-.7.9-.7.6 0 1 .2 1.3.8l1.6-1c-.6-1.1-1.5-1.6-2.9-1.6-1.6 0-2.7 1-2.7 2.4 0 1.4.8 2 2.3 2.6l.8.3c.8.3 1.1.6 1.1 1.1 0 .5-.4.8-1.1.8-.8 0-1.3-.4-1.7-1l-1.4.9z" fill="#111"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">JavaScript</span><span class="wd-tech-role">ES6+ Core Web</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dbeafe;"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#3178C6"/><path d="M5.5 11.5h6.2v1.6H9.6V19H7.6v-5.9H5.5v-1.6zm8.2 5.6c.5.4 1.2.7 2 .7.8 0 1.3-.3 1.3-.8 0-.5-.4-.7-1.4-1l-.6-.2c-1.4-.4-2.2-1.1-2.2-2.3 0-1.4 1.1-2.3 2.8-2.3 1.1 0 2 .3 2.6.8l-.8 1.3c-.5-.3-1.1-.6-1.7-.6-.7 0-1.1.3-1.1.7 0 .5.4.7 1.3 1l.6.2c1.6.5 2.4 1.1 2.4 2.4 0 1.5-1.2 2.4-3.1 2.4-1.2 0-2.3-.4-3-1l.9-1.3z" fill="#fff"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">TypeScript</span><span class="wd-tech-role">Type-Safe Scale</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ecfeff;"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="2.2" fill="#06B6D4"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#06B6D4" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" stroke="#06B6D4" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" stroke="#06B6D4" stroke-width="1.5"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">React.js</span><span class="wd-tech-role">Component UI</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#111115;"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#111115"/><path d="M8.5 16.5V7.8l8.6 11.4M15.5 7.5v5.8" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Next.js</span><span class="wd-tech-role">SSR &amp; App Router</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ffedd5;"><svg viewBox="0 0 24 24"><path d="M4 3l1.5 16.2L12 21l6.5-1.8L20 3H4z" fill="#E34F26"/><path d="M12 19.3l5.2-1.4L18.4 4.7H12v14.6z" fill="#EF652A"/><path d="M12 9.8H8.8l-.2-2.2H12V5.5H6.4l.6 6.4H12V9.8zm0 5.5l-2.6-.7-.2-1.9H7.2l.3 3.5L12 17.5v-2.2z" fill="#fff"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">HTML5</span><span class="wd-tech-role">Semantic Markup</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dbeafe;"><svg viewBox="0 0 24 24"><path d="M4 3l1.5 16.2L12 21l6.5-1.8L20 3H4z" fill="#1572B6"/><path d="M12 19.3l5.2-1.4L18.4 4.7H12v14.6z" fill="#33A9DC"/><path d="M12 10.2h3.1l.2-2.5H12V5.5h5.5l-.6 6.8H12v-2.1zm0 5.2l2.6-.7.2-2.1h2l-.4 3.7L12 17.5v-2.1z" fill="#fff"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">CSS3 / Sass</span><span class="wd-tech-role">Responsive Design</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#e0f2fe;"><svg viewBox="0 0 24 24"><path d="M12 6c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C15.6 7.2 14.5 6 12 6zM7 12c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C10.6 13.2 9.5 12 7 12z" fill="#0EA5E9"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Tailwind CSS</span><span class="wd-tech-role">Design Systems</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dcfce7;"><svg viewBox="0 0 24 24"><path d="M2.5 4.5h3.7L12 14.4l5.8-9.9h3.7L12 20.5 2.5 4.5z" fill="#41B883"/><path d="M6.2 4.5h3.5L12 8.5l2.3-4h3.5L12 14.4 6.2 4.5z" fill="#35495E"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Vue.js</span><span class="wd-tech-role">Reactive Frontend</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02. Motion, 3D & Interactive Craft -->
+      <div class="wd-tech-group" data-tech-group="motion">
+        <div class="wd-tech-group-label">02 &middot; Motion, 3D &amp; Interactive Experiences</div>
+        <div class="wd-tech-grid">
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#fce7f3;"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5v11.5A2.5 2.5 0 0 0 8.5 19H18" stroke="#EC4899" stroke-width="2.4" stroke-linecap="round"/><circle cx="17.5" cy="7.5" r="2.5" fill="#EC4899"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Lenis</span><span class="wd-tech-role">Smooth Scrolling</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dcfce7;"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" fill="#16A34A"/><path d="M14.8 9.2A4.2 4.2 0 1 0 16 12.2h-4" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">GSAP</span><span class="wd-tech-role">ScrollTrigger Motion</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#fee2e2;"><svg viewBox="0 0 24 24" fill="none"><polygon points="12,3 20.5,7.8 20.5,16.2 12,21 3.5,16.2 3.5,7.8" stroke="#B91C1C" stroke-width="1.8" fill="rgba(185,28,28,0.12)"/><path d="M12 3v18M3.5 7.8L12 12.5l8.5-4.7" stroke="#B91C1C" stroke-width="1.6"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">WebGL</span><span class="wd-tech-role">GPU Shaders &amp; Canvas</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#f4f4f5;"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4l16 5.5L8.8 20 4 4z" stroke="#111115" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 6.8l-3.6 6.4 6.8 2.2M6.4 12l5.6 2.2" stroke="#111115" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Three.js</span><span class="wd-tech-role">Interactive 3D Web</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ecfdf5;"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="7" width="17" height="10" rx="5" stroke="#0B7A57" stroke-width="2"/><circle cx="9" cy="12" r="2.2" fill="#0B7A57"/><path d="M13 12h4" stroke="#0B7A57" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Locomotive Scroll</span><span class="wd-tech-role">Parallax &amp; Inertia</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#f3e8ff;"><svg viewBox="0 0 24 24"><path d="M5 4h14v5.3H12L5 4zm0 5.3h7l7 5.4H5V9.3zm0 5.4h7V20l-7-5.3z" fill="#7C3AED"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Framer Motion</span><span class="wd-tech-role">React Spring Physics</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ffedd5;"><svg viewBox="0 0 24 24" fill="none"><circle cx="14" cy="13.5" r="5.5" stroke="#EA580C" stroke-width="2"/><circle cx="14" cy="13.5" r="2" fill="#2563EB"/><path d="M9.5 11.5L4 14.5M10 9.5L5.5 7.5M11.5 8.5L9.5 5" stroke="#EA580C" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Blender / GLTF</span><span class="wd-tech-role">3D Models &amp; CGI</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03. Backend, APIs & Databases -->
+      <div class="wd-tech-group" data-tech-group="backend">
+        <div class="wd-tech-group-label">03 &middot; Backend Engineering, APIs &amp; Databases</div>
+        <div class="wd-tech-grid">
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dcfce7;"><svg viewBox="0 0 24 24"><polygon points="12,2.5 20.5,7.3 20.5,16.7 12,21.5 3.5,16.7 3.5,7.3" fill="#339933"/><path d="M9.5 15V9l5 6V9" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Node.js</span><span class="wd-tech-role">Server Runtime</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#f4f4f5;"><svg viewBox="0 0 24 24" fill="none"><path d="M4.5 15.5c.8-4.5 4.2-6 6-3.5-1.5 2-4.5 2.5-6 3.5zm8.5-5.5l6.5 7m0-7l-6.5 7" stroke="#18181B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Express.js</span><span class="wd-tech-role">REST API Server</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#eff6ff;"><svg viewBox="0 0 24 24"><path d="M11.9 3C8.5 3 8.7 4.5 8.7 4.5v2h3.5v.8H7.2S4.5 7 4.5 10.7c0 3.7 2.4 3.6 2.4 3.6h1.4v-2.1s-.1-2.4 2.4-2.4h3.6s2.1 0 2.1-2V5.2S16.7 3 11.9 3z" fill="#3776AB"/><path d="M12.1 21c3.4 0 3.2-1.5 3.2-1.5v-2h-3.5v-.8h5s2.7.3 2.7-3.4c0-3.7-2.4-3.6-2.4-3.6h-1.4v2.1s.1 2.4-2.4 2.4H9.7s-2.1 0-2.1 2v2.6S7.3 21 12.1 21z" fill="#FFD43B"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Python</span><span class="wd-tech-role">Backend &amp; AI</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ccfbf1;"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#009688"/><path d="M13 6.5L8.2 13h3.6l-.8 4.5 4.8-6.5h-3.6l.8-4.5z" fill="#fff"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">FastAPI</span><span class="wd-tech-role">Async Python API</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#e0e7ff;"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="6.5" fill="#777BB4"/><text x="12" y="14.5" text-anchor="middle" font-size="7.5" font-weight="700" fill="#fff" font-family="Inter,sans-serif">PHP</text></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">PHP</span><span class="wd-tech-role">Dynamic Server Web</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#fee2e2;"><svg viewBox="0 0 24 24" fill="none"><path d="M4.5 7l4-2.2 4 2.2v6.8l3.5-2 3.5 2v4.4L12 21.5l-7.5-4.3V7z" stroke="#FF2D20" stroke-width="1.8" stroke-linejoin="round"/><path d="M4.5 7l4 2.3 4-2.3M8.5 9.3v7.5" stroke="#FF2D20" stroke-width="1.6"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Laravel</span><span class="wd-tech-role">Enterprise PHP</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dbeafe;"><svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="6.5" rx="7.5" ry="3" fill="#336791"/><path d="M4.5 6.5v11c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-11" stroke="#336791" stroke-width="1.8"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3" stroke="#336791" stroke-width="1.6"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">PostgreSQL</span><span class="wd-tech-role">Relational Database</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dcfce7;"><svg viewBox="0 0 24 24"><path d="M12 3c-3.2 4.2-4.8 7.5-4.8 10.4 0 3.2 2.2 5.4 4.8 6.6 2.6-1.2 4.8-3.4 4.8-6.6C16.8 10.5 15.2 7.2 12 3z" fill="#47A248"/><path d="M12 7v14" stroke="#E8F5E9" stroke-width="1.3"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">MongoDB</span><span class="wd-tech-role">NoSQL Document DB</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#e0f2fe;"><svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="7" rx="7" ry="2.8" stroke="#00758F" stroke-width="1.8"/><path d="M5 7v10c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V7" stroke="#00758F" stroke-width="1.8"/><path d="M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8" stroke="#F29111" stroke-width="1.8"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">MySQL</span><span class="wd-tech-role">Structured SQL DB</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#fee2e2;"><svg viewBox="0 0 24 24"><path d="M12 4.5L3.5 8.2 12 12l8.5-3.8L12 4.5z" fill="#DC382D"/><path d="M3.5 12L12 15.8 20.5 12M3.5 15.8L12 19.5l8.5-3.7" stroke="#DC382D" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Redis</span><span class="wd-tech-role">In-Memory Caching</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#fce7f3;"><svg viewBox="0 0 24 24" fill="none"><polygon points="12,3.5 19.5,7.8 19.5,16.2 12,20.5 4.5,16.2 4.5,7.8" stroke="#E10098" stroke-width="1.6"/><polygon points="12,3.5 19.5,16.2 4.5,16.2" stroke="#E10098" stroke-width="1.4"/><circle cx="12" cy="3.5" r="1.5" fill="#E10098"/><circle cx="19.5" cy="7.8" r="1.5" fill="#E10098"/><circle cx="19.5" cy="16.2" r="1.5" fill="#E10098"/><circle cx="12" cy="20.5" r="1.5" fill="#E10098"/><circle cx="4.5" cy="16.2" r="1.5" fill="#E10098"/><circle cx="4.5" cy="7.8" r="1.5" fill="#E10098"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">GraphQL &amp; REST</span><span class="wd-tech-role">API Architecture</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04. E-Commerce, CMS & Cloud -->
+      <div class="wd-tech-group" data-tech-group="cloud">
+        <div class="wd-tech-group-label">04 &middot; E-Commerce, CMS &amp; Cloud Infrastructure</div>
+        <div class="wd-tech-grid">
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ecfccb;"><svg viewBox="0 0 24 24"><path d="M18.2 6.8l-1.5-.3c-.3-1.5-1.5-2.5-3-2.5-1.4 0-2.4.8-2.9 2.1l-3.6.9L5.5 19l11.5 2 2.5-1.2-1.3-13z" fill="#95BF47"/><path d="M14.3 10.5c-.4-.2-.9-.3-1.4-.3-.7 0-1.1.3-1.1.7 0 .6.8.8 1.4 1.1 1 .5 1.5 1.1 1.5 2.1 0 1.4-1.1 2.3-2.6 2.3-.9 0-1.7-.3-2.2-.7l.5-1.2c.5.3 1.1.6 1.7.6.6 0 1.1-.3 1.1-.8 0-.5-.4-.8-1.2-1.1-1-.4-1.7-1-1.7-2.1 0-1.3 1-2.2 2.5-2.2.8 0 1.5.2 1.9.5l-.4 1.1z" fill="#fff"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Shopify</span><span class="wd-tech-role">D2C Storefronts</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#e0f2fe;"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#21759B" stroke-width="1.8"/><path d="M6.8 9.2l3 8.2 2.2-6 2.2 6 2.8-8.2" stroke="#21759B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">WordPress</span><span class="wd-tech-role">CMS &amp; WooCommerce</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#dbeafe;"><svg viewBox="0 0 24 24"><path d="M19.8 6.5l-3.6 11h-3.1l-1.5-5.6-1.9 5.6H6.6L3.8 6.5h3l1.6 6.4 2-6.4h2.5l1.6 6.4 2.1-6.4h3.2z" fill="#146EF5"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Webflow</span><span class="wd-tech-role">Visual CMS Web</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#fee2e2;"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5" fill="#F03E2F"/><path d="M8.5 9.5h7M8.5 12.5h5M8.5 15.5h7" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Sanity / Strapi</span><span class="wd-tech-role">Headless CMS</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ffedd5;"><svg viewBox="0 0 24 24" fill="none"><path d="M5 15.2c4.5 3 9.5 3 14 0M17.5 14.3l1.8.8-.8 1.9" stroke="#FF9900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="12" y="12.2" text-anchor="middle" font-size="7.5" font-weight="700" fill="#232F3E" font-family="Inter,sans-serif">AWS</text></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">AWS Cloud</span><span class="wd-tech-role">EC2, S3 &amp; CloudFront</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#111115;"><svg viewBox="0 0 24 24"><polygon points="12,5 20,19 4,19" fill="#ffffff"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Vercel</span><span class="wd-tech-role">Edge Deployment</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#ffedd5;"><svg viewBox="0 0 24 24"><path d="M16.8 16.5H7.2a3.7 3.7 0 0 1-.4-7.4A5 5 0 0 1 16.3 8a3.8 3.8 0 0 1 .5 8.5z" fill="#F38020"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Cloudflare</span><span class="wd-tech-role">Global CDN &amp; WAF</span></div>
+          </div>
+          <div class="wd-tech-card">
+            <div class="wd-tech-logo" style="background:#e0f2fe;"><svg viewBox="0 0 24 24"><rect x="6" y="10" width="2.8" height="2.6" fill="#2496ED"/><rect x="9.5" y="10" width="2.8" height="2.6" fill="#2496ED"/><rect x="13" y="10" width="2.8" height="2.6" fill="#2496ED"/><rect x="9.5" y="6.8" width="2.8" height="2.6" fill="#2496ED"/><rect x="13" y="6.8" width="2.8" height="2.6" fill="#2496ED"/><path d="M3.5 13.5h15.5c.8 0 1.7-.4 2.2-1-.3 3.4-2.5 6-7.7 6-5 0-9.6-1.8-10-5z" fill="#2496ED"/></svg></div>
+            <div class="wd-tech-info"><span class="wd-tech-name">Docker</span><span class="wd-tech-role">Container DevOps</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      var bar = document.getElementById("wdTechFilters");
+      if (!bar) return;
+      var pills = bar.querySelectorAll(".wd-tech-pill");
+      var groups = document.querySelectorAll("#tech-stack .wd-tech-group");
+      pills.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          pills.forEach(function (p) { p.classList.remove("is-active"); });
+          btn.classList.add("is-active");
+          var cat = btn.getAttribute("data-tech-filter");
+          groups.forEach(function (g) {
+            var match = cat === "all" || g.getAttribute("data-tech-group") === cat;
+            g.classList.toggle("is-hidden", !match);
+          });
+        });
+      });
+    })();
+  </script>
+
   <!-- Embedded Contact Section -->
   <section id="contact-form-section" class="section service-contact-section">
     <div class="w-layout-blockcontainer container is-full w-container">
