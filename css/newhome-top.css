@@ -462,11 +462,81 @@ html.em-modal-open .ox-nav-wrap {
 #oxNavWrap .industry-dropdown-popup.more-popup {
   left: auto !important;
   right: -76px !important;
-  width: 960px !important;
+  width: 1020px !important;
   max-width: 94vw !important;
-  max-height: 82vh !important;
+  max-height: min(78vh, 640px) !important;
   overflow-y: auto !important;
+  overflow-x: hidden !important;
+  overscroll-behavior: contain !important;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(52, 211, 153, 0.45) rgba(255, 255, 255, 0.05);
   padding: 1.15rem 1.35rem !important;
+}
+
+#oxNavWrap .industry-dropdown-popup.more-popup::-webkit-scrollbar {
+  width: 6px;
+}
+
+#oxNavWrap .industry-dropdown-popup.more-popup::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
+}
+
+#oxNavWrap .industry-dropdown-popup.more-popup::-webkit-scrollbar-thumb {
+  background: rgba(52, 211, 153, 0.45);
+  border-radius: 999px;
+}
+
+#oxNavWrap .more-popup-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+#oxNavWrap .more-popup-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 3px;
+  border-radius: 999px;
+}
+
+#oxNavWrap .more-popup-tab {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.72) !important;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.34rem 0.78rem;
+  border-radius: 999px;
+  cursor: pointer !important;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+#oxNavWrap .more-popup-tab:hover {
+  color: #ffffff !important;
+}
+
+#oxNavWrap .more-popup-tab.is-active {
+  background: #0b7a57 !important;
+  color: #ffffff !important;
+}
+
+#oxNavWrap .more-popup-panel {
+  display: none;
+}
+
+#oxNavWrap .more-popup-panel.is-active {
+  display: block;
 }
 
 #oxNavWrap .more-popup-group-label {
@@ -475,32 +545,23 @@ html.em-modal-open .ox-nav-wrap {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(52, 211, 153, 0.9);
-  padding: 0.55rem 0.25rem 0.2rem;
+  color: #34d399 !important;
+  padding: 0.55rem 0.2rem 0.18rem;
   margin-top: 0.35rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 #oxNavWrap .more-popup-group-label:first-child {
   margin-top: 0;
-  padding-top: 0.1rem;
+  padding-top: 0.05rem;
   border-top: none;
-}
-
-#oxNavWrap .more-popup-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 0.8rem;
-  padding-bottom: 0.65rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
 }
 
 #oxNavWrap .more-popup-badge {
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.06em;
-  color: #34d399;
+  color: #34d399 !important;
   background: rgba(16, 185, 129, 0.14);
   border: 1px solid rgba(16, 185, 129, 0.28);
   padding: 0.25rem 0.65rem;
@@ -509,14 +570,29 @@ html.em-modal-open .ox-nav-wrap {
 
 #oxNavWrap .more-popup-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.52rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
 }
 
-@media (max-width: 1020px) {
+@media (max-width: 1120px) {
+  #oxNavWrap .more-popup-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
   #oxNavWrap .more-popup-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+#oxNavWrap .more-popup-bottom-bar {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 #oxNavWrap .more-popup-card {
@@ -587,6 +663,10 @@ html.em-modal-open .ox-nav-wrap {
   grid-column: span 2;
   background: linear-gradient(135deg, rgba(11, 122, 87, 0.34) 0%, rgba(16, 185, 129, 0.2) 100%);
   border: 1px solid rgba(52, 211, 153, 0.42);
+}
+
+#oxNavWrap .more-popup-bottom-bar .more-popup-card.is-ai-card {
+  grid-column: auto !important;
 }
 
 @media (max-width: 1020px) {

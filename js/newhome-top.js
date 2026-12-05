@@ -343,9 +343,30 @@
       });
     });
 
-    // Dedicated Ask AI wiring across nav, mobile drawer & homepage FAQ + Escape key
+    // Dedicated More Popup category tabs + isolated smooth wheel scrolling (bypasses Lenis)
     var moreWrap = document.querySelector("#oxNavWrap .nav-more-wrapper");
     var moreTrigger = document.getElementById("oxMoreTrigger");
+    var morePopup = document.getElementById("oxMorePopup");
+    if (morePopup) {
+      morePopup.setAttribute("data-lenis-prevent", "true");
+      morePopup.addEventListener("wheel", function (e) {
+        if (morePopup.scrollHeight > morePopup.clientHeight) {
+          e.stopPropagation();
+        }
+      }, { passive: true });
+      var tabs = morePopup.querySelectorAll(".more-popup-tab");
+      var panels = morePopup.querySelectorAll(".more-popup-panel");
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var target = tab.dataset.moreTab;
+          tabs.forEach(function (t) { t.classList.toggle("is-active", t === tab); });
+          panels.forEach(function (p) { p.classList.toggle("is-active", p.dataset.morePanel === target); });
+          morePopup.scrollTop = 0;
+        });
+      });
+    }
     document.querySelectorAll("[data-action='open-ai']").forEach(function (aiBtn) {
       aiBtn.addEventListener("click", function (e) {
         e.preventDefault();
