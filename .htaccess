@@ -10,34 +10,78 @@
   RewriteRule ^home/?$ / [R=301,L,NC]
   RewriteRule ^index\.php/?$ / [R=301,L,NC]
 
-  # 0a2. Serve real SEO/GEO PHP landing pages directly when the file exists on disk
+  # 0a-SEO. Exact Permanent 301 Redirections (Audit Sheet — runs BEFORE -f file checks to guarantee zero chain hops)
+  # --- Old Portfolio / Service / Core PHP Slug Changes ---
+  RewriteRule ^branding-name-creation\.php/?$ /brand-naming-agency-india.php [R=301,L,NC]
+  RewriteRule ^brandingagencyindia\.php/?$ /branding-agency-india.php [R=301,L,NC]
+  RewriteRule ^logo-design-services-india\.php/?$ /logo-design-agency-india.php [R=301,L,NC]
+  RewriteRule ^packaging-design-services-india\.php/?$ /packaging-design-company-ahmedabad.php [R=301,L,NC]
+  RewriteRule ^graphic-design-services-india\.php/?$ /graphic-design-company-india.php [R=301,L,NC]
+  RewriteRule ^graphic-design-company-in-india/?$ /graphic-design-company-in-india.php [R=301,L,NC]
+
+  # --- Portfolio Old Slugs -> Recommended Hyphenated Portfolio Slugs ---
+  RewriteRule ^logodesignportfolio\.php/?$ /logo-design-portfolio.php [R=301,L,NC]
+  RewriteRule ^outdoorcampaignportfolio\.php/?$ /outdoor-campaign-portfolio.php [R=301,L,NC]
+  RewriteRule ^brochuredesignportfolio\.php/?$ /brochure-design-portfolio.php [R=301,L,NC]
+  RewriteRule ^packagingdesignportfolio\.php/?$ /packaging-design-portfolio.php [R=301,L,NC]
+  RewriteRule ^websitedesignportfolio\.php/?$ /website-design-portfolio.php [R=301,L,NC]
+  RewriteRule ^socialmediaportfolio\.php/?$ /social-media-portfolio.php [R=301,L,NC]
+
+  # --- Service Old Slugs -> Recommended Slugs ---
+  RewriteRule ^corporate-office-branding-india/?$ /corporate-office-branding-india.php [R=301,L,NC]
+  RewriteRule ^exhibitionstalldesignindia\.php/?$ /exhibition-stall-design-india.php [R=301,L,NC]
+  RewriteRule ^socialmedia-design\.php/?$ /social-media-design.php [R=301,L,NC]
+  RewriteRule ^printmediaadvertisementindia\.php/?$ /print-media-advertisement-india.php [R=301,L,NC]
+  RewriteRule ^webdesignservicesindia\.php/?$ /webdesign-services-india.php [R=301,L,NC]
+
+  # --- Migrated Core Pages & Service Pillars -> Canonical Root .php Slugs ---
+  RewriteRule ^aboutus\.php/?$ /about-us.php [R=301,L,NC]
+  RewriteRule ^pages/about(/index\.html)?/?$ /about-us.php [R=301,L,NC]
+  RewriteRule ^(about|about-us)/?$ /about-us.php [R=301,L,NC]
+
+  RewriteRule ^contactus\.php/?$ /contact-us.php [R=301,L,NC]
+  RewriteRule ^pages/contact(/index\.html)?/?$ /contact-us.php [R=301,L,NC]
+  RewriteRule ^(contact|contact-us)/?$ /contact-us.php [R=301,L,NC]
+
+  RewriteRule ^privacy\.php/?$ /privacy-policy.php [R=301,L,NC]
+  RewriteRule ^pages/privacy(/index\.html)?/?$ /privacy-policy.php [R=301,L,NC]
+  RewriteRule ^utilities/licenses\.html/?$ /privacy-policy.php [R=301,L,NC]
+  RewriteRule ^(privacy|privacy-policy|licenses)/?$ /privacy-policy.php [R=301,L,NC]
+
+  RewriteRule ^terms\.php/?$ /terms-conditions.php [R=301,L,NC]
+  RewriteRule ^pages/terms(/index\.html)?/?$ /terms-conditions.php [R=301,L,NC]
+  RewriteRule ^(terms|terms-conditions|terms-of-service)/?$ /terms-conditions.php [R=301,L,NC]
+
+  RewriteRule ^pages/services/brand-strategy(/index\.html)?/?$ /brand-strategy-consulting-agency.php [R=301,L,NC]
+  RewriteRule ^pages/services/marketing-communication(/index\.html)?/?$ /print-media-advertisement-india.php [R=301,L,NC]
+  RewriteRule ^pages/services/web-development(/index\.html)?/?$ /webdesign-services-india.php [R=301,L,NC]
+
+  # 0a2. Serve real SEO/GEO PHP pages directly when the file exists on disk
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule \.php$ - [L]
 
-  # Guard all 10 live SEO/GEO PHP pages from ever hitting legacy 301 rules
-  RewriteRule ^(branding-agency-ahmedabad|branding-name-creation|brandingagencyindia|logo-design-services-india|packaging-design-services-india|brochure-design-company-india|graphic-design-company-india|graphic-design-services-india|career|sitemap)\.php/?$ - [L,NC]
+  # Guard all 32 live root PHP pages from hitting legacy wildcards below
+  RewriteRule ^(about-us|contact-us|privacy-policy|terms-conditions|brand-strategy-consulting-agency|print-media-advertisement-india|webdesign-services-india|branding-agency-ahmedabad|branding-agency-india|brand-naming-agency-india|logo-design-agency-india|packaging-design-company-ahmedabad|brochure-design-company-india|graphic-design-company-india|graphic-design-company-in-india|advertising-design-portfolio|branding-portfolio|logo-design-portfolio|outdoor-campaign-portfolio|brochure-design-portfolio|packaging-design-portfolio|website-design-portfolio|social-media-portfolio|projects|animated-motion-graphics-video-agency|designing|digital-marketing|corporate-office-branding-india|exhibition-stall-design-india|social-media-design|career|sitemap)\.php/?$ - [L,NC]
 
-  # 0b. Legacy PHP Website 301 Redirects (SEO Equity Preservation — never touches existing .php files)
+  # 0b. Legacy Missing PHP Fallbacks (SEO Equity Preservation — only triggers when no .php file exists)
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^sitemap\.php/?$ /sitemap.xml [R=301,L,NC]
+  RewriteRule ^(careers|about|team|company|who-we-are)\.php/?$ /about-us.php [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^(career|careers|about|about-us|team|company|who-we-are)\.php/?$ /pages/about/ [R=301,L,NC]
+  RewriteRule ^(contact|contact-us|inquiry|enquiry|quote)\.php/?$ /contact-us.php [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^(contact|contact-us|inquiry|enquiry|quote)\.php/?$ /pages/contact/ [R=301,L,NC]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^(work|works|portfolio|projects|case-studies|case-study|clients)\.php/?$ /pages/case-studies/ [R=301,L,NC]
+  RewriteRule ^(work|works|portfolio|case-studies|case-study|clients)\.php/?$ /pages/case-studies/ [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(blog|blogs)\.php/?$ /pages/blogs/ [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^(privacy|privacy-policy|terms|terms-and-conditions)\.php/?$ /pages/terms/ [R=301,L,NC]
+  RewriteRule ^(terms-and-conditions)\.php/?$ /terms-conditions.php [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^(brochure|graphic-design|packaging|logo|visual-identity|corporate-identity|catalogue|print-design|exhibition)[^/]*\.php/?$ /pages/services/visual-identity/ [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^(branding|brand|advertising|creative-agency|services)[^/]*\.php/?$ /pages/services/brand-strategy/ [R=301,L,NC]
+  RewriteRule ^(branding|brand|advertising|creative-agency|services)[^/]*\.php/?$ /brand-strategy-consulting-agency.php [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^(marketing|digital-marketing|social-media|campaign|seo|web-design|website)[^/]*\.php/?$ /pages/services/marketing-communication/ [R=301,L,NC]
+  RewriteRule ^(marketing|social-media|campaign|seo|web-design|website)[^/]*\.php/?$ /print-media-advertisement-india.php [R=301,L,NC]
 
-  # 1. Google SEO: /blog and /blog/ go to Home Page (or Blogs)
+  # 1. Google SEO: /blog and /blog/ go to Home Page
   RewriteRule ^blog/?$ https://buttercup.in/ [R=301,L,NC]
 
   # 2. Individual articles /blog/xyz -> /blogs/xyz ONLY if target file exists, else /pages/blogs/
@@ -46,7 +90,7 @@
   RewriteRule ^blog/(.+)$ /blogs/$1 [R=301,L,NC]
   RewriteRule ^blog/.+$ /pages/blogs/ [R=301,L,NC]
 
-  # 3. Blogs listing & missing blog slugs / WordPress archive slugs -> /pages/blogs/
+  # 3. Blogs listing & missing blog slugs -> /pages/blogs/
   RewriteRule ^blogs/?$ /pages/blogs/ [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
@@ -54,33 +98,34 @@
   RewriteRule ^blogs/.+$ /pages/blogs/ [R=301,L,NC]
   RewriteRule ^(insights|articles|journal|news|category|tag|author)(/.*)?$ /pages/blogs/ [R=301,L,NC]
 
-  # 4. Case Studies, Projects, Work & Portfolio variations (including removed/legacy slugs)
+  # 4. Case Studies, Projects, Work & Portfolio variations
   RewriteRule ^(casestudies|case-studies|case-study|casestudy|our-work|clients)(/.*)?$ /pages/case-studies/ [R=301,L,NC]
   RewriteRule ^(work|works|portfolio|project)/?$ /pages/work/ [R=301,L,NC]
   RewriteRule ^(work|works|portfolio|project)/.+$ /pages/case-studies/ [R=301,L,NC]
-  RewriteRule ^projects/?$ /pages/case-studies/ [R=301,L,NC]
+  RewriteRule ^projects/?$ /projects.php [R=301,L,NC]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}.html !-f
   RewriteRule ^projects/.+$ /pages/case-studies/ [R=301,L,NC]
 
   # 5. About, Studio, Team & Contact legacy variations
-  RewriteRule ^(about|about-us|who-we-are|studio|agency|team|careers|career)(/.*)?$ /pages/about/ [R=301,L,NC]
-  RewriteRule ^(contact|contact-us|get-in-touch|quote|get-a-quote|inquiry|enquiry)(/.*)?$ /pages/contact/ [R=301,L,NC]
+  RewriteRule ^(about|about-us|who-we-are|studio|agency|team)/?$ /about-us.php [R=301,L,NC]
+  RewriteRule ^(careers|career)/?$ /career.php [R=301,L,NC]
+  RewriteRule ^(contact|contact-us|get-in-touch|quote|get-a-quote|inquiry|enquiry)(/.*)?$ /contact-us.php [R=301,L,NC]
 
   # 6. Services legacy variations (mapped to exact pillar page)
   RewriteRule ^(services/)?(visual-identity|packaging|packaging-design|logo-design|logo|graphic-design|brochure|brochure-design|catalogue|brand-identity|identity)(/.*)?$ /pages/services/visual-identity/ [R=301,L,NC]
-  RewriteRule ^(services/)?(marketing-communication|marketing|advertising|digital-marketing|social-media|campaigns|paid-campaigns|brand-shoots|photography|copywriting)(/.*)?$ /pages/services/marketing-communication/ [R=301,L,NC]
-  RewriteRule ^(services|service|our-services|brand-strategy|branding|rebranding|naming|positioning|brand-architecture)(/.*)?$ /pages/services/brand-strategy/ [R=301,L,NC]
+  RewriteRule ^(services/)?(marketing-communication|marketing|advertising|social-media|campaigns|paid-campaigns|brand-shoots|photography|copywriting)(/.*)?$ /print-media-advertisement-india.php [R=301,L,NC]
+  RewriteRule ^(services|service|our-services|brand-strategy|branding|rebranding|naming|positioning|brand-architecture)(/.*)?$ /brand-strategy-consulting-agency.php [R=301,L,NC]
 
   # 7. Industries legacy variations
   RewriteRule ^(industries/)?(product-base|products|fmcg|food-and-beverages)(/.*)?$ /pages/industries/product-base/ [R=301,L,NC]
   RewriteRule ^(industries|industry|sectors|service-base)(/.*)?$ /pages/industries/service-base/ [R=301,L,NC]
 
   # 8. Redirect removed pricing routes to Contact / Custom Quote + Legal pages
-  RewriteRule ^(pages/)?pricing(/.*)?$ /pages/contact/ [R=301,L,NC]
-  RewriteRule ^(terms|terms-and-conditions|terms-of-service)(/.*)?$ /pages/terms/ [R=301,L,NC]
-  RewriteRule ^(privacy|privacy-policy|licenses)(/.*)?$ /utilities/licenses.html [R=301,L,NC]
+  RewriteRule ^(pages/)?pricing(/.*)?$ /contact-us.php [R=301,L,NC]
+  RewriteRule ^(terms|terms-and-conditions|terms-of-service)(/.*)?$ /terms-conditions.php [R=301,L,NC]
+  RewriteRule ^(privacy|privacy-policy|licenses)(/.*)?$ /privacy-policy.php [R=301,L,NC]
 
   # 9. Agent Content Negotiation: Serve Markdown when Accept header requests text/markdown
   RewriteCond %{HTTP:Accept} text/markdown [NC]

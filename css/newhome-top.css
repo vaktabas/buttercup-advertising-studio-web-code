@@ -462,11 +462,29 @@ html.em-modal-open .ox-nav-wrap {
 #oxNavWrap .industry-dropdown-popup.more-popup {
   left: auto !important;
   right: -76px !important;
-  width: 900px !important;
-  max-width: 92vw !important;
+  width: 960px !important;
+  max-width: 94vw !important;
   max-height: 82vh !important;
   overflow-y: auto !important;
-  padding: 1.2rem 1.35rem !important;
+  padding: 1.15rem 1.35rem !important;
+}
+
+#oxNavWrap .more-popup-group-label {
+  grid-column: 1 / -1;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(52, 211, 153, 0.9);
+  padding: 0.55rem 0.25rem 0.2rem;
+  margin-top: 0.35rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#oxNavWrap .more-popup-group-label:first-child {
+  margin-top: 0;
+  padding-top: 0.1rem;
+  border-top: none;
 }
 
 #oxNavWrap .more-popup-top {

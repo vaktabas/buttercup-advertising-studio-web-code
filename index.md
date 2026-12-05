@@ -10,7 +10,7 @@ We walk the whole journey with a brand — often from the first word of its name
 
 ## Core Capabilities & Services
 
-### 1. [Brand Strategy](https://buttercup.in/pages/services/brand-strategy/)
+### 1. [Brand Strategy](https://buttercup.in/brand-strategy-consulting-agency.php)
 - Competitor & market audit
 - Brand architecture & core pillars
 - Audience persona & tone of voice
@@ -22,7 +22,7 @@ We walk the whole journey with a brand — often from the first word of its name
 - Comprehensive brand guideline book
 - Packaging, stationery & design collateral
 
-### 3. [Brand Communication](https://buttercup.in/pages/services/marketing-communication/)
+### 3. [Brand Communication](https://buttercup.in/print-media-advertisement-india.php)
 - Multi-channel campaign concepts
 - Creative copywriting & narrative direction
 - Interactive web direction & digital assets
@@ -32,11 +32,11 @@ We walk the whole journey with a brand — often from the first word of its name
 - [Explore Selected Work / Case Studies](https://buttercup.in/pages/case-studies/)
 - [Product Base Industries](https://buttercup.in/pages/industries/product-base/)
 - [Service Base Industries](https://buttercup.in/pages/industries/service-base/)
-- [About Studio](https://buttercup.in/pages/about/)
+- [About Studio](https://buttercup.in/about-us.php)
 - [Blogs & Creative Journals](https://buttercup.in/pages/blogs/)
-- [Contact & Quotations](https://buttercup.in/pages/contact/)
-- [Terms of Service](https://buttercup.in/pages/terms/)
-- [Privacy Policy](https://buttercup.in/utilities/licenses.html)
+- [Contact & Quotations](https://buttercup.in/contact-us.php)
+- [Terms of Service](https://buttercup.in/terms-conditions.php)
+- [Privacy Policy](https://buttercup.in/privacy-policy.php)
 
 ## Contact & Studio Info
 - **Location**: Ahmedabad, Gujarat — India

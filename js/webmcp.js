@@ -50,10 +50,10 @@
               email: "info@buttercup.in",
               phone: "+91 99250 34404",
               services: [
-                { name: "Brand Strategy", scope: "Custom Sprint (2-4 weeks)", url: "https://buttercup.in/pages/services/brand-strategy/" },
+                { name: "Brand Strategy", scope: "Custom Sprint (2-4 weeks)", url: "https://buttercup.in/brand-strategy-consulting-agency.php" },
                 { name: "Visual Identity", scope: "Custom Brand System", url: "https://buttercup.in/pages/services/visual-identity/" },
-                { name: "Brand Communication", scope: "Omnichannel Campaigns", url: "https://buttercup.in/pages/services/marketing-communication/" },
-                { name: "Website Development", scope: "Custom Digital & UI/UX", url: "https://buttercup.in/pages/services/web-development/" }
+                { name: "Brand Communication", scope: "Omnichannel Campaigns", url: "https://buttercup.in/print-media-advertisement-india.php" },
+                { name: "Website Development", scope: "Custom Digital & UI/UX", url: "https://buttercup.in/webdesign-services-india.php" }
               ]
             };
           }

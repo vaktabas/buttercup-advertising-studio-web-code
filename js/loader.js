@@ -193,6 +193,7 @@
     // B. ABOUT US
     if (
       fullHref.includes('/about') ||
+      fullHref.includes('about-us.php') ||
       fullHref.includes('about/index.html') ||
       fullHref.includes('about.html')
     ) {
@@ -205,7 +206,10 @@
       fullHref.includes('brand-strategy') ||
       fullHref.includes('visual-identity') ||
       fullHref.includes('marketing-communication') ||
+      fullHref.includes('print-media-advertisement') ||
+      fullHref.includes('webdesign-services') ||
       fullHref.includes('web-development') ||
+      fullHref.includes('digital-marketing.php') ||
       fullHref.includes('services.html') ||
       fullHref.includes('#services')
     ) {
@@ -246,9 +250,9 @@
       }
 
       // Default destinations
-      if (category === 'services') return prefix + 'pages/services/brand-strategy/index.html';
+      if (category === 'services') return prefix + 'brand-strategy-consulting-agency.php';
       if (category === 'industry') return prefix + 'pages/industries/product-base/index.html';
-      if (category === 'about') return prefix + 'pages/about/index.html';
+      if (category === 'about') return prefix + 'about-us.php';
       if (category === 'blogs') return prefix + 'pages/blogs/index.html';
     }
 

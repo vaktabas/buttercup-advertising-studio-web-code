@@ -741,3 +741,163 @@ body.bcp-dark-hero .ox-nav-wrap:not(.bcp-nav-scrolled) .ox-burger span {
   }
   .bcp-edge-card, .bcp-edge-card--dark, .bcp-edge-card--emerald { grid-column: span 12; }
 }
+
+/* ============================================================================
+   PORTFOLIO & SHOWCASE GALLERY GRID + LEGAL PROSE
+   ============================================================================ */
+.bcp-port-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.bcp-port-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.2s ease;
+}
+
+.bcp-port-card[hidden] {
+  display: none !important;
+}
+
+.bcp-port-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 52px rgba(8, 11, 16, 0.08);
+  border-color: rgba(11, 122, 87, 0.32);
+}
+
+.bcp-port-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #eceae5;
+}
+
+.bcp-port-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bcp-port-card:hover .bcp-port-card__media img {
+  transform: scale(1.045);
+}
+
+.bcp-port-card__tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(8, 11, 16, 0.78);
+  backdrop-filter: blur(8px);
+  color: #34d399;
+  font-family: "Geist Mono", "DM Mono", monospace !important;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.bcp-port-card__body {
+  padding: 24px 26px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.bcp-port-card__sector {
+  font-family: "Geist Mono", "DM Mono", monospace !important;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0b7a57;
+  margin-bottom: 8px;
+}
+
+.bcp-port-card__title {
+  font-family: "Fraunces", Georgia, serif !important;
+  font-size: 24px !important;
+  font-weight: 400 !important;
+  color: #141414 !important;
+  line-height: 1.2 !important;
+  margin: 0 0 10px !important;
+}
+
+.bcp-port-card__desc {
+  font-size: 14.5px !important;
+  line-height: 1.62 !important;
+  color: #4b5563 !important;
+  margin: 0 0 18px !important;
+}
+
+.bcp-port-card__foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(20, 20, 20, 0.07);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #141414;
+}
+
+.bcp-port-card:hover .bcp-port-card__foot span:last-child {
+  color: #0b7a57;
+}
+
+/* Legal Prose Shell (Privacy & Terms) */
+.bcp-legal-wrap {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.bcp-legal-block {
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(20, 20, 20, 0.09);
+}
+
+.bcp-legal-block:first-child {
+  border-top: 1px solid rgba(20, 20, 20, 0.09);
+}
+
+.bcp-legal-block h2 {
+  font-family: "Fraunces", Georgia, serif !important;
+  font-size: 26px !important;
+  font-weight: 400 !important;
+  color: #141414 !important;
+  margin: 0 0 12px !important;
+}
+
+.bcp-legal-block p,
+.bcp-legal-block li {
+  font-size: 15.5px !important;
+  line-height: 1.75 !important;
+  color: #374151 !important;
+}
+
+.bcp-legal-block ul {
+  margin: 10px 0 0;
+  padding-left: 20px;
+}
+
+@media (max-width: 1080px) {
+  .bcp-port-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .bcp-port-grid {
+    grid-template-columns: 1fr;
+  }
+}

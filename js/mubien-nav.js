@@ -87,7 +87,7 @@
         </a>
 
         <!-- Card 2: Studio / About Us -->
-        <a href="${resolvePath('pages/about/index.html')}" class="mubien-card">
+        <a href="${resolvePath('about-us.php')}" class="mubien-card">
           <div class="mubien-card-top-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -113,7 +113,7 @@
         </div>
 
         <!-- Card 5: Services -->
-        <a href="${resolvePath('pages/services/brand-strategy/index.html')}" class="mubien-card">
+        <a href="${resolvePath('brand-strategy-consulting-agency.php')}" class="mubien-card">
           <div class="mubien-card-top-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
@@ -415,7 +415,7 @@
 
         setTimeout(() => {
           closeMenu();
-          window.location.href = resolvePath('pages/contact/index.html');
+          window.location.href = resolvePath('contact-us.php');
         }, 280);
       }
 
@@ -571,7 +571,7 @@
         if (viewportCenter >= top && viewportCenter <= bottom) {
           if (currentMode !== 'services') {
             currentMode = 'services';
-            setPillState('<span class="badge-text">SRV</span>', 'Original Brand Services', 'pages/services/brand-strategy/index.html');
+            setPillState('<span class="badge-text">SRV</span>', 'Original Brand Services', 'brand-strategy-consulting-agency.php');
           }
           return;
         }
@@ -598,7 +598,7 @@
         if (viewportCenter >= top) {
           if (currentMode !== 'contact') {
             currentMode = 'contact';
-            setPillState('<span class="badge-text">✎</span>', 'Request a Free Quote · Let’s Talk', 'pages/contact/index.html');
+            setPillState('<span class="badge-text">✎</span>', 'Request a Free Quote · Let’s Talk', 'contact-us.php');
           }
           return;
         }

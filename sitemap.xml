@@ -11,7 +11,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://buttercup.in/pages/services/brand-strategy/</loc>
+    <loc>https://buttercup.in/brand-strategy-consulting-agency.php</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -31,7 +31,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://buttercup.in/pages/services/marketing-communication/</loc>
+    <loc>https://buttercup.in/print-media-advertisement-india.php</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -41,7 +41,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://buttercup.in/pages/services/web-development/</loc>
+    <loc>https://buttercup.in/webdesign-services-india.php</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -57,25 +57,25 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://buttercup.in/branding-name-creation.php</loc>
+    <loc>https://buttercup.in/brand-naming-agency-india.php</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
   </url>
   <url>
-    <loc>https://buttercup.in/brandingagencyindia.php</loc>
+    <loc>https://buttercup.in/branding-agency-india.php</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://buttercup.in/logo-design-services-india.php</loc>
+    <loc>https://buttercup.in/logo-design-agency-india.php</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
   </url>
   <url>
-    <loc>https://buttercup.in/packaging-design-services-india.php</loc>
+    <loc>https://buttercup.in/packaging-design-company-ahmedabad.php</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -93,7 +93,7 @@
     <priority>0.92</priority>
   </url>
   <url>
-    <loc>https://buttercup.in/graphic-design-services-india.php</loc>
+    <loc>https://buttercup.in/graphic-design-company-in-india.php</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
@@ -131,7 +131,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://buttercup.in/pages/about/</loc>
+    <loc>https://buttercup.in/about-us.php</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -167,7 +167,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://buttercup.in/pages/contact/</loc>
+    <loc>https://buttercup.in/contact-us.php</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -179,7 +179,7 @@
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://buttercup.in/pages/terms/</loc>
+    <loc>https://buttercup.in/terms-conditions.php</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
@@ -511,5 +511,101 @@
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/advertising-design-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/branding-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/logo-design-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/outdoor-campaign-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/brochure-design-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/packaging-design-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/website-design-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/social-media-portfolio.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/projects.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/animated-motion-graphics-video-agency.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/designing.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/digital-marketing.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/corporate-office-branding-india.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/exhibition-stall-design-india.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/social-media-design.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://buttercup.in/privacy-policy.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.60</priority>
   </url>
 </urlset>

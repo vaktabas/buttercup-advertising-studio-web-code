@@ -2748,8 +2748,9 @@
       } else if (/call\s*(\+|studio|leadership|direct)/i.test(text)) {
         window.location.href = 'tel:+919925034404';
       } else if (/project brief|fill form|contact form/i.test(text)) {
-        const targetPath = window.location.pathname.includes('/pages/') ? '../contact/index.html' : 'pages/contact/index.html';
-        window.location.href = targetPath;
+        const p = window.location.pathname || '';
+        const prefix = (p.includes('/pages/services/') || p.includes('/pages/industries/')) ? '../../../' : ((p.includes('/pages/') || p.includes('/projects/') || p.includes('/blogs/')) ? '../../' : '');
+        window.location.href = prefix + 'contact-us.php';
       }
 
       if (aiInput) aiInput.value = '';

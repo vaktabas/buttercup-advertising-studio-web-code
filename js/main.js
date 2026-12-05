@@ -2061,9 +2061,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // =========================================================================
   function initCaseStudyComingSoon() {
     const pPath = window.location.pathname;
-    let contactUrl = "pages/contact/index.html";
+    let contactUrl = "contact-us.php";
     if (pPath.includes("/projects/") || pPath.includes("/blogs/") || pPath.includes("/utilities/")) {
-      contactUrl = "../pages/contact/index.html";
+      contactUrl = "../contact-us.php";
     } else if (pPath.includes("/pages/services/") || pPath.includes("/pages/industries/")) {
       contactUrl = "../../contact/index.html";
     } else if (pPath.includes("/pages/")) {
@@ -2339,7 +2339,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <img class="apple-dock-icon" src="images/dock/blogs.png" alt="Blogs" />
         <span class="apple-dock-label">Blogs</span>
       </a>
-      <a href="pages/about/index.html" class="apple-dock-item" aria-label="About">
+      <a href="about-us.php" class="apple-dock-item" aria-label="About">
         <img class="apple-dock-icon" src="images/dock/about.png" alt="About" />
         <span class="apple-dock-label">About</span>
       </a>
@@ -2356,7 +2356,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="industry-popup-header">
                   <span class="industry-popup-tag">EXPLORE SERVICES</span>
                 </div>
-                <a href="pages/services/brand-strategy/index.html" class="industry-cat-card" data-category="brand-strategy">
+                <a href="brand-strategy-consulting-agency.php" class="industry-cat-card" data-category="brand-strategy">
                   <div class="industry-cat-icon">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                       <circle cx="12" cy="12" r="10"></circle>
@@ -2395,7 +2395,7 @@ document.addEventListener("DOMContentLoaded", () => {
                   </div>
                 </a>
                 <div class="industry-popup-divider"></div>
-                <a href="pages/services/marketing-communication/index.html" class="industry-cat-card" data-category="marketing-comm">
+                <a href="print-media-advertisement-india.php" class="industry-cat-card" data-category="marketing-comm">
                   <div class="industry-cat-icon">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                       <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
@@ -2437,17 +2437,17 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
               <div class="subpopup-divider"></div>
               <ul class="subpopup-list">
-                <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#brand-architecture" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Architecture</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#positioning" class="subpopup-link"><span class="subpopup-dot"></span><span>Positioning</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#personality-voice" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Personality &amp; Voice</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#naming" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Naming</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#brand-story" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Story</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#slogan-taglines" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Slogan &amp; Taglines</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/brand-strategy/index.html#repositioning-rebranding" class="subpopup-link"><span class="subpopup-dot"></span><span>Repositioning &amp; Rebranding</span></a></li>
+                <li class="subpopup-item"><a href="brand-strategy-consulting-agency.php#brand-architecture" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Architecture</span></a></li>
+                <li class="subpopup-item"><a href="brand-strategy-consulting-agency.php#positioning" class="subpopup-link"><span class="subpopup-dot"></span><span>Positioning</span></a></li>
+                <li class="subpopup-item"><a href="brand-strategy-consulting-agency.php#personality-voice" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Personality &amp; Voice</span></a></li>
+                <li class="subpopup-item"><a href="brand-strategy-consulting-agency.php#naming" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Naming</span></a></li>
+                <li class="subpopup-item"><a href="brand-strategy-consulting-agency.php#brand-story" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Story</span></a></li>
+                <li class="subpopup-item"><a href="brand-strategy-consulting-agency.php#slogan-taglines" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Slogan &amp; Taglines</span></a></li>
+                <li class="subpopup-item"><a href="brand-strategy-consulting-agency.php#repositioning-rebranding" class="subpopup-link"><span class="subpopup-dot"></span><span>Repositioning &amp; Rebranding</span></a></li>
               </ul>
               <div class="subpopup-footer">
                 <span>7 Strategic Capabilities</span>
-                <a href="pages/services/brand-strategy/index.html" class="subpopup-cta">Explore Page →</a>
+                <a href="brand-strategy-consulting-agency.php" class="subpopup-cta">Explore Page →</a>
               </div>
             </div>
             <div class="subpopup-panel" id="subpopup-visual-identity" data-panel="visual-identity">
@@ -2477,16 +2477,16 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
               <div class="subpopup-divider"></div>
               <ul class="subpopup-list">
-                <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#content-strategy" class="subpopup-link"><span class="subpopup-dot"></span><span>Content Strategy</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#copy-design" class="subpopup-link"><span class="subpopup-dot"></span><span>Concept, Copy &amp; Design</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#print-outdoor" class="subpopup-link"><span class="subpopup-dot"></span><span>Print, Outdoor &amp; BTL Creatives</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#digital-social" class="subpopup-link"><span class="subpopup-dot"></span><span>Digital &amp; Social Media Creatives</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#paid-campaigns" class="subpopup-link"><span class="subpopup-dot"></span><span>Paid Campaigns</span></a></li>
-                <li class="subpopup-item"><a href="pages/services/marketing-communication/index.html#brand-shoots" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Photography &amp; Shoots</span></a></li>
+                <li class="subpopup-item"><a href="print-media-advertisement-india.php#content-strategy" class="subpopup-link"><span class="subpopup-dot"></span><span>Content Strategy</span></a></li>
+                <li class="subpopup-item"><a href="print-media-advertisement-india.php#copy-design" class="subpopup-link"><span class="subpopup-dot"></span><span>Concept, Copy &amp; Design</span></a></li>
+                <li class="subpopup-item"><a href="print-media-advertisement-india.php#print-outdoor" class="subpopup-link"><span class="subpopup-dot"></span><span>Print, Outdoor &amp; BTL Creatives</span></a></li>
+                <li class="subpopup-item"><a href="print-media-advertisement-india.php#digital-social" class="subpopup-link"><span class="subpopup-dot"></span><span>Digital &amp; Social Media Creatives</span></a></li>
+                <li class="subpopup-item"><a href="print-media-advertisement-india.php#paid-campaigns" class="subpopup-link"><span class="subpopup-dot"></span><span>Paid Campaigns</span></a></li>
+                <li class="subpopup-item"><a href="print-media-advertisement-india.php#brand-shoots" class="subpopup-link"><span class="subpopup-dot"></span><span>Brand Photography &amp; Shoots</span></a></li>
               </ul>
               <div class="subpopup-footer">
                 <span>6 Campaign Services</span>
-                <a href="pages/services/marketing-communication/index.html" class="subpopup-cta">Explore Page →</a>
+                <a href="print-media-advertisement-india.php" class="subpopup-cta">Explore Page →</a>
               </div>
             </div>
           </div>
@@ -2618,7 +2618,7 @@ document.addEventListener("DOMContentLoaded", () => {
       </a>
 
       <div class="apple-dock-divider" aria-hidden="true"></div>
-      <a href="pages/contact/index.html" class="apple-dock-item is-call" aria-label="Request a Free Quote">
+      <a href="contact-us.php" class="apple-dock-item is-call" aria-label="Request a Free Quote">
         <img class="apple-dock-icon" src="images/dock/call.png" alt="Request a Free Quote" />
         <span class="apple-dock-label">Request a Free Quote</span>
       </a>
