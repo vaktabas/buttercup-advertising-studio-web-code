@@ -1236,6 +1236,7 @@ document.addEventListener("DOMContentLoaded", () => {
     overlay.id = 'btrWaModalOverlay';
     overlay.className = 'btr-wa-modal-overlay';
     overlay.setAttribute('aria-hidden', 'true');
+    overlay.inert = true;
     overlay.innerHTML = `
       <div class="btr-wa-square-modal" role="dialog" aria-modal="true" aria-label="Chat on WhatsApp with Buttercup Studio">
         <button class="btr-wa-square-close" id="btrWaSquareClose" aria-label="Close dialog" title="Close">&times;</button>
@@ -1262,8 +1263,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         <form class="btr-wa-form" id="btrWaForm">
           <div class="btr-wa-inputs">
-            <input type="text" id="btrLeadName" class="btr-wa-input" placeholder="Your Name (e.g. Rahul)" autocomplete="name">
-            <input type="tel" id="btrLeadPhone" class="btr-wa-input" placeholder="WhatsApp / Phone Number" autocomplete="tel">
+            <input type="text" id="btrLeadName" class="btr-wa-input" placeholder="Your Name (e.g. Rahul)" aria-label="Your Name" autocomplete="name">
+            <input type="tel" id="btrLeadPhone" class="btr-wa-input" placeholder="WhatsApp / Phone Number" aria-label="WhatsApp or Phone Number" autocomplete="tel">
           </div>
 
           <button type="submit" class="btr-wa-square-btn" id="btrWaSquareCta">
@@ -1328,6 +1329,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (isFooterInView()) return;
       overlay.classList.add('is-active');
       overlay.setAttribute('aria-hidden', 'false');
+      overlay.inert = false;
 
       if (autoHideTimer) clearTimeout(autoHideTimer);
       // Auto-hide after 9 seconds if user doesn't hover or interact
@@ -1341,6 +1343,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function hideModal() {
       overlay.classList.remove('is-active');
       overlay.setAttribute('aria-hidden', 'true');
+      overlay.inert = true;
       if (autoHideTimer) clearTimeout(autoHideTimer);
       markShownInSession();
     }
@@ -1527,6 +1530,7 @@ document.addEventListener("DOMContentLoaded", () => {
       modalOverlay.id = 'btrHomeLoginOverlay';
       modalOverlay.className = 'btr-login-modal-overlay';
       modalOverlay.setAttribute('aria-hidden', 'true');
+      modalOverlay.inert = true;
       modalOverlay.innerHTML = `
         <div class="btr-login-modal" role="dialog" aria-modal="true" aria-label="Studio Master Portal Login">
           <button class="btr-login-close" id="btrHomeLoginClose" aria-label="Close dialog">&times;</button>
@@ -1548,7 +1552,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
           <form class="btr-login-form" id="btrHomeLoginForm" onsubmit="return false;">
             <div class="btr-login-input-wrap">
-              <input type="password" id="btrHomeLoginPassword" class="btr-login-input" placeholder="Enter Master Password" autocomplete="current-password">
+              <input type="password" id="btrHomeLoginPassword" class="btr-login-input" placeholder="Enter Master Password" aria-label="Master Password" autocomplete="current-password">
               <button type="button" class="btr-login-toggle-pw" id="btrHomeLoginTogglePw" aria-label="Toggle password visibility">👁️</button>
             </div>
             <div class="btr-login-error" id="btrHomeLoginError">⚠️ Incorrect password. Access denied.</div>
@@ -1580,6 +1584,7 @@ document.addEventListener("DOMContentLoaded", () => {
       // Always require entering password on login
       modalOverlay.classList.add('is-active');
       modalOverlay.setAttribute('aria-hidden', 'false');
+      modalOverlay.inert = false;
       if (errorMsg) errorMsg.style.display = 'none';
       if (pwInput) {
         pwInput.value = '';
@@ -1590,6 +1595,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function closeModal() {
       modalOverlay.classList.remove('is-active');
       modalOverlay.setAttribute('aria-hidden', 'true');
+      modalOverlay.inert = true;
     }
 
     // Direct and delegated listener for Home Login button (in footer or elsewhere)
@@ -2110,6 +2116,7 @@ document.addEventListener("DOMContentLoaded", () => {
       modal.setAttribute("role", "dialog");
       modal.setAttribute("aria-modal", "true");
       modal.setAttribute("aria-hidden", "true");
+      modal.inert = true;
       modal.innerHTML = `
         <div class="cs-modal-container">
           <div class="cs-modal-card">
@@ -2183,6 +2190,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       modal.classList.add("is-open");
       modal.setAttribute("aria-hidden", "false");
+      modal.inert = false;
       document.body.classList.add("cs-modal-active");
       document.body.style.overflow = "hidden";
       if (window.lenis) window.lenis.stop();
@@ -2191,6 +2199,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function closeModal() {
       modal.classList.remove("is-open");
       modal.setAttribute("aria-hidden", "true");
+      modal.inert = true;
       document.body.classList.remove("cs-modal-active");
       document.body.style.overflow = "";
       if (window.lenis) window.lenis.start();

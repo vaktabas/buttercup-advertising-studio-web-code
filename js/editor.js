@@ -339,6 +339,8 @@
       const authModal = document.createElement("div");
       authModal.id = "btrPasswordModal";
       authModal.className = "btr-modal-backdrop";
+      authModal.setAttribute("aria-hidden", "true");
+      authModal.inert = true;
       authModal.innerHTML = `
         <div class="btr-auth-card">
           <button class="btr-modal-close-x" id="btrAuthCloseBtn" aria-label="Close">
@@ -350,10 +352,10 @@
               <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
             </svg>
           </div>
-          <h3 class="btr-auth-title">Visual Editor Access</h3>
+          <h2 class="btr-auth-title">Visual Editor Access</h2>
           <p class="btr-auth-desc">Enter administrator password to edit texts, fonts, images, and case study locks.</p>
           <div class="btr-auth-input-wrap">
-            <input type="password" id="btrPasswordInput" class="btr-auth-input" placeholder="Enter password" autocomplete="current-password" />
+            <input type="password" id="btrPasswordInput" class="btr-auth-input" placeholder="Enter password" aria-label="Editor administrator password" autocomplete="current-password" />
             <button type="button" class="btr-auth-toggle-pwd" id="btrTogglePwdBtn" aria-label="Toggle password visibility">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
             </button>
@@ -420,7 +422,7 @@
         <button type="button" class="btr-fmt-btn" id="btrFmtBold" title="Bold"><b>B</b></button>
         <button type="button" class="btr-fmt-btn" id="btrFmtItalic" title="Italic"><i>I</i></button>
         <button type="button" class="btr-fmt-btn" id="btrFmtUnderline" title="Underline"><u>U</u></button>
-        <select class="btr-fmt-select" id="btrFmtFontFamily" title="Font Family">
+        <select class="btr-fmt-select" id="btrFmtFontFamily" title="Font Family" aria-label="Font Family">
           <option value="">Default Font</option>
           <option value="'Syne', sans-serif">Syne (Display)</option>
           <option value="'Space Grotesk', sans-serif">Space Grotesk</option>
@@ -429,7 +431,7 @@
           <option value="'Courier New', monospace">Monospace</option>
           <option value="-apple-system, sans-serif">Apple System</option>
         </select>
-        <select class="btr-fmt-select" id="btrFmtWeight" title="Font Weight">
+        <select class="btr-fmt-select" id="btrFmtWeight" title="Font Weight" aria-label="Font Weight">
           <option value="">Weight</option>
           <option value="300">Light (300)</option>
           <option value="400">Regular (400)</option>
@@ -438,7 +440,7 @@
           <option value="700">Bold (700)</option>
           <option value="800">Extra Bold (800)</option>
         </select>
-        <select class="btr-fmt-select" id="btrFmtCase" title="Text Case">
+        <select class="btr-fmt-select" id="btrFmtCase" title="Text Case" aria-label="Text Case">
           <option value="">Case</option>
           <option value="uppercase">UPPERCASE</option>
           <option value="capitalize">Capitalize</option>
@@ -447,7 +449,7 @@
         </select>
         <button type="button" class="btr-fmt-btn" id="btrFmtSizeMinus" title="Smaller font">A-</button>
         <button type="button" class="btr-fmt-btn" id="btrFmtSizePlus" title="Larger font">A+</button>
-        <input type="color" class="btr-fmt-color" id="btrFmtColor" value="#ffffff" title="Text Color" />
+        <input type="color" class="btr-fmt-color" id="btrFmtColor" value="#ffffff" title="Text Color" aria-label="Text Color" />
       `;
       document.body.appendChild(fmtBar);
     }
@@ -457,19 +459,21 @@
       const imgModal = document.createElement("div");
       imgModal.id = "btrImageModal";
       imgModal.className = "btr-modal-backdrop";
+      imgModal.setAttribute("aria-hidden", "true");
+      imgModal.inert = true;
       imgModal.innerHTML = `
         <div class="btr-auth-card" style="max-width: 480px;">
           <button class="btr-modal-close-x" id="btrImgCloseBtn" aria-label="Close">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
           </button>
-          <h3 class="btr-auth-title">Replace Image</h3>
+          <h2 class="btr-auth-title">Replace Image</h2>
           <p class="btr-auth-desc">Upload a new photo from your device or paste a web image URL.</p>
           <div style="margin-bottom: 16px; text-align: left;">
-            <label style="display:block; font-size:12px; color:rgba(255,255,255,0.7); margin-bottom:6px;">Upload from Computer:</label>
+            <label for="btrImgFileInput" style="display:block; font-size:12px; color:rgba(255,255,255,0.7); margin-bottom:6px;">Upload from Computer:</label>
             <input type="file" id="btrImgFileInput" accept="image/*" class="btr-auth-input" style="padding: 8px 12px;" />
           </div>
           <div style="margin-bottom: 16px; text-align: left;">
-            <label style="display:block; font-size:12px; color:rgba(255,255,255,0.7); margin-bottom:6px;">Or Paste Image URL:</label>
+            <label for="btrImgUrlInput" style="display:block; font-size:12px; color:rgba(255,255,255,0.7); margin-bottom:6px;">Or Paste Image URL:</label>
             <input type="text" id="btrImgUrlInput" class="btr-auth-input" placeholder="https://example.com/image.jpg" />
           </div>
           <div id="btrImgPreviewWrap" style="max-height: 180px; overflow:hidden; border-radius:10px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.15); display:none; background:#000;">
@@ -489,6 +493,8 @@
       const csModal = document.createElement("div");
       csModal.id = "btrCaseStudiesModal";
       csModal.className = "btr-modal-backdrop";
+      csModal.setAttribute("aria-hidden", "true");
+      csModal.inert = true;
       csModal.innerHTML = `
         <div class="btr-auth-card" style="max-width: 520px;">
           <button class="btr-modal-close-x" id="btrCsCloseBtn" aria-label="Close">
@@ -650,6 +656,8 @@
 
     function openAuthModal() {
       modal.classList.add("is-active");
+      modal.setAttribute("aria-hidden", "false");
+      modal.inert = false;
       if (errorEl) errorEl.classList.remove("is-visible");
       if (input) {
         input.value = "";
@@ -659,6 +667,8 @@
 
     function closeAuthModal() {
       modal.classList.remove("is-active");
+      modal.setAttribute("aria-hidden", "true");
+      modal.inert = true;
     }
 
     function verifyPassword() {
@@ -1160,6 +1170,8 @@
     if (previewWrap) previewWrap.style.display = "block";
 
     modal.classList.add("is-active");
+    modal.setAttribute("aria-hidden", "false");
+    modal.inert = false;
   }
 
   function initImageModalEvents() {
@@ -1173,7 +1185,11 @@
     const previewImg = document.getElementById("btrImgPreview");
 
     function closeModal() {
-      if (modal) modal.classList.remove("is-active");
+      if (modal) {
+        modal.classList.remove("is-active");
+        modal.setAttribute("aria-hidden", "true");
+        modal.inert = true;
+      }
     }
 
     if (closeBtn) closeBtn.addEventListener("click", closeModal);
@@ -1321,6 +1337,8 @@
     });
 
     modal.classList.add("is-active");
+    modal.setAttribute("aria-hidden", "false");
+    modal.inert = false;
   }
 
   function initCaseStudiesModalEvents() {
@@ -1329,7 +1347,11 @@
     const doneBtn = document.getElementById("btrCsDoneBtn");
 
     function closeModal() {
-      if (modal) modal.classList.remove("is-active");
+      if (modal) {
+        modal.classList.remove("is-active");
+        modal.setAttribute("aria-hidden", "true");
+        modal.inert = true;
+      }
     }
 
     if (closeBtn) closeBtn.addEventListener("click", closeModal);

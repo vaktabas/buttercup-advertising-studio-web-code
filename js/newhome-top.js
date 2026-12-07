@@ -92,7 +92,7 @@
     if (tintEl) gsap.set(tintEl, { autoAlpha: 1 });
 
     var fontsReady = (document.fonts && document.fonts.ready)
-      ? Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 350); })])
+      ? Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 60); })])
       : Promise.resolve();
 
     fontsReady.then(function () {
@@ -166,56 +166,56 @@
 
       var alphaEase = window.CustomEase ? "beaucoup.alpha" : "power2.out";
 
-      var tl = gsap.timeline({ delay: 0.2 });
+      var tl = gsap.timeline({ delay: 0 });
 
       if (fadeEl) {
-        tl.to(fadeEl, { autoAlpha: 0, duration: 0.4, ease: alphaEase });
+        tl.to(fadeEl, { autoAlpha: 0, duration: 0.14, ease: alphaEase });
       }
 
       var rotTl = gsap.timeline();
       titles.forEach(function (t, i) {
         rotTl
-          .to(t.splitted.chars, { autoAlpha: 1, duration: 0.4, ease: alphaEase, stagger: 0.03125 }, i * 0.2)
-          .to(t.splitted.chars, { duration: 0.8, ease: "expo.out", rotateX: 0, stagger: 0.03125 }, "<");
+          .to(t.splitted.chars, { autoAlpha: 1, duration: 0.2, ease: alphaEase, stagger: 0.012 }, i * 0.07)
+          .to(t.splitted.chars, { duration: 0.36, ease: "expo.out", rotateX: 0, stagger: 0.012 }, "<");
       });
       tl.add(rotTl, "<");
 
       var mediaTl = gsap.timeline();
       var mEls = medias.map(function (m) { return m.el; });
       var count = mEls.length;
-      var cycles = Math.ceil(6 / count);
-      var step = 2 / (cycles * count);
+      var cycles = 1;
+      var step = 0.07;
       for (var c = 0; c < cycles; c++) {
         mediaTl.set(mEls, { autoAlpha: 0 }, c * count * step);
         medias.forEach(function (item, idx) {
           var at = (c * count + idx) * step;
           mediaTl.set(item.el, { autoAlpha: 1 }, at);
           if (c === cycles - 1 && idx === count - 1 && tintEl) {
-            mediaTl.to(tintEl, { autoAlpha: 0, duration: 0.35, ease: alphaEase }, at);
+            mediaTl.to(tintEl, { autoAlpha: 0, duration: 0.16, ease: alphaEase }, at);
           }
         });
       }
-      tl.add(mediaTl, "-=50%");
+      tl.add(mediaTl, "-=45%");
 
-      tl.to(mediasWrapperEl, { duration: 1.4, ease: "expo.inOut", clipPath: openClip }, "<")
-        .to(mediasWrapperEl, { autoAlpha: 1, duration: 0.4, ease: alphaEase }, "<+=0.4")
-        .to(titles.map(function (t) { return t.el; }), { duration: 1.4, ease: "expo.inOut", x: 0, y: 0 }, "<-=0.4");
+      tl.to(mediasWrapperEl, { duration: 0.42, ease: "expo.inOut", clipPath: openClip }, "<")
+        .to(mediasWrapperEl, { autoAlpha: 1, duration: 0.18, ease: alphaEase }, "<+=0.14")
+        .to(titles.map(function (t) { return t.el; }), { duration: 0.42, ease: "expo.inOut", x: 0, y: 0 }, "<-=0.14");
 
       tl.to(mediasWrapperEl, {
         clipPath: "inset(8px 8px round 20px)",
-        duration: 1.4,
+        duration: 0.44,
         ease: "expo.inOut",
         x: 0,
         y: 0
-      }, "+=0.4");
+      }, "+=0.08");
 
       medias.forEach(function (item) {
         if (item.heroPreview) {
-          tl.to(item.heroPreview, { duration: 1.4, ease: "expo.inOut", scale: 1 }, "<");
+          tl.to(item.heroPreview, { duration: 0.44, ease: "expo.inOut", scale: 1 }, "<");
         }
       });
 
-      tl.to(el, { autoAlpha: 0, duration: 0.35, ease: alphaEase });
+      tl.to(el, { autoAlpha: 0, duration: 0.18, ease: alphaEase });
 
       tl.call(function () {
         gsap.set(el, { display: "none" });
@@ -231,18 +231,42 @@
      2. HERO VIDEO, CLOCK, EMAIL COPY, NAVBAR ADAPTATION & WHY CHOOSE US SWEEP
      ========================================================================= */
   function initNewHomeInteractions() {
-    // Hero green-light video
+    // Hero green-light video (load after interaction/idle so mobile 4G never blocks LCP/network-idle)
     var heroVideo = document.getElementById("oxHeroLightVideo");
+    var heroVideoBooted = false;
     function startHeroVideo() {
-      if (!heroVideo) return;
+      if (!heroVideo || heroVideoBooted) return;
+      heroVideoBooted = true;
+      if (!heroVideo.getAttribute("src") && heroVideo.dataset.src) {
+        heroVideo.src = heroVideo.dataset.src;
+      }
       heroVideo.muted = true;
       heroVideo.defaultMuted = true;
       heroVideo.playbackRate = 0.85;
       var p = heroVideo.play();
       if (p && p.catch) p.catch(function () {});
     }
-    startHeroVideo();
-    window.addEventListener("loaderComplete", startHeroVideo);
+    ["scroll", "pointerdown", "touchstart", "mousemove"].forEach(function (evt) {
+      window.addEventListener(evt, startHeroVideo, { once: true, passive: true });
+    });
+    if (window.innerWidth >= 900) {
+      window.addEventListener("loaderComplete", function () {
+        setTimeout(startHeroVideo, 1200);
+      });
+    }
+
+    // Lazy-load mega-dropdown preview videos only when hovered
+    document.querySelectorAll("#oxNavWrap .nav-dropdown-wrapper").forEach(function (wrap) {
+      wrap.addEventListener("mouseenter", function () {
+        wrap.querySelectorAll("video[data-src]").forEach(function (v) {
+          if (!v.getAttribute("src") && v.dataset.src) {
+            v.src = v.dataset.src;
+          }
+          v.muted = true;
+          v.play().catch(function () {});
+        });
+      }, { once: true });
+    });
 
     // Live GMT-7 clock
     var clockEl = document.getElementById("oxClock");
@@ -361,7 +385,11 @@
           e.preventDefault();
           e.stopPropagation();
           var target = tab.dataset.moreTab;
-          tabs.forEach(function (t) { t.classList.toggle("is-active", t === tab); });
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.classList.toggle("is-active", active);
+            t.setAttribute("aria-selected", active ? "true" : "false");
+          });
           panels.forEach(function (p) { p.classList.toggle("is-active", p.dataset.morePanel === target); });
           morePopup.scrollTop = 0;
         });

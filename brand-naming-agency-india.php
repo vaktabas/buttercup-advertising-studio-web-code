@@ -275,7 +275,7 @@
               </div>
               <div class="industry-popup-right">
                 <div class="industry-video-card">
-                  <video class="industry-video" src="rings.mp4" autoplay loop muted playsinline preload="none"></video>
+                  <video class="industry-video" data-src="rings.mp4" loop muted playsinline preload="none"></video>
                   <div class="industry-video-overlay">
                     <div class="video-live-badge"><span class="live-dot"></span> SHOWCASE REEL</div>
                     <div class="video-caption-text">Original Brand Identities Across Industries</div>
@@ -408,7 +408,7 @@
               </div>
               <div class="industry-popup-right">
                 <div class="industry-video-card">
-                  <video class="industry-video" src="rings.mp4" autoplay loop muted playsinline preload="none"></video>
+                  <video class="industry-video" data-src="rings.mp4" loop muted playsinline preload="none"></video>
                   <div class="industry-video-overlay">
                     <div class="video-live-badge"><span class="live-dot"></span> STUDIO REEL</div>
                     <div class="video-caption-text">Human Intelligence Driven Brand Creation</div>
@@ -489,9 +489,9 @@
             <div class="more-popup-top">
               <span class="industry-popup-tag">EXPLORE BUTTERCUP PAGES</span>
               <div class="more-popup-tabs" role="tablist" aria-label="More Categories">
-                <button type="button" class="more-popup-tab is-active" data-more-tab="services" role="tab">Specialty Services (16)</button>
-                <button type="button" class="more-popup-tab" data-more-tab="portfolios" role="tab">Portfolios (8)</button>
-                <button type="button" class="more-popup-tab" data-more-tab="all" role="tab">All View</button>
+                <button type="button" class="more-popup-tab is-active" data-more-tab="services" role="tab" aria-selected="true">Specialty Services (16)</button>
+                <button type="button" class="more-popup-tab" data-more-tab="portfolios" role="tab" aria-selected="false">Portfolios (8)</button>
+                <button type="button" class="more-popup-tab" data-more-tab="all" role="tab" aria-selected="false">All View</button>
               </div>
             </div>
             <div class="more-popup-panel is-active" data-more-panel="services">
@@ -1424,9 +1424,9 @@
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/vendor/locomotive-scroll.min.js" defer></script>
   <script src="js/seo-motion.js?v=2" defer></script>
-  <script src="js/newhome-top.js?v=5" defer></script>
-  <script src="js/main.js?v=162" defer></script>
-  <script src="js/ai-assistant.js?v=128" defer></script>
+  <script src="js/newhome-top.js?v=6" defer></script>
+  <script src="js/main.js?v=163" defer></script>
+  <script src="js/ai-assistant.js?v=129" defer></script>
   <script src="js/loader.js?v=6" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {

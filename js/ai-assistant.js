@@ -134,7 +134,7 @@
                   <line x1="8" y1="23" x2="16" y2="23"></line>
                 </svg>
               </button>
-              <input type="text" id="em-ai-input" class="em-ai-input-field" placeholder="Ask me anything about Buttercup..." autocomplete="off" />
+              <input type="text" id="em-ai-input" class="em-ai-input-field" placeholder="Ask me anything about Buttercup..." aria-label="Ask Buttercup AI anything" autocomplete="off" />
               <button type="submit" class="em-ai-send-btn" id="em-ai-send-btn" title="Send message" aria-label="Send">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                   <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -189,6 +189,7 @@
       overlay.id = 'em-ai-overlay';
       overlay.className = 'em-ai-overlay';
       overlay.setAttribute('aria-hidden', 'true');
+      overlay.inert = true;
       overlay.setAttribute('role', 'dialog');
       overlay.setAttribute('aria-label', 'Buttercup AI Assistant');
       overlay.innerHTML = overlayMarkup;
@@ -1757,6 +1758,7 @@
       if (aiBubble) aiBubble.classList.remove('is-visible');
       aiOverlay.classList.add('is-open');
       aiOverlay.setAttribute('aria-hidden', 'false');
+      aiOverlay.inert = false;
       document.documentElement.classList.add('em-modal-open');
       updateModalUrl(true);
 
@@ -1791,6 +1793,7 @@
       isModalOpen = false;
       overlayEl.classList.remove('is-open');
       overlayEl.setAttribute('aria-hidden', 'true');
+      overlayEl.inert = true;
       document.documentElement.classList.remove('em-modal-open');
       document.body.classList.remove('em-modal-open');
       if (window.lenis && typeof window.lenis.start === 'function') {
