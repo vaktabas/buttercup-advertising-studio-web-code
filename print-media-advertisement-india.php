@@ -113,7 +113,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="css/newhome-top.css?v=15">
+  <link rel="stylesheet" href="css/newhome-top.css?v=16">
 </head>
 
 <body class="ox-subnav-pad" data-page="marketing-communication">
@@ -178,6 +178,7 @@
       <ul class="ox-nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="about-us.php">About</a></li>
+        <li><a href="pages/case-studies/index.html">Case Studies</a></li>
 
         <li class="nav-dropdown-wrapper">
           <a href="pages/industries/product-base/index.html" class="nav-dropdown-trigger">
@@ -812,13 +813,6 @@
               </div>
             </div>
             <div class="more-popup-bottom-bar">
-              <a href="pages/case-studies/index.html" class="more-popup-card">
-                <div class="more-popup-card__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg></div>
-                <div class="more-popup-card__body">
-                  <div class="more-popup-card__title"><span>Case Studies Archive</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Full client branding &amp; packaging stories</div>
-                </div>
-              </a>
               <button type="button" class="more-popup-card is-ai-card" data-action="open-ai">
                 <div class="more-popup-card__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path></svg></div>
                 <div class="more-popup-card__body">
@@ -854,6 +848,7 @@
     <div class="ox-mob-list">
       <a href="index.html" class="ox-mob-row"><span>Home</span><span class="ox-mob-arrow">&rarr;</span></a>
       <a href="about-us.php" class="ox-mob-row"><span>About</span><span class="ox-mob-arrow">&rarr;</span></a>
+      <a href="pages/case-studies/index.html" class="ox-mob-row"><span>Case Studies</span><span class="ox-mob-arrow">&rarr;</span></a>
 
       <details class="ox-mob-acc">
         <summary class="ox-mob-acc__summary">
@@ -922,8 +917,6 @@
           <a href="career.php" class="ox-mob-sublink"><span>Career</span><span>&#8599;</span></a>
         </div>
       </details>
-
-      <a href="pages/case-studies/index.html" class="ox-mob-row"><span>Case Studies</span><span class="ox-mob-arrow">&rarr;</span></a>
     </div>
 
     <div class="ox-mob-footer">

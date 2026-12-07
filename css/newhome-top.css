@@ -380,7 +380,7 @@ html.em-modal-open .ox-nav-wrap {
 .ox-nav-links {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 4px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -398,7 +398,8 @@ html.em-modal-open .ox-nav-wrap {
   align-items: center;
   gap: 5px;
   height: 40px;
-  padding: 0 20px;
+  padding: 0 15px;
+  white-space: nowrap;
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14px;
   font-weight: 400;
@@ -588,7 +589,7 @@ html.em-modal-open .ox-nav-wrap {
 
 #oxNavWrap .more-popup-bottom-bar {
   display: grid;
-  grid-template-columns: 1fr 1.6fr;
+  grid-template-columns: 1fr;
   gap: 0.55rem;
   margin-top: 0.75rem;
   padding-top: 0.75rem;
@@ -1600,12 +1601,12 @@ body.ox-subnav-dark .ox-mob-meta {
     height: 27px;
   }
   .ox-nav-links {
-    gap: 10px;
+    gap: 6px;
   }
   .ox-nav-links > li > a,
   .ox-nav-links > li > button {
     font-size: 15px;
-    padding: 0 22px;
+    padding: 0 18px;
   }
   .ox-btn {
     height: 44px;
@@ -1831,8 +1832,19 @@ html #oxNavWrap button {
 
 @media (max-width: 1220px) {
   .ox-top-shell .ox-container,
-  .ox-nav { padding: 0 32px; }
+  .ox-nav { padding: 0 28px; }
+  .ox-nav-links { gap: 2px; }
+  .ox-nav-links > li > a,
+  .ox-nav-links > li > button {
+    padding: 0 11px;
+    font-size: 13.5px;
+  }
   .ox-clients-split { grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 960px) {
+  .ox-nav-links { display: none; }
+  .ox-burger { display: inline-flex; }
 }
 
 @media (max-width: 820px) {

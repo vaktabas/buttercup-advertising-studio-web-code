@@ -702,7 +702,7 @@ html, body {
     }
   }
   </script>
-  <link rel="stylesheet" href="../../css/newhome-top.css?v=15">
+  <link rel="stylesheet" href="../../css/newhome-top.css?v=16">
 </head>
 <body class="ox-subnav-dark ox-standalone-dropdowns">
 
@@ -728,6 +728,7 @@ html, body {
       <ul class="ox-nav-links">
         <li><a href="../../index.html">Home</a></li>
         <li><a href="../../about-us.php">About</a></li>
+        <li><a href="../../pages/case-studies/index.html" class="is-active">Case Studies</a></li>
 
         <li class="nav-dropdown-wrapper">
           <a href="../../pages/industries/product-base/index.html" class="nav-dropdown-trigger">
@@ -1362,13 +1363,6 @@ html, body {
               </div>
             </div>
             <div class="more-popup-bottom-bar">
-              <a href="../../pages/case-studies/index.html" class="more-popup-card">
-                <div class="more-popup-card__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg></div>
-                <div class="more-popup-card__body">
-                  <div class="more-popup-card__title"><span>Case Studies Archive</span><span style="opacity:.45;font-size:.8rem;">↗</span></div>
-                  <div class="more-popup-card__desc">Full client branding &amp; packaging stories</div>
-                </div>
-              </a>
               <button type="button" class="more-popup-card is-ai-card" data-action="open-ai">
                 <div class="more-popup-card__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z"></path></svg></div>
                 <div class="more-popup-card__body">
@@ -1404,6 +1398,7 @@ html, body {
     <div class="ox-mob-list">
       <a href="../../index.html" class="ox-mob-row"><span>Home</span><span class="ox-mob-arrow">&rarr;</span></a>
       <a href="../../about-us.php" class="ox-mob-row"><span>About</span><span class="ox-mob-arrow">&rarr;</span></a>
+      <a href="../../pages/case-studies/index.html" class="ox-mob-row"><span>Case Studies</span><span class="ox-mob-arrow">&rarr;</span></a>
 
       <details class="ox-mob-acc">
         <summary class="ox-mob-acc__summary">
@@ -1472,8 +1467,6 @@ html, body {
           <a href="../../career.php" class="ox-mob-sublink"><span>Career</span><span>&#8599;</span></a>
         </div>
       </details>
-
-      <a href="../../pages/case-studies/index.html" class="ox-mob-row"><span>Case Studies</span><span class="ox-mob-arrow">&rarr;</span></a>
     </div>
 
     <div class="ox-mob-footer">
@@ -1517,7 +1510,7 @@ html, body {
 <footer id="bottom-bar">
   <div class="bottom-left-badge">
     <span class="live-dot"></span>
-    <span id="project-counter">1 / 38 CASE STUDIES</span>
+    <span id="project-counter">1 / 11 CASE STUDIES</span>
   </div>
 
   <div class="bottom-right-controls">
@@ -1589,7 +1582,7 @@ html, body {
         <button class="cs-btn cs-btn-secondary" id="csModalSecondaryBtn">
           Explore Other Work
         </button>
-        <a href="../contact/index.html" class="cs-btn cs-btn-primary" id="csModalPrimaryBtn">
+        <a href="../../contact-us.php" class="cs-btn cs-btn-primary" id="csModalPrimaryBtn">
           <span>Request a Free Quote</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -1686,15 +1679,17 @@ projects.forEach((p, idx) => {
 
 // Custom Cursor
 const cursor = document.getElementById('cursor');
-window.addEventListener('mousemove', (e) => {
-  cursor.style.left = e.clientX + 'px';
-  cursor.style.top = e.clientY + 'px';
-});
+if (cursor) {
+  window.addEventListener('mousemove', (e) => {
+    cursor.style.left = e.clientX + 'px';
+    cursor.style.top = e.clientY + 'px';
+  });
 
-document.querySelectorAll('a, button, .fw-card').forEach(el => {
-  el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
-  el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
-});
+  document.querySelectorAll('a, button, .fw-card').forEach(el => {
+    el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+    el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+  });
+}
 
 // Sound Click Effect using Web Audio
 let soundEnabled = true;
@@ -1717,11 +1712,13 @@ function playCardSound() {
 }
 
 const soundBtn = document.getElementById('sound-toggle');
-soundBtn.addEventListener('click', () => {
-  soundEnabled = !soundEnabled;
-  if (audioCtx.state === 'suspended') audioCtx.resume();
-  soundBtn.style.opacity = soundEnabled ? '1' : '0.4';
-});
+if (soundBtn) {
+  soundBtn.addEventListener('click', () => {
+    soundEnabled = !soundEnabled;
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    soundBtn.style.opacity = soundEnabled ? '1' : '0.4';
+  });
+}
 
 // Grid Modal Toggle
 const gridModal = document.getElementById('grid-modal');
