@@ -415,13 +415,7 @@
       document.head.appendChild(script);
     }
 
-    // Pre-load Three.js in background so modal opens instantly
-    ensureThreeLoaded(() => {
-      const cv = document.getElementById('em-ai-webgl-canvas');
-      if (cv && !lisa3D) {
-        lisa3D = initLisa3D(cv);
-      }
-    });
+    // Defer Three.js until the AI modal actually opens (avoids 137KB+ WebGL startup work during initial load)
 
     // ==========================================================================
     // 3. APPLE INTELLIGENCE / SIRI RESONANCE & DIAMOND STARDUST ENGINE

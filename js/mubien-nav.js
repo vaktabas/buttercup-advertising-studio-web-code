@@ -64,6 +64,8 @@
       drawer.className = 'mubien-drawer';
       drawer.setAttribute('role', 'dialog');
       drawer.setAttribute('aria-label', 'Main Navigation');
+      drawer.setAttribute('aria-hidden', 'true');
+      drawer.inert = true;
       drawer.setAttribute('data-lenis-prevent', 'true');
       drawer.innerHTML = `
       <div class="mubien-drawer-handle" aria-hidden="true"></div>
@@ -109,7 +111,7 @@
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
           </div>
-          <span class="mubien-contact-text" id="mubienSliderText">Slide to contact us →</span>
+          <span class="mubien-contact-text" id="mubienSliderText" style="color: #4b4b4f;">Slide to contact us →</span>
         </div>
 
         <!-- Card 5: Services -->
@@ -188,7 +190,7 @@
       <!-- Drawer Bottom Footer Bar (Single View - No Swipe Confusion) -->
       <div class="mubien-drawer-footer">
         <a href="${resolvePath('index.html')}" class="mubien-drawer-brand-btn" aria-label="Home">BAS</a>
-        <div style="font-size: 11px; font-weight: 600; color: #8e8e93; letter-spacing: 0.04em; text-transform: uppercase;">Buttercup Studio</div>
+        <div style="font-size: 11px; font-weight: 600; color: #52525b; letter-spacing: 0.04em; text-transform: uppercase;">Buttercup Studio</div>
         <button class="mubien-drawer-close-btn" id="mubienDrawerCloseBtn" aria-label="Close menu">✕</button>
       </div>
     `;
@@ -217,6 +219,8 @@
       if (locPrompt) locPrompt.classList.remove('is-active');
       if (pillBar) pillBar.classList.add('is-open');
       drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      drawer.inert = false;
       backdrop.classList.add('is-visible');
       document.documentElement.classList.add('mubien-modal-open');
       document.body.classList.add('mubien-modal-open');
@@ -232,6 +236,8 @@
       isOpen = false;
       if (pillBar) pillBar.classList.remove('is-open');
       drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      drawer.inert = true;
       backdrop.classList.remove('is-visible');
       document.documentElement.classList.remove('mubien-modal-open');
       document.body.classList.remove('mubien-modal-open');
