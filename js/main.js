@@ -1548,7 +1548,7 @@ document.addEventListener("DOMContentLoaded", () => {
           </div>
 
           <h3 class="btr-login-title">Portal Login</h3>
-          <p class="btr-login-desc">Enter the studio master password to access live visitor analytics and inbound leads:</p>
+          <p class="btr-login-desc" id="btrHomeLoginDesc">Enter the studio password to continue:</p>
 
           <form class="btr-login-form" id="btrHomeLoginForm" onsubmit="return false;">
             <div class="btr-login-input-wrap">
@@ -1557,20 +1557,98 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <div class="btr-login-error" id="btrHomeLoginError">⚠️ Incorrect password. Access denied.</div>
             <button type="submit" class="btr-login-btn" id="btrHomeLoginSubmitBtn">
-              <span id="btrHomeLoginBtnText">Unlock Dashboard &rarr;</span>
+              <span id="btrHomeLoginBtnText">Unlock &rarr;</span>
             </button>
           </form>
+
+          <div class="btr-portal-choices" id="btrPortalChoices" hidden>
+            <a href="/admin/leads.html" class="btr-portal-choice" data-portal="dashboard">
+              <span class="btr-portal-choice__icon">📊</span>
+              <span class="btr-portal-choice__body"><strong>Dashboard</strong><small>Daily traffic, visitors &amp; leads</small></span>
+              <span class="btr-portal-choice__arrow">&rarr;</span>
+            </a>
+            <a href="/index.html" class="btr-portal-choice" data-portal="editor">
+              <span class="btr-portal-choice__icon">✏️</span>
+              <span class="btr-portal-choice__body"><strong>Editor Mode</strong><small>Edit website text &amp; images live</small></span>
+              <span class="btr-portal-choice__arrow">&rarr;</span>
+            </a>
+            <a href="/admin/blog-editor.html" class="btr-portal-choice" data-portal="blog">
+              <span class="btr-portal-choice__icon">📝</span>
+              <span class="btr-portal-choice__body"><strong>Blog Editor</strong><small>Write &amp; publish a new blog</small></span>
+              <span class="btr-portal-choice__arrow">&rarr;</span>
+            </a>
+          </div>
         </div>
       `;
       document.body.appendChild(modalOverlay);
     }
 
+    const form = document.getElementById('btrHomeLoginForm');
+    const btnText = document.getElementById('btrHomeLoginBtnText');
+
+    if (!document.getElementById('btrPortalChoiceStyles')) {
+      const st = document.createElement('style');
+      st.id = 'btrPortalChoiceStyles';
+      st.textContent = `
+        .btr-portal-choices { display: grid; gap: 10px; margin-top: 6px; text-align: left; }
+        .btr-portal-choices[hidden] { display: none; }
+        .btr-portal-choice { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 14px;
+          background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); color: #fff; text-decoration: none;
+          transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+        .btr-portal-choice:hover, .btr-portal-choice:focus-visible { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.32); transform: translateY(-1px); outline: none; }
+        .btr-portal-choice__icon { width: 38px; height: 38px; flex: 0 0 38px; display: grid; place-items: center; border-radius: 10px; background: rgba(255,255,255,0.08); font-size: 18px; }
+        .btr-portal-choice__body { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+        .btr-portal-choice__body strong { font-size: 15px; font-weight: 600; color: #fff; }
+        .btr-portal-choice__body small { font-size: 12.5px; color: rgba(255,255,255,0.6); margin-top: 2px; }
+        .btr-portal-choice__arrow { color: rgba(255,255,255,0.6); }
+      `;
+      document.head.appendChild(st);
+    }
+
+    const choices = document.getElementById('btrPortalChoices');
+    const descEl = document.getElementById('btrHomeLoginDesc');
+    const titleEl = modalOverlay.querySelector('.btr-login-title');
+
+    function showPasswordStep() {
+      if (form) form.style.display = '';
+      if (choices) choices.hidden = true;
+      if (titleEl) titleEl.textContent = 'Portal Login';
+      if (descEl) descEl.textContent = 'Enter the studio password to continue:';
+      if (btnText) btnText.textContent = 'Unlock \u2192';
+    }
+
+    function showChoices() {
+      if (form) form.style.display = 'none';
+      if (choices) choices.hidden = false;
+      if (titleEl) titleEl.textContent = 'Welcome back';
+      if (descEl) descEl.textContent = 'Where do you want to go?';
+      const first = choices ? choices.querySelector('a') : null;
+      if (first) setTimeout(() => first.focus(), 60);
+    }
+
+    if (choices) {
+      choices.addEventListener('click', (e) => {
+        const a = e.target.closest('[data-portal]');
+        if (!a) return;
+        e.preventDefault();
+        const kind = a.getAttribute('data-portal');
+        if (kind === 'dashboard') {
+          window.location.href = '/admin/leads.html?v=' + Date.now();
+        } else if (kind === 'editor') {
+          sessionStorage.setItem('buttercup_editor_active', 'true');
+          const onHome = /^\/(index\.html)?$/.test(window.location.pathname);
+          if (onHome) window.location.reload();
+          else window.location.href = '/index.html';
+        } else if (kind === 'blog') {
+          window.location.href = '/admin/blog-editor.html';
+        }
+      });
+    }
+
     const pwInput = document.getElementById('btrHomeLoginPassword');
     const togglePw = document.getElementById('btrHomeLoginTogglePw');
     const errorMsg = document.getElementById('btrHomeLoginError');
-    const form = document.getElementById('btrHomeLoginForm');
     const closeBtn = document.getElementById('btrHomeLoginClose');
-    const btnText = document.getElementById('btrHomeLoginBtnText');
 
     function openModal() {
       // Immediately suppress and dismiss WhatsApp popup and location prompt when Login is activated
@@ -1582,6 +1660,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (locPrompt) locPrompt.classList.remove('is-active');
 
       // Always require entering password on login
+      showPasswordStep();
       modalOverlay.classList.add('is-active');
       modalOverlay.setAttribute('aria-hidden', 'false');
       modalOverlay.inert = false;
@@ -1661,10 +1740,8 @@ document.addEventListener("DOMContentLoaded", () => {
           sessionStorage.setItem('btr_admin_auth', 'branding@gmail.com');
           try { localStorage.removeItem('btr_admin_auth'); } catch (e) {}
           if (errorMsg) errorMsg.style.display = 'none';
-          if (btnText) btnText.textContent = '✓ Access Granted! Opening...';
-          setTimeout(() => {
-            window.location.href = 'admin/leads.html?v=' + Date.now();
-          }, 350);
+          if (pwInput) pwInput.value = '';
+          showChoices();
         } else {
           if (errorMsg) errorMsg.style.display = 'block';
           if (pwInput) {

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Blog Editor · Buttercup Studio</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --paper:#fff; --linen:#faf8f4; --tint:#f3eee6; --ink:#1c1b19; --muted:#77726a; --line:rgba(28,27,25,.1); --acc:#9c8468; --ok:#4f7f5a; --bad:#b4483c; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--linen); color: var(--ink); font: 15px/1.6 Inter, system-ui, sans-serif; }
+    a { color: inherit; }
+    .mono { font-family: "Geist Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+    h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 300; margin: 0; letter-spacing: -.01em; }
+    .top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px clamp(16px, 4vw, 48px); background: rgba(250,248,244,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .top__brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .top__brand img { height: 28px; filter: brightness(0); }
+    .top__nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 500 14px Inter, sans-serif; cursor: pointer; text-decoration: none; transition: background .2s, border-color .2s, color .2s; }
+    .btn:hover { border-color: var(--acc); color: var(--acc); }
+    .btn--ink { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn--ink:hover { background: var(--acc); border-color: var(--acc); color: #fff; }
+    .btn--ghost { background: transparent; }
+    .btn--sm { padding: 7px 14px; font-size: 13px; }
+    .btn[disabled] { opacity: .5; pointer-events: none; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: clamp(28px, 5vw, 56px) clamp(16px, 4vw, 32px) 120px; }
+    .hero { margin-bottom: 36px; }
+    .hero h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.05; margin: 10px 0 12px; }
+    .hero h1 em { color: var(--acc); }
+    .hero p { color: var(--muted); max-width: 640px; margin: 0; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: clamp(20px, 3vw, 34px); margin-bottom: 18px; }
+    .card__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 18px; }
+    .card__head h2 { font-size: 24px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; }
+    .full { grid-column: 1 / -1; }
+    label { display: block; font-weight: 500; font-size: 13.5px; margin-bottom: 6px; }
+    label .req { color: var(--bad); }
+    .hint { color: var(--muted); font-size: 12.5px; margin-top: 5px; display: flex; justify-content: space-between; gap: 10px; }
+    input[type=text], input[type=password], select, textarea { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--linen); color: var(--ink); font: 15px/1.5 Inter, sans-serif; outline: none; transition: border-color .2s, background .2s, box-shadow .2s; }
+    textarea { min-height: 130px; resize: vertical; }
+    input:focus, select:focus, textarea:focus { border-color: var(--acc); background: var(--paper); box-shadow: 0 0 0 4px var(--tint); }
+    .is-invalid { border-color: var(--bad) !important; background: #fff7f6 !important; }
+    .drop { position: relative; display: grid; place-items: center; min-height: 170px; border: 1.5px dashed var(--line); border-radius: 16px; background: var(--linen); cursor: pointer; overflow: hidden; text-align: center; color: var(--muted); font-size: 13.5px; padding: 16px; }
+    .drop:hover { border-color: var(--acc); }
+    .drop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .drop input { display: none; }
+    .drop__clear { position: absolute; top: 10px; right: 10px; z-index: 2; }
+    .drop.is-invalid { border-color: var(--bad); }
+    .section { border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 14px; background: var(--paper); }
+    .section__bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 8px; }
+    .section__bar .tools { display: flex; gap: 6px; }
+    .sticky-actions { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9; display: flex; justify-content: center; gap: 10px; padding: 14px; background: rgba(255,255,255,.94); backdrop-filter: blur(10px); border-top: 1px solid var(--line); }
+    .status { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+    .dot.ok { background: var(--ok); } .dot.bad { background: var(--bad); }
+    .note { background: var(--tint); border-radius: 14px; padding: 14px 16px; font-size: 13.5px; color: var(--ink); }
+    .note ol { margin: 6px 0 0; padding-left: 20px; }
+    .msg { display: none; margin-top: 14px; padding: 14px 16px; border-radius: 14px; font-size: 14px; }
+    .msg.is-visible { display: block; }
+    .msg.ok { background: #eef5ef; color: #2f5a39; }
+    .msg.bad { background: #fbeeec; color: #8a2f25; }
+    .msg.info { background: var(--tint); color: var(--ink); }
+    .gate { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    .gate .card { width: min(420px, 100%); text-align: center; }
+    .gate h1 { font-size: 32px; margin: 8px 0 8px; }
+    .gate p { color: var(--muted); margin: 0 0 20px; }
+    .gate form { display: grid; gap: 12px; }
+    .err { color: var(--bad); font-size: 13px; min-height: 18px; }
+    .overlay { position: fixed; inset: 0; z-index: 50; display: none; place-items: center; background: rgba(28,27,25,.35); backdrop-filter: blur(4px); padding: 20px; }
+    .overlay.is-active { display: grid; }
+    .overlay .card { width: min(520px, 100%); margin: 0; text-align: center; }
+    .spinner { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--tint); border-top-color: var(--acc); margin: 6px auto 16px; animation: spin 1s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    [hidden] { display: none !important; }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .top__nav .btn span { display: none; } }
+  </style>
+</head>
+<body>
+
+  <!-- PASSWORD GATE -->
+  <div class="gate" id="gate" hidden>
+    <div class="card">
+      <div class="mono">Buttercup Studio · Blog Editor</div>
+      <h1>Enter <em>password</em></h1>
+      <p>Only the studio team can create and publish blogs.</p>
+      <form id="gateForm" autocomplete="off">
+        <input type="password" id="gatePw" placeholder="Studio password" aria-label="Password" autocomplete="current-password">
+        <div class="err" id="gateErr"></div>
+        <button class="btn btn--ink" type="submit">Unlock Blog Editor →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- EDITOR -->
+  <div id="app" hidden>
+    <header class="top">
+      <a class="top__brand" href="/index.html"><img src="/images/gravity/bas-sign-board.png" alt="Buttercup"></a>
+      <nav class="top__nav">
+        <a class="btn btn--sm btn--ghost" href="/pages/blogs/" target="_blank" rel="noopener">View blogs ↗</a>
+        <button class="btn btn--sm btn--ghost" type="button" id="logoutBtn">Lock</button>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <div class="hero">
+        <div class="mono">New article</div>
+        <h1>Write a new <em>blog</em></h1>
+        <p>Fill every field below. When you click <strong>Publish</strong>, the page is created in the same design as the other blogs, added to the Blogs page and sitemap, saved to GitHub and goes live on buttercup.in automatically.</p>
+      </div>
+
+      <!-- Publishing setup -->
+      <section class="card" id="setupCard">
+        <div class="card__head">
+          <h2>Publishing setup</h2>
+          <span class="status"><span class="dot" id="setupDot"></span><span id="setupText">Checking…</span></span>
+        </div>
+        <div id="setupForm" hidden>
+          <div class="note">
+            One-time step: connect GitHub so Publish can upload the blog.
+            <ol>
+              <li>GitHub → Settings → Developer settings → Fine-grained tokens → <strong>Generate new token</strong></li>
+              <li>Repository access: only <strong>buttercup-advertising-studio-web-code</strong></li>
+              <li>Permissions → Contents: <strong>Read and write</strong> → Generate, then paste it below</li>
+            </ol>
+          </div>
+          <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;">
+            <input type="password" id="tokenInput" placeholder="github_pat_…" style="flex:1; min-width:220px;" autocomplete="off">
+            <button class="btn btn--ink" type="button" id="tokenSave">Connect GitHub</button>
+          </div>
+          <div class="msg" id="setupMsg"></div>
+        </div>
+      </section>
+
+      <form id="blogForm" novalidate>
+        <!-- Basics -->
+        <section class="card">
+          <div class="card__head"><h2>1 · Title &amp; details</h2><span class="mono">Top of the page</span></div>
+          <div class="grid">
+            <div class="full">
+              <label for="fTitle">Blog title (big heading) <span class="req">*</span></label>
+              <input type="text" id="fTitle" maxlength="140" placeholder="e.g. Why Ahmedabad Brands Need a Clear Visual Identity in 2027">
+              <div class="hint"><span>Shown as the big H1 at the top of the blog.</span><span id="cTitle">0/140</span></div>
+            </div>
+            <div>
+              <label for="fCategory">Category <span class="req">*</span></label>
+              <select id="fCategory">
+                <option value="">Select category…</option>
+                <option>Brand Strategy</option>
+                <option>Visual Identity</option>
+                <option>Packaging Design</option>
+                <option>Marketing Campaigns</option>
+                <option value="__new">+ New category…</option>
+              </select>
+              <input type="text" id="fCategoryNew" placeholder="New category name" maxlength="40" style="margin-top:8px;" hidden>
+            </div>
+            <div>
+              <label for="fSlug">Page URL</label>
+              <input type="text" id="fSlug" maxlength="80" placeholder="auto from title">
+              <div class="hint"><span id="slugPreview">buttercup.in/blogs/…</span></div>
+            </div>
+            <div class="full">
+              <label for="fDesc">Short description <span class="req">*</span></label>
+              <textarea id="fDesc" maxlength="220" style="min-height:80px;" placeholder="1–2 lines. Used on the blog card and for Google."></textarea>
+              <div class="hint"><span>Best length: 120–160 characters.</span><span id="cDesc">0/220</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Hero image -->
+        <section class="card">
+          <div class="card__head"><h2>2 · Main image</h2><span class="mono">Below the title</span></div>
+          <div class="grid">
+            <div class="full">
+              <label>Main image <span class="req">*</span></label>
+              <label class="drop" id="heroDrop">
+                <input type="file" accept="image/jpeg,image/png,image/webp" id="heroFile">
+                <span>Click to choose an image (JPG / PNG / WebP)<br>Wide images look best (e.g. 1600 × 900)</span>
+              </label>
+            </div>
+            <div class="full">
+              <label for="fHeroAlt">Image description (for Google &amp; accessibility)</label>
+              <input type="text" id="fHeroAlt" maxlength="140" placeholder="e.g. Brand identity board for a luxury real estate project">
+            </div>
+          </div>
+        </section>
+
+        <!-- Intro -->
+        <section class="card">
+          <div class="card__head"><h2>3 · Intro</h2><span class="mono">First paragraph</span></div>
+          <label for="fIntro">Intro paragraph <span class="req">*</span></label>
+          <textarea id="fIntro" placeholder="Opening paragraph of the article. Leave an empty line to start a new paragraph."></textarea>
+          <div class="hint"><span>Tip: start a line with “- ” to make a bullet list.</span></div>
+          <div style="margin-top:16px;">
+            <label for="fQuote">Highlight quote (optional)</label>
+            <input type="text" id="fQuote" maxlength="240" placeholder="“A memorable line shown in a quote box.” — Sneha Vakta">
+          </div>
+        </section>
+
+        <!-- Sections -->
+        <section class="card">
+          <div class="card__head"><h2>4 · Paragraphs</h2><span class="mono">Heading + description</span></div>
+          <div id="sections"></div>
+          <button class="btn" type="button" id="addSection">+ Add another paragraph</button>
+        </section>
+
+        <div class="msg" id="formMsg"></div>
+      </form>
+    </main>
+
+    <div class="sticky-actions">
+      <button class="btn" type="button" id="previewBtn">Preview</button>
+      <button class="btn btn--ink" type="button" id="publishBtn">Publish blog →</button>
+    </div>
+
+    <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-live="polite">
+      <div class="card">
+        <div class="spinner" id="ovSpin"></div>
+        <h2 id="ovTitle" style="font-size:26px;">Publishing…</h2>
+        <p id="ovText" style="color:var(--muted); margin:10px 0 18px;">Uploading to GitHub.</p>
+        <div id="ovLinks" style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"></div>
+      </div>
+    </div>
+  </div>
+
+<template id="sectionTpl">
+  <div class="section">
+    <div class="section__bar">
+      <span class="mono">Paragraph <span data-n></span></span>
+      <span class="tools">
+        <button class="btn btn--sm btn--ghost" type="button" data-up title="Move up">↑</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-down title="Move down">↓</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-remove>Remove</button>
+      </span>
+    </div>
+    <div class="grid">
+      <div class="full">
+        <label>Paragraph heading <span class="req">*</span></label>
+        <input type="text" data-heading maxlength="140" placeholder="e.g. Strategic Pillars for Execution">
+      </div>
+      <div class="full">
+        <label>Description <span class="req">*</span></label>
+        <textarea data-text placeholder="Text under this heading. Empty line = new paragraph. Lines starting with “- ” become bullets."></textarea>
+      </div>
+      <div class="full">
+        <label>Image for this paragraph (optional)</label>
+        <label class="drop" style="min-height:120px;">
+          <input type="file" accept="image/jpeg,image/png,image/webp" data-file>
+          <span>Click to add an image</span>
+        </label>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script>
+(function () {
+  "use strict";
+  const API = "/api/blog-publish.php";
+  const AUTH_KEY = "btr_admin_auth";
+  const SITE = "https://buttercup.in";
+  const $ = (id) => document.getElementById(id);
+  let password = sessionStorage.getItem(AUTH_KEY) || "";
+  let heroImage = "";
+  let busy = false;
+
+  async function api(action, extra) {
+    const res = await fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.assign({ action, password }, extra || {}))
+    });
+    let data = {};
+    try { data = await res.json(); } catch (e) { data = { success: false, error: "Server returned an invalid response (HTTP " + res.status + ")." }; }
+    data.httpStatus = res.status;
+    return data;
+  }
+
+  // ---------- Gate ----------
+  async function unlock() {
+    const r = await api("status");
+    if (r.httpStatus === 403) { password = ""; sessionStorage.removeItem(AUTH_KEY); return false; }
+    $("gate").hidden = true;
+    $("app").hidden = false;
+    renderSetup(r);
+    return true;
+  }
+  $("gateForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    password = $("gatePw").value.trim();
+    $("gateErr").textContent = "";
+    if (!password) { $("gateErr").textContent = "Please enter the password."; return; }
+    try {
+      if (await unlock()) sessionStorage.setItem(AUTH_KEY, password);
+      else { $("gateErr").textContent = "Incorrect password."; $("gatePw").value = ""; }
+    } catch (err) { $("gateErr").textContent = "Could not reach the server."; }
+  });
+  $("logoutBtn").addEventListener("click", () => { sessionStorage.removeItem(AUTH_KEY); location.reload(); });
+
+  // ---------- Setup ----------
+  function renderSetup(r) {
+    const ok = r && r.success && r.configured;
+    $("setupDot").className = "dot " + (ok ? "ok" : "bad");
+    $("setupText").textContent = ok ? "Connected to GitHub · ready to publish" : "Not connected yet";
+    $("setupForm").hidden = !!ok;
+    $("setupCard").dataset.ready = ok ? "1" : "";
+  }
+  $("tokenSave").addEventListener("click", async () => {
+    const token = $("tokenInput").value.trim();
+    const m = $("setupMsg");
+    if (!token) return;
+    $("tokenSave").disabled = true;
+    const r = await api("save_token", { token });
+    $("tokenSave").disabled = false;
+    m.className = "msg is-visible " + (r.success ? "ok" : "bad");
+    m.textContent = r.success ? r.message : r.error;
+    if (r.success) { $("tokenInput").value = ""; renderSetup({ success: true, configured: true }); }
+  });
+
+  // ---------- Images (compressed in the browser) ----------
+  function compress(file) {
+    return new Promise((resolve, reject) => {
+      if (!/^image\/(jpeg|png|webp)$/.test(file.type)) return reject(new Error("Please choose a JPG, PNG or WebP image."));
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        const max = 1800;
+        const scale = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement("canvas");
+        c.width = Math.round(img.width * scale);
+        c.height = Math.round(img.height * scale);
+        const ctx = c.getContext("2d");
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, c.width, c.height);
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        resolve(c.toDataURL("image/jpeg", 0.84));
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("This image could not be opened.")); };
+      img.src = url;
+    });
+  }
+  function bindDrop(drop, input, onChange) {
+    input.addEventListener("change", async () => {
+      const f = input.files && input.files[0];
+      if (!f) return;
+      try {
+        const data = await compress(f);
+        setDrop(drop, data, onChange);
+        onChange(data);
+      } catch (err) { alert(err.message); }
+      input.value = "";
+    });
+  }
+  function setDrop(drop, data, onChange) {
+    drop.classList.remove("is-invalid");
+    drop.querySelectorAll("img,.drop__clear").forEach((n) => n.remove());
+    if (!data) return;
+    const im = document.createElement("img");
+    im.src = data; im.alt = "";
+    const x = document.createElement("button");
+    x.type = "button"; x.className = "btn btn--sm drop__clear"; x.textContent = "Remove";
+    x.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); setDrop(drop, "", onChange); onChange(""); });
+    drop.append(im, x);
+  }
+  bindDrop($("heroDrop"), $("heroFile"), (d) => { heroImage = d; });
+
+  // ---------- Sections ----------
+  const sectionsEl = $("sections");
+  function renumber() {
+    sectionsEl.querySelectorAll(".section").forEach((s, i) => { s.querySelector("[data-n]").textContent = i + 1; });
+  }
+  function addSection() {
+    const node = $("sectionTpl").content.firstElementChild.cloneNode(true);
+    node._image = "";
+    const drop = node.querySelector(".drop");
+    bindDrop(drop, node.querySelector("[data-file]"), (d) => { node._image = d; });
+    node.querySelector("[data-remove]").addEventListener("click", () => {
+      if (sectionsEl.children.length <= 1) { alert("At least one paragraph is required."); return; }
+      node.remove(); renumber();
+    });
+    node.querySelector("[data-up]").addEventListener("click", () => { if (node.previousElementSibling) sectionsEl.insertBefore(node, node.previousElementSibling); renumber(); });
+    node.querySelector("[data-down]").addEventListener("click", () => { if (node.nextElementSibling) sectionsEl.insertBefore(node.nextElementSibling, node); renumber(); });
+    sectionsEl.appendChild(node);
+    renumber();
+    return node;
+  }
+  $("addSection").addEventListener("click", () => addSection().querySelector("[data-heading]").focus());
+  addSection();
+
+  // ---------- Field helpers ----------
+  const slugify = (s) => String(s).toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80).replace(/-+$/, "");
+  let slugTouched = false;
+  function updateSlug() {
+    if (!slugTouched) $("fSlug").value = slugify($("fTitle").value);
+    $("slugPreview").textContent = "buttercup.in/blogs/" + (slugify($("fSlug").value) || "…") + ".html";
+  }
+  $("fTitle").addEventListener("input", () => { $("cTitle").textContent = $("fTitle").value.length + "/140"; updateSlug(); });
+  $("fSlug").addEventListener("input", () => { slugTouched = $("fSlug").value.trim() !== ""; updateSlug(); });
+  $("fDesc").addEventListener("input", () => { $("cDesc").textContent = $("fDesc").value.length + "/220"; });
+  $("fCategory").addEventListener("change", () => { $("fCategoryNew").hidden = $("fCategory").value !== "__new"; });
+  document.addEventListener("input", (e) => { if (e.target.classList) e.target.classList.remove("is-invalid"); });
+
+  function collect() {
+    const cat = $("fCategory").value === "__new" ? $("fCategoryNew").value.trim() : $("fCategory").value;
+    return {
+      title: $("fTitle").value.trim(),
+      slug: slugify($("fSlug").value || $("fTitle").value),
+      category: cat,
+      desc: $("fDesc").value.trim(),
+      heroImage,
+      heroAlt: $("fHeroAlt").value.trim(),
+      intro: $("fIntro").value.trim(),
+      quote: $("fQuote").value.trim(),
+      sections: Array.from(sectionsEl.querySelectorAll(".section")).map((s) => ({
+        heading: s.querySelector("[data-heading]").value.trim(),
+        text: s.querySelector("[data-text]").value.trim(),
+        image: s._image || ""
+      }))
+    };
+  }
+  function validate(b, needImage) {
+    const errs = [];
+    const bad = (el, msg) => { if (el) el.classList.add("is-invalid"); errs.push(msg); };
+    if (b.title.length < 8) bad($("fTitle"), "Blog title is required (at least 8 characters).");
+    if (!b.category) bad($("fCategory").value === "__new" ? $("fCategoryNew") : $("fCategory"), "Choose a category.");
+    if (b.desc.length < 30) bad($("fDesc"), "Short description is required (at least 30 characters).");
+    if (needImage && !b.heroImage) bad($("heroDrop"), "Main image is required.");
+    if (b.intro.length < 30) bad($("fIntro"), "Intro paragraph is required (at least 30 characters).");
+    sectionsEl.querySelectorAll(".section").forEach((s, i) => {
+      const h = s.querySelector("[data-heading]"), t = s.querySelector("[data-text]");
+      if (!h.value.trim()) bad(h, "Paragraph " + (i + 1) + ": heading is required.");
+      if (t.value.trim().length < 20) bad(t, "Paragraph " + (i + 1) + ": description is required (at least 20 characters).");
+    });
+    return errs;
+  }
+  function showMsg(type, html) {
+    const m = $("formMsg");
+    m.className = "msg is-visible " + type;
+    m.innerHTML = html;
+    m.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // ---------- Preview ----------
+  $("previewBtn").addEventListener("click", async () => {
+    const b = collect();
+    const errs = validate(b, false);
+    if (errs.length) return showMsg("bad", "<strong>Please complete:</strong><br>" + errs.map(esc).join("<br>"));
+    const win = window.open("", "_blank");
+    if (win) win.document.write("<p style='font:16px Inter,sans-serif;padding:40px'>Building preview…</p>");
+    const r = await api("preview", { blog: b });
+    if (!r.success) { if (win) win.close(); return showMsg("bad", esc(r.error || "Preview failed.")); }
+    let html = r.html.replace("<head>", '<head><base href="' + location.origin + '/blogs/">');
+    if (b.heroImage) html = html.split("../" + r.heroPath).join(b.heroImage);
+    Object.keys(r.sectionPaths || {}).forEach((i) => { const s = b.sections[i]; if (s && s.image) html = html.split("../" + r.sectionPaths[i]).join(s.image); });
+    if (win) { win.document.open(); win.document.write(html); win.document.close(); }
+  });
+
+  // ---------- Publish ----------
+  const ov = { el: $("overlay"), title: $("ovTitle"), text: $("ovText"), spin: $("ovSpin"), links: $("ovLinks") };
+  function overlay(state, title, text, links) {
+    ov.el.classList.add("is-active");
+    ov.spin.hidden = state !== "busy";
+    ov.title.textContent = title;
+    ov.text.innerHTML = text;
+    ov.links.innerHTML = "";
+    (links || []).forEach((l) => {
+      const a = document.createElement(l.href ? "a" : "button");
+      a.className = "btn" + (l.primary ? " btn--ink" : "");
+      a.textContent = l.label;
+      if (l.href) { a.href = l.href; a.target = "_blank"; a.rel = "noopener"; }
+      if (l.onClick) { a.type = "button"; a.addEventListener("click", l.onClick); }
+      ov.links.appendChild(a);
+    });
+  }
+  const closeOv = () => ov.el.classList.remove("is-active");
+
+  async function waitLive(url) {
+    if (location.origin !== SITE) return false;
+    const path = url.replace(SITE, "");
+    for (let i = 0; i < 40; i++) {
+      try {
+        const r = await fetch(path + "?check=" + Date.now(), { cache: "no-store" });
+        if (r.ok) return true;
+      } catch (e) {}
+      await new Promise((res) => setTimeout(res, 6000));
+    }
+    return false;
+  }
+
+  $("publishBtn").addEventListener("click", async () => {
+    if (busy) return;
+    const b = collect();
+    const errs = validate(b, true);
+    if (errs.length) return showMsg("bad", "<strong>Please complete:</strong><br>" + errs.map(esc).join("<br>"));
+    if (!$("setupCard").dataset.ready) return showMsg("bad", "Publishing is not connected yet. Complete <strong>Publishing setup</strong> at the top first.");
+    if (!confirm("Publish “" + b.title + "” live on buttercup.in now?")) return;
+
+    busy = true;
+    $("publishBtn").disabled = true;
+    overlay("busy", "Publishing…", "Uploading the blog and images to GitHub.");
+    let r;
+    try { r = await api("publish", { blog: b }); }
+    catch (e) { r = { success: false, error: "Could not reach the server. Check your internet and try again." }; }
+    busy = false;
+    $("publishBtn").disabled = false;
+
+    if (!r.success) {
+      overlay("error", "Not published", esc(r.error || "Something went wrong."), [{ label: "Close", onClick: closeOv, primary: true }]);
+      return;
+    }
+    overlay("busy", "Saved to GitHub ✓", "Hostinger is deploying the site now. This usually takes about 1 minute…");
+    const live = await waitLive(r.url);
+    const links = [
+      { label: "Open blog ↗", href: r.url, primary: true },
+      { label: "See in Blogs ↗", href: r.listing },
+      { label: "Write another", onClick: () => location.reload() }
+    ];
+    overlay("done", live ? "Blog is live 🎉" : "Published ✓",
+      (live ? "Your blog is live and added to the Blogs page." : "Saved to GitHub. It will be live on buttercup.in within 1–2 minutes.") +
+      "<br><span class='mono' style='display:inline-block;margin-top:10px'>Blogs total: " + r.total + "</span>", links);
+  });
+
+  // ---------- Start ----------
+  if (password) {
+    unlock().then((ok) => { if (!ok) $("gate").hidden = false; }).catch(() => { $("gate").hidden = false; });
+  } else {
+    $("gate").hidden = false;
+  }
+  window.addEventListener("beforeunload", (e) => {
+    const b = collect();
+    if (!busy && (b.title || b.intro) && !ov.el.classList.contains("is-active")) { e.preventDefault(); e.returnValue = ""; }
+  });
+})();
+</script>
+</body>
+</html>
