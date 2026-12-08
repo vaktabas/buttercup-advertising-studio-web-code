@@ -41,6 +41,7 @@
   <link rel="stylesheet" href="css/newhome-top.css?v=16" />
   <link rel="stylesheet" href="css/locomotive-scroll.css?v=1" />
   <link rel="stylesheet" href="css/seo-pages.css?v=4" />
+  <link rel="stylesheet" href="css/pages/branding-agency-india.css?v=2" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -199,7 +200,7 @@
 }
   </script>
 </head>
-<body class="bcp-page-body bcp-dark-hero" data-page="brandingagencyindia">
+<body class="bcp-page-body" data-page="brandingagencyindia">
   <div class="ox-nav-wrap at-top" id="oxNavWrap">
     <nav class="ox-nav" aria-label="Main Navigation">
       <a href="index.html" class="ox-brand" aria-label="Buttercup Advertising Studio">
@@ -964,247 +965,206 @@
     </div>
   </div>
 
-  <main id="bcpMain">
-    <section class="bcp-hero-dark">
-        <div class="bcp-wrap">
-          <nav class="bcp-crumb bcp-crumb--dark" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Branding Agency India</span></nav>
-          <div style="max-width:860px;">
-            <div class="bcp-kicker bcp-kicker--light">Pan-India · Gujarat · Metros · Global Exports</div>
-            <h1 class="bcp-h1 bcp-h1--white">A <em>Branding Agency India</em> Growth Brands Trust to Scale</h1>
-            <p class="bcp-lead bcp-lead--light">
+  <main id="bcpMain" class="bai">
+    <!-- HERO — split editorial headline + offset project collage -->
+    <section class="bai-hero">
+      <div class="bai-wrap">
+        <nav class="bai-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Branding Agency India</span></nav>
+        <div class="bai-hero__grid">
+          <div class="bai-hero__head">
+            <div class="bai-kicker">Pan-India · Gujarat · Metros · Global Exports</div>
+            <h1 class="bai-h1">A <em>Branding Agency India</em> Growth Brands Trust to Scale</h1>
+          </div>
+          <div class="bai-hero__side">
+            <p class="bai-lead">
               Scaling from a regional favorite to a national shelf leader—or winning buyers across London, Dubai, and New York—requires cultural insight plus global craft. Buttercup bridges local market truth with world-class brand systems.
             </p>
-            <div class="bcp-btn-row">
-              <a href="#quote-form" class="bcp-btn-emerald">Scope National Rebrand <span>→</span></a>
-              <a href="pages/case-studies/index.html" class="bcp-btn-outline-light">View Case Studies →</a>
-            </div>
-          </div>
-
-          <div class="bcp-shelf-strip">
-            <a href="projects/grabz.html" class="bcp-shelf-tile"><div class="bcp-shelf-tile__img"><img src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="Pan-India FMCG Snacks Branding" /></div><div class="bcp-shelf-tile__cap"><span>FMCG · Pan-India</span><strong>Grabz Snacks</strong></div></a>
-            <a href="projects/sunflex.html" class="bcp-shelf-tile"><div class="bcp-shelf-tile__img"><img src="images/case-studies/sunflex/Sunflex-1.jpg" alt="Global Export Industrial Branding India" /></div><div class="bcp-shelf-tile__cap"><span>B2B · Global Export</span><strong>Sunflex</strong></div></a>
-            <a href="projects/coin-dhan.html" class="bcp-shelf-tile"><div class="bcp-shelf-tile__img"><img src="images/project-coin-dhan.jpg" alt="FinTech SaaS Brand Identity India" /></div><div class="bcp-shelf-tile__cap"><span>FinTech · Digital</span><strong>Coin Dhan</strong></div></a>
-            <a href="projects/abode.html" class="bcp-shelf-tile"><div class="bcp-shelf-tile__img"><img src="images/project-abode.jpg" alt="Architectural Monograph Branding India" /></div><div class="bcp-shelf-tile__cap"><span>Architecture · Luxury</span><strong>Abode</strong></div></a>
-          </div>
-        </div>
-      </section>
-
-      
-    <section class="bcp-metrics-minimal">
-      <div class="bcp-wrap bcp-metrics-grid">
-        
-          <div class="bcp-metric-cell">
-            <strong>400+</strong>
-            <span>Pan-India & international brand launches executed across 12+ years</span>
-          </div>
-          <div class="bcp-metric-cell">
-            <strong>22+ Cities</strong>
-            <span>Active clients from Mumbai, Delhi & Bengaluru to Tier-2 industrial hubs</span>
-          </div>
-          <div class="bcp-metric-cell">
-            <strong>80+</strong>
-            <span>Product & service categories engineered for commercial sell-through</span>
-          </div>
-          <div class="bcp-metric-cell">
-            <strong>95%</strong>
-            <span>Long-term partner retention from seed launch to national expansion</span>
-          </div>
-      </div>
-    </section>
-
-      <section class="bcp-band bcp-band--cream">
-        <div class="bcp-wrap">
-          <div style="max-width:740px;margin-bottom:44px;">
-            <div class="bcp-kicker">Sector Mastery</div>
-            <h2 class="bcp-h2">Built for How <em>Indian &amp; Export Buyers</em> Actually Decide</h2>
-            <p class="bcp-lead" style="margin-bottom:0 !important;">Generic Western design rules often flop in Indian retail and B2B procurement. Select any sector below to see how we tailor brand systems.</p>
-          </div>
-          <div class="bcp-switcher">
-            <div class="bcp-switcher__stage">
-              <div class="bcp-switcher__img-wrap"><img id="bcpSwImg" src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="Pan-India Sector Preview" /></div>
-              <div class="bcp-switcher__meta">
-                <h3 id="bcpSwTitle">FMCG, Quick-Commerce &amp; Kirana</h3>
-                <p id="bcpSwDesc">High-velocity packaging architecture calibrated both for crowded kirana/supermarket racks and 150px Blinkit/Zepto mobile thumbnails.</p>
-                <a id="bcpSwLink" href="packaging-design-company-ahmedabad.php" class="bcp-btn-outline-light">Explore Packaging Services →</a>
-              </div>
-            </div>
-            <div class="bcp-switcher__rows" id="bcpSwList">
-              <button type="button" class="bcp-sw-row is-active" data-img="images/case-studies/grabz/02-BAS-Grabz.jpg" data-title="FMCG, Quick-Commerce & Kirana" data-desc="High-velocity packaging architecture calibrated both for crowded kirana/supermarket racks and 150px Blinkit/Zepto mobile thumbnails." data-href="packaging-design-company-ahmedabad.php" data-cta="Explore Packaging Services →">
-                <span class="bcp-sw-row__num">01</span><div><span class="bcp-sw-row__title">FMCG &amp; Quick-Commerce</span><span class="bcp-sw-row__sub">General Trade + Modern Retail + Amazon / Blinkit</span></div><span class="bcp-sw-row__arrow">↗</span>
-              </button>
-              <button type="button" class="bcp-sw-row" data-img="images/case-studies/sunflex/Sunflex-3.jpg" data-title="B2B Manufacturing & Global Exports" data-desc="Turning legacy engineering plants, ceramics, polymers & agro exporters into authoritative global brands built for Frankfurt, Dubai & US trade fairs." data-href="brochure-design-company-india.php" data-cta="Explore B2B Catalogues →">
-                <span class="bcp-sw-row__num">02</span><div><span class="bcp-sw-row__title">Manufacturing &amp; Export B2B</span><span class="bcp-sw-row__sub">Catalogues · Dealer Kits · Expo Booths</span></div><span class="bcp-sw-row__arrow">↗</span>
-              </button>
-              <button type="button" class="bcp-sw-row" data-img="images/kriaa-packaging-detail.jpg" data-title="Pharma, Ayurveda & Beauty D2C" data-desc="Clinical credibility meets tactile botanical warmth—engineered for dermatologists, pharmacies, Nykaa & direct consumer trust." data-href="pages/services/visual-identity/index.html" data-cta="Explore Visual Identity →">
-                <span class="bcp-sw-row__num">03</span><div><span class="bcp-sw-row__title">Pharma, Ayurveda &amp; Beauty</span><span class="bcp-sw-row__sub">Label Legibility · 3D CGI · D2C Storefronts</span></div><span class="bcp-sw-row__arrow">↗</span>
-              </button>
-              <button type="button" class="bcp-sw-row" data-img="images/project-coin-dhan.jpg" data-title="SaaS, FinTech & Funded Startups" data-desc="Crisp naming, dark/light product design systems, investor pitch decks, and conversion-focused interactive web platforms." data-href="webdesign-services-india.php" data-cta="Explore Web & UI/UX →">
-                <span class="bcp-sw-row__num">04</span><div><span class="bcp-sw-row__title">Tech, FinTech &amp; Startups</span><span class="bcp-sw-row__sub">Product UI · Pitch Decks · Rapid Launch Sprints</span></div><span class="bcp-sw-row__arrow">↗</span>
-              </button>
+            <div class="bai-btns">
+              <a href="#quote-form" class="bai-btn bai-btn--solid">Scope National Rebrand <span>→</span></a>
+              <a href="pages/case-studies/index.html" class="bai-btn bai-btn--ghost">View Case Studies →</a>
             </div>
           </div>
         </div>
-      </section>
 
-      
-    <section class="bcp-band bcp-band--white">
-      <div class="bcp-wrap">
-        <div style="max-width:740px;margin-bottom:52px;">
-          <div class="bcp-kicker">Scaling Principles</div>
-          <h2 class="bcp-h2">Four Ways We Help Indian Brands Win <em>Heart Share &amp; Market Share</em></h2>
-          <p class="bcp-lead" style="margin-bottom:0 !important;">Scaling nationwide breaks weak identities. Here is how we prepare brands for multi-state distribution and higher margins.</p>
-        </div>
-        <div>
-          
-            <div class="bcp-guide-row">
-              <div class="bcp-guide-row__num">01</div>
-              <h3>Balancing Tier-1 Minimalism With Tier-2/3 Clarity</h3>
-              <p class="bcp-guide-row__copy">Too ultra-minimal looks empty in regional wholesale; too noisy looks cheap in metro malls. We hit the exact visual balance that commands premium trust across both markets.</p>
-              <ul class="bcp-guide-row__bullets">
-                <li>Metro + Heartland Appeal</li><li>Clear Value Hierarchy</li><li>Appetite & Quality Cues</li>
-              </ul>
-            </div>
-            <div class="bcp-guide-row">
-              <div class="bcp-guide-row__num">02</div>
-              <h3>Distributor & Trade Credibility First</h3>
-              <p class="bcp-guide-row__copy">In India, retailers and C&F agents carry brands that look established and dependable. Authoritative catalogues, welcome kits, and signage unlock faster shelf placement.</p>
-              <ul class="bcp-guide-row__bullets">
-                <li>Distributor Pitch Assets</li><li>Point-of-Sale Signage</li><li>Dealer Price Lists</li>
-              </ul>
-            </div>
-            <div class="bcp-guide-row">
-              <div class="bcp-guide-row__num">03</div>
-              <h3>Consistent Multi-Vendor Production Specs</h3>
-              <p class="bcp-guide-row__copy">Your pouches print in Vapi, cartons in Sivakasi, and stall walls in Delhi. Precise Pantone, CMYK, and Safe-Grid guidelines stop quality drift everywhere.</p>
-              <ul class="bcp-guide-row__bullets">
-                <li>Master Print Rulebooks</li><li>Pantone Swatch Discipline</li><li>Editable Source Archives</li>
-              </ul>
-            </div>
-            <div class="bcp-guide-row">
-              <div class="bcp-guide-row__num">04</div>
-              <h3>Export-Ready Global Polish</h3>
-              <p class="bcp-guide-row__copy">Indian manufacturers make world-class goods—only dated packaging holds back international margins. We upgrade presentation to sit confidently beside European and US brands.</p>
-              <ul class="bcp-guide-row__bullets">
-                <li>Regulatory Compliance</li><li>Luxury Minimal Restraint</li><li>Global Digital Storefronts</li>
-              </ul>
-            </div>
+        <div class="bai-collage">
+          <a href="projects/grabz.html" class="bai-tile bai-tile--a"><img src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="Pan-India FMCG Snacks Branding" /><span class="bai-tile__cap"><small>FMCG · Pan-India</small>Grabz Snacks</span></a>
+          <a href="projects/sunflex.html" class="bai-tile bai-tile--b"><img src="images/case-studies/sunflex/Sunflex-1.jpg" alt="Global Export Industrial Branding India" /><span class="bai-tile__cap"><small>B2B · Global Export</small>Sunflex</span></a>
+          <a href="projects/coin-dhan.html" class="bai-tile bai-tile--c"><img src="images/project-coin-dhan.jpg" alt="FinTech SaaS Brand Identity India" /><span class="bai-tile__cap"><small>FinTech · Digital</small>Coin Dhan</span></a>
+          <a href="projects/abode.html" class="bai-tile bai-tile--d"><img src="images/project-abode.jpg" alt="Architectural Monograph Branding India" /><span class="bai-tile__cap"><small>Architecture · Luxury</small>Abode</span></a>
         </div>
       </div>
     </section>
 
-      <section class="bcp-band bcp-band--cream">
-        <div class="bcp-wrap">
-          <div class="bcp-kicker">Pan-India &amp; Global Delivery</div>
-          <h2 class="bcp-h2">Collaborating Smoothly Across <em>Every Indian Growth Corridor</em></h2>
-          <div class="bcp-geo-3col" style="margin-top:38px;">
-            <div class="bcp-geo-col"><h3>Western Commercial Belt</h3><p>Mumbai, Navi Mumbai, Pune, Ahmedabad, Surat, Vadodara, Rajkot, Morbi & Vapi — covering finance, D2C, pharma, ceramics, chemicals & textiles.</p></div>
-            <div class="bcp-geo-col"><h3>North &amp; South Metros</h3><p>Delhi NCR, Gurugram, Noida, Jaipur, Chandigarh, Bengaluru, Hyderabad, Chennai & Kochi — powering SaaS, healthcare, foods & real estate.</p></div>
-            <div class="bcp-geo-col"><h3>International Export Partners</h3><p>Dubai & Abu Dhabi (UAE), London (UK), New York & California (USA), Singapore & Australia via agile remote design sprints.</p></div>
+    <!-- METRICS — ticker-style numbers on emerald -->
+    <section class="bai-metrics" aria-label="Studio numbers">
+      <div class="bai-wrap bai-metrics__row">
+        <div class="bai-metric"><strong>400+</strong><span>Pan-India &amp; international brand launches executed across 12+ years</span></div>
+        <div class="bai-metric"><strong>22+ Cities</strong><span>Active clients from Mumbai, Delhi &amp; Bengaluru to Tier-2 industrial hubs</span></div>
+        <div class="bai-metric"><strong>80+</strong><span>Product &amp; service categories engineered for commercial sell-through</span></div>
+        <div class="bai-metric"><strong>95%</strong><span>Long-term partner retention from seed launch to national expansion</span></div>
+      </div>
+    </section>
+
+    <!-- SECTORS — big numbered index + framed preview -->
+    <section class="bai-sectors">
+      <div class="bai-wrap">
+        <header class="bai-sechead">
+          <div class="bai-kicker bai-kicker--dark">Sector Mastery</div>
+          <h2 class="bai-h2">Built for How <em>Indian &amp; Export Buyers</em> Actually Decide</h2>
+          <p class="bai-sub">Generic Western design rules often flop in Indian retail and B2B procurement. Select any sector below to see how we tailor brand systems.</p>
+        </header>
+        <div class="bai-switch">
+          <div class="bai-switch__list" id="bcpSwList">
+            <button type="button" class="bcp-sw-row bai-sw is-active" data-img="images/case-studies/grabz/02-BAS-Grabz.jpg" data-title="FMCG, Quick-Commerce & Kirana" data-desc="High-velocity packaging architecture calibrated both for crowded kirana/supermarket racks and 150px Blinkit/Zepto mobile thumbnails." data-href="packaging-design-company-ahmedabad.php" data-cta="Explore Packaging Services →">
+              <span class="bai-sw__num">01</span><span class="bai-sw__txt"><span class="bai-sw__title">FMCG &amp; Quick-Commerce</span><span class="bai-sw__sub">General Trade + Modern Retail + Amazon / Blinkit</span></span>
+            </button>
+            <button type="button" class="bcp-sw-row bai-sw" data-img="images/case-studies/sunflex/Sunflex-3.jpg" data-title="B2B Manufacturing & Global Exports" data-desc="Turning legacy engineering plants, ceramics, polymers & agro exporters into authoritative global brands built for Frankfurt, Dubai & US trade fairs." data-href="brochure-design-company-india.php" data-cta="Explore B2B Catalogues →">
+              <span class="bai-sw__num">02</span><span class="bai-sw__txt"><span class="bai-sw__title">Manufacturing &amp; Export B2B</span><span class="bai-sw__sub">Catalogues · Dealer Kits · Expo Booths</span></span>
+            </button>
+            <button type="button" class="bcp-sw-row bai-sw" data-img="images/kriaa-packaging-detail.jpg" data-title="Pharma, Ayurveda & Beauty D2C" data-desc="Clinical credibility meets tactile botanical warmth—engineered for dermatologists, pharmacies, Nykaa & direct consumer trust." data-href="pages/services/visual-identity/index.html" data-cta="Explore Visual Identity →">
+              <span class="bai-sw__num">03</span><span class="bai-sw__txt"><span class="bai-sw__title">Pharma, Ayurveda &amp; Beauty</span><span class="bai-sw__sub">Label Legibility · 3D CGI · D2C Storefronts</span></span>
+            </button>
+            <button type="button" class="bcp-sw-row bai-sw" data-img="images/project-coin-dhan.jpg" data-title="SaaS, FinTech & Funded Startups" data-desc="Crisp naming, dark/light product design systems, investor pitch decks, and conversion-focused interactive web platforms." data-href="webdesign-services-india.php" data-cta="Explore Web & UI/UX →">
+              <span class="bai-sw__num">04</span><span class="bai-sw__txt"><span class="bai-sw__title">Tech, FinTech &amp; Startups</span><span class="bai-sw__sub">Product UI · Pitch Decks · Rapid Launch Sprints</span></span>
+            </button>
           </div>
-        </div>
-      </section>
-    
-    <section class="bcp-band bcp-band--white" id="faq">
-      <div class="bcp-wrap bcp-faq-split">
-        <div class="bcp-faq-sticky">
-          <div class="bcp-kicker">Pan-India Studio FAQs</div>
-          <h2 class="bcp-h2">Scaling Your Brand Across <em>India</em> &amp; Exports</h2>
-          <p class="bcp-lead">Clear answers for national growth teams, D2C founders, and industrial directors.</p>
-          <div class="bcp-btn-row" style="margin-top:24px;">
-            <a href="#quote-form" class="bcp-btn-emerald">Start a Conversation <span>→</span></a>
-            <button type="button" class="bcp-btn-outline" data-action="open-ai">Ask Buttercup AI ✦</button>
-          </div>
-        </div>
-        <div class="bcp-faq-items">
-          
-            <details class="bcp-faq-item" open>
-              <summary>How does Buttercup serve clients seamlessly across Mumbai, Delhi NCR, Bengaluru, and abroad?</summary>
-              <div class="bcp-faq-item__ans">Our Ahmedabad headquarters powers sprints across India and exports via structured weekly video workshops, interactive Figma/3D review links, and physical print-sample couriers—so geography never slows creative speed.</div>
-            </details>
-            <details class="bcp-faq-item">
-              <summary>What industries does Branding Agency India specialize in?</summary>
-              <div class="bcp-faq-item__ans">Across 80+ sectors, we lead particularly deep work in FMCG & packaged foods, Ayurvedic & beauty D2C, industrial B2B manufacturing, architectural real estate, fine jewellery, ethical pharma, and FinTech/SaaS platforms.</div>
-            </details>
-            <details class="bcp-faq-item">
-              <summary>Can you upgrade a 20-year-old Indian family business for export & modern retail?</summary>
-              <div class="bcp-faq-item__ans">Yes. Legacy modernization is our sweet spot—keeping decades of distributor trust alive while sharpening logo precision, bilingual/clean packaging, and international website standards for US, UK & UAE buyers.</div>
-            </details>
-            <details class="bcp-faq-item">
-              <summary>Do we get both brand strategy and actual production execution from the same agency?</summary>
-              <div class="bcp-faq-item__ans">Yes—strategy, logo identity, packaging CAD die-lines, 3D CGI, brochures, and custom web engineering all stay aligned under one creative direction.</div>
-            </details>
+          <figure class="bai-switch__stage">
+            <div class="bai-switch__img"><img id="bcpSwImg" src="images/case-studies/grabz/02-BAS-Grabz.jpg" alt="Pan-India Sector Preview" /></div>
+            <figcaption class="bai-switch__meta">
+              <h3 id="bcpSwTitle">FMCG, Quick-Commerce &amp; Kirana</h3>
+              <p id="bcpSwDesc">High-velocity packaging architecture calibrated both for crowded kirana/supermarket racks and 150px Blinkit/Zepto mobile thumbnails.</p>
+              <a id="bcpSwLink" href="packaging-design-company-ahmedabad.php" class="bai-link">Explore Packaging Services →</a>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
-    
-    <section class="bcp-band bcp-band--cream" id="quote-form">
-      <div class="bcp-wrap">
-        <div class="bcp-brief-split">
-          <div>
-            <div class="bcp-kicker">National & Export Brief</div>
-            <h2 class="bcp-h2">Scale Your Brand Across <em>India</em> Next</h2>
-            <p class="bcp-lead">Share your current market footprint, expansion goals, and product/service lines for a custom branding scope.</p>
-            <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
-              <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
-              <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
-              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
-            </div>
-          </div>
-          <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Branding Agency India">
-            <div class="bcp-field"><label for="bfName">Your Name *</label><input id="bfName" type="text" required placeholder="Full name" /></div>
-            <div class="bcp-field"><label for="bfEmail">Work Email *</label><input id="bfEmail" type="email" required placeholder="name@company.com" /></div>
-            <div class="bcp-field"><label for="bfPhone">Phone / WhatsApp *</label><input id="bfPhone" type="tel" required placeholder="+91 98250 00000" /></div>
-            <div class="bcp-field"><label for="bfScope">Primary Objective</label><select id="bfScope"><option value="National Rebrand &amp; Identity System">National Rebrand & Identity System</option><option value="New Pan-India Product / D2C Launch">New Pan-India Product / D2C Launch</option><option value="Export-Ready Identity + Catalogue">Export-Ready Identity + Catalogue</option><option value="Packaging Line + 3D E-Commerce Suite">Packaging Line + 3D E-Commerce Suite</option><option value="Full-Stack Brand + Website Transformation">Full-Stack Brand + Website Transformation</option></select></div>
-            <div class="bcp-field is-full"><label for="bfMsg">Project Details & Timeline *</label><textarea id="bfMsg" required placeholder="Your company city, current brand stage, target states or export countries, and launch date..."></textarea></div>
-            <div class="bcp-field is-full"><button type="submit" class="bcp-submit-btn">Request Pan-India Proposal →</button></div>
-            <div id="bcpFormStatus" class="bcp-field is-full" style="display:none;padding:14px 18px;border-radius:12px;background:rgba(11,122,87,0.1);color:#0b7a57;font-size:14px;font-weight:500;"></div>
-          </form>
+
+    <!-- PRINCIPLES — 2×2 grid with oversized outline numerals -->
+    <section class="bai-principles">
+      <div class="bai-wrap">
+        <header class="bai-sechead bai-sechead--center">
+          <div class="bai-kicker bai-kicker--dark">Scaling Principles</div>
+          <h2 class="bai-h2">Four Ways We Help Indian Brands Win <em>Heart Share &amp; Market Share</em></h2>
+          <p class="bai-sub">Scaling nationwide breaks weak identities. Here is how we prepare brands for multi-state distribution and higher margins.</p>
+        </header>
+        <div class="bai-pgrid">
+          <article class="bai-p">
+            <span class="bai-p__num" aria-hidden="true">01</span>
+            <h3>Balancing Tier-1 Minimalism With Tier-2/3 Clarity</h3>
+            <p>Too ultra-minimal looks empty in regional wholesale; too noisy looks cheap in metro malls. We hit the exact visual balance that commands premium trust across both markets.</p>
+            <ul><li>Metro + Heartland Appeal</li><li>Clear Value Hierarchy</li><li>Appetite &amp; Quality Cues</li></ul>
+          </article>
+          <article class="bai-p">
+            <span class="bai-p__num" aria-hidden="true">02</span>
+            <h3>Distributor &amp; Trade Credibility First</h3>
+            <p>In India, retailers and C&amp;F agents carry brands that look established and dependable. Authoritative catalogues, welcome kits, and signage unlock faster shelf placement.</p>
+            <ul><li>Distributor Pitch Assets</li><li>Point-of-Sale Signage</li><li>Dealer Price Lists</li></ul>
+          </article>
+          <article class="bai-p">
+            <span class="bai-p__num" aria-hidden="true">03</span>
+            <h3>Consistent Multi-Vendor Production Specs</h3>
+            <p>Your pouches print in Vapi, cartons in Sivakasi, and stall walls in Delhi. Precise Pantone, CMYK, and Safe-Grid guidelines stop quality drift everywhere.</p>
+            <ul><li>Master Print Rulebooks</li><li>Pantone Swatch Discipline</li><li>Editable Source Archives</li></ul>
+          </article>
+          <article class="bai-p">
+            <span class="bai-p__num" aria-hidden="true">04</span>
+            <h3>Export-Ready Global Polish</h3>
+            <p>Indian manufacturers make world-class goods—only dated packaging holds back international margins. We upgrade presentation to sit confidently beside European and US brands.</p>
+            <ul><li>Regulatory Compliance</li><li>Luxury Minimal Restraint</li><li>Global Digital Storefronts</li></ul>
+          </article>
         </div>
       </div>
     </section>
-    
-    <section class="bcp-band bcp-band--cream" style="padding-top:56px;padding-bottom:72px;">
-      <div class="bcp-wrap">
-        <div class="bcp-kicker">Explore More Buttercup Pages</div>
-        <div class="bcp-related-strip">
-          
-            <a href="branding-agency-ahmedabad.php" class="bcp-related-card">
-              <span>Branding Agency Ahmedabad</span>
-              <span>→</span>
-            </a>
-            <a href="brand-naming-agency-india.php" class="bcp-related-card">
-              <span>Branding Name Creation</span>
-              <span>→</span>
-            </a>
-            <a href="logo-design-agency-india.php" class="bcp-related-card">
-              <span>Logo Design Services India</span>
-              <span>→</span>
-            </a>
-            <a href="packaging-design-company-ahmedabad.php" class="bcp-related-card">
-              <span>Packaging Design Services India</span>
-              <span>→</span>
-            </a>
-            <a href="brochure-design-company-india.php" class="bcp-related-card">
-              <span>Brochure Design Company India</span>
-              <span>→</span>
-            </a>
-            <a href="graphic-design-company-india.php" class="bcp-related-card">
-              <span>Graphic Design Company India</span>
-              <span>→</span>
-            </a>
-            <a href="graphic-design-company-in-india.php" class="bcp-related-card">
-              <span>Graphic Design Services India</span>
-              <span>→</span>
-            </a>
-            <a href="career.php" class="bcp-related-card">
-              <span>Career</span>
-              <span>→</span>
-            </a>
-            <a href="sitemap.php" class="bcp-related-card">
-              <span>Sitemap</span>
-              <span>→</span>
-            </a>
+
+    <!-- CORRIDORS — route-line timeline -->
+    <section class="bai-route">
+      <div class="bai-wrap">
+        <header class="bai-sechead">
+          <div class="bai-kicker">Pan-India &amp; Global Delivery</div>
+          <h2 class="bai-h2 bai-h2--light">Collaborating Smoothly Across <em>Every Indian Growth Corridor</em></h2>
+        </header>
+        <ol class="bai-route__line">
+          <li class="bai-stop"><span class="bai-stop__dot" aria-hidden="true"></span><h3>Western Commercial Belt</h3><p>Mumbai, Navi Mumbai, Pune, Ahmedabad, Surat, Vadodara, Rajkot, Morbi &amp; Vapi — covering finance, D2C, pharma, ceramics, chemicals &amp; textiles.</p></li>
+          <li class="bai-stop"><span class="bai-stop__dot" aria-hidden="true"></span><h3>North &amp; South Metros</h3><p>Delhi NCR, Gurugram, Noida, Jaipur, Chandigarh, Bengaluru, Hyderabad, Chennai &amp; Kochi — powering SaaS, healthcare, foods &amp; real estate.</p></li>
+          <li class="bai-stop"><span class="bai-stop__dot" aria-hidden="true"></span><h3>International Export Partners</h3><p>Dubai &amp; Abu Dhabi (UAE), London (UK), New York &amp; California (USA), Singapore &amp; Australia via agile remote design sprints.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ — centred single column -->
+    <section class="bai-faq" id="faq">
+      <div class="bai-wrap bai-faq__wrap">
+        <header class="bai-sechead bai-sechead--center">
+          <div class="bai-kicker bai-kicker--dark">Pan-India Studio FAQs</div>
+          <h2 class="bai-h2">Scaling Your Brand Across <em>India</em> &amp; Exports</h2>
+          <p class="bai-sub">Clear answers for national growth teams, D2C founders, and industrial directors.</p>
+        </header>
+        <div class="bai-faq__list">
+          <details class="bai-q" open>
+            <summary>How does Buttercup serve clients seamlessly across Mumbai, Delhi NCR, Bengaluru, and abroad?</summary>
+            <div class="bai-q__a">Our Ahmedabad headquarters powers sprints across India and exports via structured weekly video workshops, interactive Figma/3D review links, and physical print-sample couriers—so geography never slows creative speed.</div>
+          </details>
+          <details class="bai-q">
+            <summary>What industries does Branding Agency India specialize in?</summary>
+            <div class="bai-q__a">Across 80+ sectors, we lead particularly deep work in FMCG &amp; packaged foods, Ayurvedic &amp; beauty D2C, industrial B2B manufacturing, architectural real estate, fine jewellery, ethical pharma, and FinTech/SaaS platforms.</div>
+          </details>
+          <details class="bai-q">
+            <summary>Can you upgrade a 20-year-old Indian family business for export &amp; modern retail?</summary>
+            <div class="bai-q__a">Yes. Legacy modernization is our sweet spot—keeping decades of distributor trust alive while sharpening logo precision, bilingual/clean packaging, and international website standards for US, UK &amp; UAE buyers.</div>
+          </details>
+          <details class="bai-q">
+            <summary>Do we get both brand strategy and actual production execution from the same agency?</summary>
+            <div class="bai-q__a">Yes—strategy, logo identity, packaging CAD die-lines, 3D CGI, brochures, and custom web engineering all stay aligned under one creative direction.</div>
+          </details>
         </div>
+        <div class="bai-btns bai-btns--center">
+          <a href="#quote-form" class="bai-btn bai-btn--dark">Start a Conversation <span>→</span></a>
+          <button type="button" class="bai-btn bai-btn--line" data-action="open-ai">Ask Buttercup AI ✦</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRIEF — emerald band with floating form card -->
+    <section class="bai-brief" id="quote-form">
+      <div class="bai-wrap bai-brief__grid">
+        <div class="bai-brief__copy">
+          <div class="bai-kicker">National &amp; Export Brief</div>
+          <h2 class="bai-h2 bai-h2--light">Scale Your Brand Across <em>India</em> Next</h2>
+          <p class="bai-lead">Share your current market footprint, expansion goals, and product/service lines for a custom branding scope.</p>
+          <dl class="bai-contact">
+            <div><dt>Direct Email</dt><dd><a href="mailto:info@buttercup.in">info@buttercup.in</a></dd></div>
+            <div><dt>Phone / WhatsApp</dt><dd><a href="tel:+919925034404">+91 99250 34404</a></dd></div>
+            <div><dt>Studio</dt><dd>Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</dd></div>
+          </dl>
+        </div>
+        <form class="bai-form" id="bcpBriefForm" data-page-context="Branding Agency India">
+          <div class="bai-field"><label for="bfName">Your Name *</label><input id="bfName" type="text" required placeholder="Full name" /></div>
+          <div class="bai-field"><label for="bfEmail">Work Email *</label><input id="bfEmail" type="email" required placeholder="name@company.com" /></div>
+          <div class="bai-field"><label for="bfPhone">Phone / WhatsApp *</label><input id="bfPhone" type="tel" required placeholder="+91 98250 00000" /></div>
+          <div class="bai-field"><label for="bfScope">Primary Objective</label><select id="bfScope"><option value="National Rebrand &amp; Identity System">National Rebrand &amp; Identity System</option><option value="New Pan-India Product / D2C Launch">New Pan-India Product / D2C Launch</option><option value="Export-Ready Identity + Catalogue">Export-Ready Identity + Catalogue</option><option value="Packaging Line + 3D E-Commerce Suite">Packaging Line + 3D E-Commerce Suite</option><option value="Full-Stack Brand + Website Transformation">Full-Stack Brand + Website Transformation</option></select></div>
+          <div class="bai-field is-full"><label for="bfMsg">Project Details &amp; Timeline *</label><textarea id="bfMsg" required placeholder="Your company city, current brand stage, target states or export countries, and launch date..."></textarea></div>
+          <div class="bai-field is-full"><button type="submit" class="bai-submit">Request Pan-India Proposal →</button></div>
+          <div id="bcpFormStatus" class="bai-field is-full bai-status" style="display:none;"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- RELATED — inline link cloud -->
+    <section class="bai-related">
+      <div class="bai-wrap">
+        <div class="bai-kicker bai-kicker--dark">Explore More Buttercup Pages</div>
+        <nav class="bai-related__links" aria-label="Related pages">
+          <a href="branding-agency-ahmedabad.php">Branding Agency Ahmedabad</a>
+          <a href="brand-naming-agency-india.php">Branding Name Creation</a>
+          <a href="logo-design-agency-india.php">Logo Design Services India</a>
+          <a href="packaging-design-company-ahmedabad.php">Packaging Design Services India</a>
+          <a href="brochure-design-company-india.php">Brochure Design Company India</a>
+          <a href="graphic-design-company-india.php">Graphic Design Company India</a>
+          <a href="graphic-design-company-in-india.php">Graphic Design Services India</a>
+          <a href="career.php">Career</a>
+          <a href="sitemap.php">Sitemap</a>
+        </nav>
       </div>
     </section>
   </main>

@@ -41,6 +41,7 @@
   <link rel="stylesheet" href="css/newhome-top.css?v=16" />
   <link rel="stylesheet" href="css/locomotive-scroll.css?v=1" />
   <link rel="stylesheet" href="css/seo-pages.css?v=4" />
+  <link rel="stylesheet" href="css/pages/bcp-white.css?v=1" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -948,7 +949,7 @@
     </div>
   </div>
 
-  <main id="bcpMain">
+  <main id="bcpMain" class="bw pal-teal t-italic i-arch k-pill s-inset m-center g-tint f-shadow r-pills">
     <section class="bcp-hero-split" style="padding-bottom:76px;">
         <div class="bcp-wrap">
           <nav class="bcp-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Career</span></nav>

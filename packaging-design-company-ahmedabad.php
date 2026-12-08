@@ -41,6 +41,7 @@
   <link rel="stylesheet" href="css/newhome-top.css?v=16" />
   <link rel="stylesheet" href="css/locomotive-scroll.css?v=1" />
   <link rel="stylesheet" href="css/seo-pages.css?v=4" />
+  <link rel="stylesheet" href="css/pages/bcp-white.css?v=1" />
   <link rel="stylesheet" href="css/ai-assistant.css?v=125" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="css/editor.css?v=8" media="print" onload="this.media='all'" />
 
@@ -199,7 +200,7 @@
 }
   </script>
 </head>
-<body class="bcp-page-body bcp-dark-hero" data-page="packaging-design-services-india">
+<body class="bcp-page-body" data-page="packaging-design-services-india">
   <div class="ox-nav-wrap at-top" id="oxNavWrap">
     <nav class="ox-nav" aria-label="Main Navigation">
       <a href="index.html" class="ox-brand" aria-label="Buttercup Advertising Studio">
@@ -964,7 +965,7 @@
     </div>
   </div>
 
-  <main id="bcpMain">
+  <main id="bcpMain" class="bw pal-ochre h-center h-tint i-frame b-acc m-acc g-tint q-tint f-tint r-pills s-frame">
     <section class="bcp-hero-dark">
         <div class="bcp-wrap">
           <nav class="bcp-crumb bcp-crumb--dark" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Packaging Design Services India</span></nav>
