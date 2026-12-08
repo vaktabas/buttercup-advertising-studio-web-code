@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Manage Blogs · Buttercup Studio</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --paper:#fff; --linen:#faf8f4; --tint:#f3eee6; --ink:#1c1b19; --muted:#77726a; --line:rgba(28,27,25,.1); --acc:#9c8468; --bad:#b4483c; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--linen); color: var(--ink); font: 15px/1.6 Inter, system-ui, sans-serif; }
+    .mono { font-family: "Geist Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+    h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 300; margin: 0; }
+    .top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px clamp(16px, 4vw, 48px); background: rgba(250,248,244,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .top img { height: 28px; filter: brightness(0); }
+    .top nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 500 14px Inter, sans-serif; cursor: pointer; text-decoration: none; transition: background .2s, border-color .2s, color .2s; }
+    .btn:hover { border-color: var(--acc); color: var(--acc); }
+    .btn--ink { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn--ink:hover { background: var(--acc); border-color: var(--acc); color: #fff; }
+    .btn--danger { color: var(--bad); border-color: rgba(180,72,60,.3); }
+    .btn--danger:hover { background: var(--bad); color: #fff; border-color: var(--bad); }
+    .btn--sm { padding: 7px 14px; font-size: 13px; }
+    .btn[disabled] { opacity: .5; pointer-events: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: clamp(28px, 5vw, 56px) clamp(16px, 4vw, 32px) 80px; }
+    .hero { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+    .hero h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.05; margin-top: 10px; }
+    .hero h1 em { color: var(--acc); }
+    .search { padding: 12px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); font: 15px Inter, sans-serif; min-width: 260px; outline: none; }
+    .search:focus { border-color: var(--acc); }
+    .list { display: grid; gap: 12px; }
+    .row { display: grid; grid-template-columns: 46px 120px 1fr auto; gap: 18px; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 14px 18px 14px 14px; }
+    .row__num { font-family: Fraunces, serif; font-size: 22px; color: var(--acc); text-align: center; }
+    .row__img { width: 120px; aspect-ratio: 16/10; border-radius: 10px; object-fit: cover; background: var(--tint); display: block; }
+    .row__title { font-family: Fraunces, serif; font-size: 19px; line-height: 1.25; }
+    .row__meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .row__tools { display: flex; gap: 8px; }
+    .empty, .loading { text-align: center; color: var(--muted); padding: 60px 0; }
+    .msg { display: none; margin-bottom: 16px; padding: 14px 16px; border-radius: 14px; font-size: 14px; }
+    .msg.is-visible { display: block; }
+    .msg.ok { background: #eef5ef; color: #2f5a39; }
+    .msg.bad { background: #fbeeec; color: #8a2f25; }
+    .gate { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: clamp(22px, 3vw, 34px); }
+    .gate .card { width: min(420px, 100%); text-align: center; }
+    .gate h1 { font-size: 32px; margin: 8px 0; }
+    .gate p { color: var(--muted); margin: 0 0 20px; }
+    .gate form { display: grid; gap: 12px; }
+    .gate input { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--linen); font: 15px Inter, sans-serif; outline: none; }
+    .err { color: var(--bad); font-size: 13px; min-height: 18px; }
+    .overlay { position: fixed; inset: 0; z-index: 50; display: none; place-items: center; background: rgba(28,27,25,.35); backdrop-filter: blur(4px); padding: 20px; }
+    .overlay.is-active { display: grid; }
+    .overlay .card { width: min(500px, 100%); text-align: center; }
+    .overlay h2 { font-size: 26px; }
+    .overlay p { color: var(--muted); margin: 10px 0 18px; }
+    .overlay input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--linen); font: 15px Inter, sans-serif; margin-bottom: 14px; outline: none; }
+    .overlay .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .spinner { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--tint); border-top-color: var(--acc); margin: 6px auto 16px; animation: spin 1s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    [hidden] { display: none !important; }
+    @media (max-width: 720px) {
+      .row { grid-template-columns: 90px 1fr; }
+      .row__num { display: none; }
+      .row__img { width: 90px; }
+      .row__tools { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="gate" id="gate" hidden>
+    <div class="card">
+      <div class="mono">Buttercup Studio · Manage Blogs</div>
+      <h1>Enter <em>password</em></h1>
+      <p>Only the studio team can delete blogs.</p>
+      <form id="gateForm" autocomplete="off">
+        <input type="password" id="gatePw" placeholder="Studio password" aria-label="Password">
+        <div class="err" id="gateErr"></div>
+        <button class="btn btn--ink" type="submit">Unlock →</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="app" hidden>
+    <header class="top">
+      <a href="/index.html"><img src="/images/gravity/bas-sign-board.png" alt="Buttercup"></a>
+      <nav>
+        <a class="btn btn--sm" href="/admin/blog-editor.html">+ New blog</a>
+        <a class="btn btn--sm" href="/pages/blogs/" target="_blank" rel="noopener">View blogs ↗</a>
+        <button class="btn btn--sm" type="button" id="logoutBtn">Lock</button>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="hero">
+        <div>
+          <div class="mono">All articles · <span id="count">…</span></div>
+          <h1>Manage <em>blogs</em></h1>
+        </div>
+        <input class="search" id="search" type="search" placeholder="Search blogs…" aria-label="Search blogs">
+      </div>
+      <div class="msg" id="msg"></div>
+      <div class="list" id="list"><div class="loading">Loading blogs…</div></div>
+    </main>
+  </div>
+
+  <div class="overlay" id="confirmOv" role="dialog" aria-modal="true">
+    <div class="card">
+      <div id="confirmBody">
+        <div class="mono" style="color:var(--bad)">Delete blog</div>
+        <h2 style="margin-top:8px;">Are you sure?</h2>
+        <p id="confirmText"></p>
+        <input type="text" id="confirmInput" placeholder="Type DELETE to confirm" autocomplete="off">
+        <div class="actions">
+          <button class="btn" type="button" id="confirmCancel">Cancel</button>
+          <button class="btn btn--danger" type="button" id="confirmGo" disabled>Delete permanently</button>
+        </div>
+      </div>
+      <div id="confirmBusy" hidden>
+        <div class="spinner"></div>
+        <h2 id="busyTitle">Deleting…</h2>
+        <p id="busyText">Removing the blog from GitHub and the Blogs page.</p>
+        <div class="actions" id="busyActions"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function () {
+  "use strict";
+  const API = "/api/blog-publish.php";
+  const AUTH_KEY = "btr_admin_auth";
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  let password = sessionStorage.getItem(AUTH_KEY) || "";
+  let blogs = [];
+  let target = null;
+
+  async function api(action, extra) {
+    const res = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.assign({ action, password }, extra || {})) });
+    let data = {};
+    try { data = await res.json(); } catch (e) { data = { success: false, error: "Server returned an invalid response (HTTP " + res.status + ")." }; }
+    data.httpStatus = res.status;
+    return data;
+  }
+
+  function showMsg(type, text) { const m = $("msg"); m.className = "msg is-visible " + type; m.textContent = text; }
+
+  async function load() {
+    const r = await api("list");
+    if (r.httpStatus === 403) return false;
+    $("gate").hidden = true; $("app").hidden = false;
+    if (!r.success) { $("list").innerHTML = '<div class="empty">' + esc(r.error) + "</div>"; return true; }
+    blogs = r.blogs || [];
+    render();
+    return true;
+  }
+
+  function render() {
+    const q = $("search").value.trim().toLowerCase();
+    const shown = blogs.map((b, i) => Object.assign({ n: i + 1 }, b)).filter((b) => !q || (b.title + " " + b.category).toLowerCase().includes(q));
+    $("count").textContent = blogs.length + " blogs";
+    if (!shown.length) { $("list").innerHTML = '<div class="empty">No blogs found.</div>'; return; }
+    $("list").innerHTML = shown.map((b) => `
+      <div class="row">
+        <div class="row__num">${String(b.n).padStart(2, "0")}</div>
+        <img class="row__img" src="/${esc(b.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div>
+          <div class="row__title">${esc(b.title)}</div>
+          <div class="row__meta">${esc(b.category)} · ${esc(b.date)} · ${esc(b.read_time)}</div>
+        </div>
+        <div class="row__tools">
+          <a class="btn btn--sm" href="/blogs/${esc(b.slug)}.html" target="_blank" rel="noopener">View ↗</a>
+          <button class="btn btn--sm btn--danger" type="button" data-del="${esc(b.slug)}">Delete</button>
+        </div>
+      </div>`).join("");
+  }
+  $("search").addEventListener("input", render);
+
+  // ---- Delete flow ----
+  const ov = $("confirmOv");
+  function openConfirm(slug) {
+    target = blogs.find((b) => b.slug === slug);
+    if (!target) return;
+    if (blogs.length <= 1) { showMsg("bad", "You cannot delete the last blog."); return; }
+    $("confirmText").innerHTML = "“" + esc(target.title) + "” will be removed from the website, the Blogs page and the sitemap.";
+    $("confirmInput").value = "";
+    $("confirmGo").disabled = true;
+    $("confirmBody").hidden = false; $("confirmBusy").hidden = true;
+    ov.classList.add("is-active");
+    setTimeout(() => $("confirmInput").focus(), 50);
+  }
+  function closeConfirm() { ov.classList.remove("is-active"); target = null; }
+  $("list").addEventListener("click", (e) => { const b = e.target.closest("[data-del]"); if (b) openConfirm(b.getAttribute("data-del")); });
+  $("confirmInput").addEventListener("input", () => { $("confirmGo").disabled = $("confirmInput").value.trim().toUpperCase() !== "DELETE"; });
+  $("confirmCancel").addEventListener("click", closeConfirm);
+  ov.addEventListener("click", (e) => { if (e.target === ov && $("confirmBusy").hidden) closeConfirm(); });
+
+  $("confirmGo").addEventListener("click", async () => {
+    if (!target) return;
+    const t = target;
+    $("confirmBody").hidden = true; $("confirmBusy").hidden = false;
+    $("busyTitle").textContent = "Deleting…";
+    $("busyText").textContent = "Removing the blog from GitHub and the Blogs page.";
+    $("busyActions").innerHTML = "";
+    ov.querySelector(".spinner").hidden = false;
+    let r;
+    try { r = await api("delete", { slug: t.slug }); } catch (e) { r = { success: false, error: "Could not reach the server." }; }
+    ov.querySelector(".spinner").hidden = true;
+    const close = document.createElement("button");
+    close.className = "btn btn--ink"; close.type = "button"; close.textContent = "Done";
+    close.addEventListener("click", closeConfirm);
+    $("busyActions").appendChild(close);
+    if (r.success) {
+      blogs = blogs.filter((b) => b.slug !== t.slug);
+      render();
+      $("busyTitle").textContent = "Deleted ✓";
+      $("busyText").textContent = "“" + t.title + "” is removed. The live website updates in about 1–2 minutes. Blogs left: " + r.total + ".";
+    } else {
+      $("busyTitle").textContent = "Not deleted";
+      $("busyText").textContent = r.error || "Something went wrong.";
+    }
+  });
+
+  // ---- Gate ----
+  $("gateForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    password = $("gatePw").value.trim();
+    $("gateErr").textContent = "";
+    if (!password) { $("gateErr").textContent = "Please enter the password."; return; }
+    try {
+      if (await load()) sessionStorage.setItem(AUTH_KEY, password);
+      else { $("gateErr").textContent = "Incorrect password."; $("gatePw").value = ""; }
+    } catch (err) { $("gateErr").textContent = "Could not reach the server."; }
+  });
+  $("logoutBtn").addEventListener("click", () => { sessionStorage.removeItem(AUTH_KEY); location.reload(); });
+
+  if (password) load().then((ok) => { if (!ok) $("gate").hidden = false; }).catch(() => { $("gate").hidden = false; });
+  else $("gate").hidden = false;
+})();
+</script>
+</body>
+</html>

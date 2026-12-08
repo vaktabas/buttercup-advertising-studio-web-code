@@ -48,7 +48,33 @@
     .drop:hover { border-color: var(--acc); }
     .drop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .drop input { display: none; }
-    .drop__clear { position: absolute; top: 10px; right: 10px; z-index: 2; }
+    .drop__tools { position: absolute; top: 10px; right: 10px; z-index: 2; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+    .crop { position: fixed; inset: 0; z-index: 60; display: none; background: rgba(28,27,25,.55); backdrop-filter: blur(6px); padding: clamp(10px, 3vw, 28px); overflow: auto; }
+    .crop.is-active { display: block; }
+    .crop__box { max-width: 940px; margin: 0 auto; background: var(--paper); border-radius: 22px; padding: clamp(16px, 2.6vw, 26px); }
+    .crop__head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+    .crop__head h2 { font-size: 22px; }
+    .crop__stage { display: grid; place-items: center; background: repeating-conic-gradient(#f1ede6 0 25%, #fbf9f6 0 50%) 0 0 / 22px 22px; border-radius: 14px; padding: 14px; }
+    .crop__frame { position: relative; line-height: 0; box-shadow: 0 0 0 1px rgba(28,27,25,.15), 0 18px 40px rgba(28,27,25,.12); }
+    .crop__frame canvas { display: block; cursor: grab; touch-action: none; }
+    .crop__frame canvas:active { cursor: grabbing; }
+    .crop__frame::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(to right, transparent calc(33.33% - .5px), rgba(255,255,255,.55) calc(33.33% - .5px), rgba(255,255,255,.55) calc(33.33% + .5px), transparent calc(33.33% + .5px), transparent calc(66.66% - .5px), rgba(255,255,255,.55) calc(66.66% - .5px), rgba(255,255,255,.55) calc(66.66% + .5px), transparent calc(66.66% + .5px)),
+                  linear-gradient(to bottom, transparent calc(33.33% - .5px), rgba(255,255,255,.55) calc(33.33% - .5px), rgba(255,255,255,.55) calc(33.33% + .5px), transparent calc(33.33% + .5px), transparent calc(66.66% - .5px), rgba(255,255,255,.55) calc(66.66% - .5px), rgba(255,255,255,.55) calc(66.66% + .5px), transparent calc(66.66% + .5px)); }
+    .crop__hint { text-align: center; color: var(--muted); font-size: 12.5px; margin: 10px 0 4px; }
+    .crop__ctrls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; margin-top: 14px; }
+    .crop__ctrl label { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+    .crop__ctrl input[type=range] { width: 100%; accent-color: var(--ink); }
+    .crop__aspects { display: flex; gap: 6px; flex-wrap: wrap; }
+    .crop__aspects .btn.is-on { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .crop__foot { display: flex; justify-content: space-between; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    .pv { position: fixed; inset: 0; z-index: 55; display: none; flex-direction: column; background: var(--paper); }
+    .pv.is-active { display: flex; }
+    .pv__bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px clamp(12px, 3vw, 28px); border-bottom: 1px solid var(--line); background: var(--linen); flex-wrap: wrap; }
+    .pv__bar .group { display: flex; gap: 8px; align-items: center; }
+    .pv iframe { flex: 1; width: 100%; border: 0; background: #fff; transition: width .25s ease; margin: 0 auto; }
+    .pv.is-mobile iframe { width: 390px; max-width: 100%; border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+    @media (max-width: 720px) { .crop__ctrls { grid-template-columns: 1fr; } }
     .drop.is-invalid { border-color: var(--bad); }
     .section { border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 14px; background: var(--paper); }
     .section__bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 8px; }
@@ -212,7 +238,7 @@
     </main>
 
     <div class="sticky-actions">
-      <button class="btn" type="button" id="previewBtn">Preview</button>
+      <button class="btn" type="button" id="previewBtn">👁 Preview</button>
       <button class="btn btn--ink" type="button" id="publishBtn">Publish blog →</button>
     </div>
 
@@ -225,6 +251,56 @@
       </div>
     </div>
   </div>
+
+<!-- CROP & ADJUST -->
+<div class="crop" id="cropOv" role="dialog" aria-modal="true" aria-labelledby="cropTitle">
+  <div class="crop__box">
+    <div class="crop__head">
+      <h2 id="cropTitle">Crop &amp; adjust image</h2>
+      <div class="crop__aspects">
+        <button class="btn btn--sm" type="button" data-aspect="16:9">16:9 Wide</button>
+        <button class="btn btn--sm" type="button" data-aspect="4:3">4:3</button>
+        <button class="btn btn--sm" type="button" data-aspect="1:1">1:1 Square</button>
+        <button class="btn btn--sm" type="button" data-aspect="3:4">3:4 Tall</button>
+        <button class="btn btn--sm" type="button" data-aspect="orig">Original</button>
+      </div>
+    </div>
+    <div class="crop__stage" id="cropStage"><div class="crop__frame"><canvas id="cropCanvas"></canvas></div></div>
+    <div class="crop__hint">Drag the image to move it · scroll or use Zoom to resize</div>
+    <div class="crop__ctrls">
+      <div class="crop__ctrl"><label for="cropZoom"><span>Zoom</span></label><input type="range" id="cropZoom" min="1" max="4" step="0.01" value="1"></div>
+      <div class="crop__ctrl"><label for="cropBright"><span>Brightness</span></label><input type="range" id="cropBright" min="0.5" max="1.5" step="0.01" value="1"></div>
+      <div class="crop__ctrl"><label for="cropContrast"><span>Contrast</span></label><input type="range" id="cropContrast" min="0.5" max="1.5" step="0.01" value="1"></div>
+      <div class="crop__ctrl"><label for="cropSat"><span>Saturation</span></label><input type="range" id="cropSat" min="0" max="2" step="0.01" value="1"></div>
+    </div>
+    <div class="crop__foot">
+      <div style="display:flex; gap:8px;">
+        <button class="btn" type="button" id="cropRotate">⟳ Rotate</button>
+        <button class="btn" type="button" id="cropReset">Reset</button>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <button class="btn" type="button" id="cropCancel">Cancel</button>
+        <button class="btn btn--ink" type="button" id="cropApply">Use this image</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PREVIEW -->
+<div class="pv" id="pvOv" role="dialog" aria-modal="true" aria-label="Blog preview">
+  <div class="pv__bar">
+    <div class="group"><span class="mono">Preview · not published yet</span></div>
+    <div class="group">
+      <button class="btn btn--sm" type="button" id="pvDesktop">Desktop</button>
+      <button class="btn btn--sm" type="button" id="pvMobile">Mobile</button>
+    </div>
+    <div class="group">
+      <button class="btn btn--sm" type="button" id="pvClose">← Back to editing</button>
+      <button class="btn btn--sm btn--ink" type="button" id="pvPublish">Publish blog →</button>
+    </div>
+  </div>
+  <iframe id="pvFrame" title="Blog preview"></iframe>
+</div>
 
 <template id="sectionTpl">
   <div class="section">
@@ -320,53 +396,161 @@
     if (r.success) { $("tokenInput").value = ""; renderSetup({ success: true, configured: true }); }
   });
 
-  // ---------- Images (compressed in the browser) ----------
-  function compress(file) {
+  // ---------- Images: crop + adjust (all in the browser) ----------
+  function loadFile(file) {
     return new Promise((resolve, reject) => {
       if (!/^image\/(jpeg|png|webp)$/.test(file.type)) return reject(new Error("Please choose a JPG, PNG or WebP image."));
+      if (file.size > 25 * 1024 * 1024) return reject(new Error("This image is too large (max 25 MB)."));
       const url = URL.createObjectURL(file);
       const img = new Image();
-      img.onload = () => {
-        const max = 1800;
-        const scale = Math.min(1, max / Math.max(img.width, img.height));
-        const c = document.createElement("canvas");
-        c.width = Math.round(img.width * scale);
-        c.height = Math.round(img.height * scale);
-        const ctx = c.getContext("2d");
-        ctx.fillStyle = "#fff";
-        ctx.fillRect(0, 0, c.width, c.height);
-        ctx.drawImage(img, 0, 0, c.width, c.height);
-        URL.revokeObjectURL(url);
-        resolve(c.toDataURL("image/jpeg", 0.84));
-      };
+      img.onload = () => resolve(img);
       img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("This image could not be opened.")); };
       img.src = url;
     });
   }
-  function bindDrop(drop, input, onChange) {
+
+  const Crop = (function () {
+    const ov = $("cropOv"), cv = $("cropCanvas"), ctx = cv.getContext("2d"), stage = $("cropStage");
+    const zoomEl = $("cropZoom"), bEl = $("cropBright"), cEl = $("cropContrast"), sEl = $("cropSat");
+    let st = null, done = null, drag = null;
+    const ASPECTS = { "16:9": 16 / 9, "4:3": 4 / 3, "1:1": 1, "3:4": 3 / 4, "orig": 0 };
+
+    function dims() { const odd = st.rot % 2 === 1; return { w: odd ? st.img.height : st.img.width, h: odd ? st.img.width : st.img.height }; }
+    function aspect() { if (st.aspectKey !== "orig") return ASPECTS[st.aspectKey]; const d = dims(); return d.w / d.h; }
+    function layout() {
+      const maxW = Math.min(stage.clientWidth || 760, 860), maxH = Math.max(220, window.innerHeight * 0.5);
+      let w = maxW, h = w / aspect();
+      if (h > maxH) { h = maxH; w = h * aspect(); }
+      cv.style.width = Math.round(w) + "px"; cv.style.height = Math.round(h) + "px";
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+      st.dispW = w; st.dispH = h;
+      clampPan(); draw();
+    }
+    function coverScale(W, H) { const d = dims(); return Math.max(W / d.w, H / d.h); }
+    function clampPan() {
+      const d = dims(), s = coverScale(st.dispW, st.dispH) * st.zoom;
+      const mx = Math.max(0, (d.w * s - st.dispW) / 2), my = Math.max(0, (d.h * s - st.dispH) / 2);
+      st.panX = Math.max(-mx, Math.min(mx, st.panX)); st.panY = Math.max(-my, Math.min(my, st.panY));
+    }
+    function paint(c, W, H) {
+      const k = W / st.dispW, s = coverScale(W, H) * st.zoom;
+      c.save();
+      c.fillStyle = "#fff"; c.fillRect(0, 0, W, H);
+      c.translate(W / 2 + st.panX * k, H / 2 + st.panY * k);
+      c.rotate(st.rot * Math.PI / 2);
+      c.drawImage(st.img, -st.img.width * s / 2, -st.img.height * s / 2, st.img.width * s, st.img.height * s);
+      c.restore();
+    }
+    function filterCss() { return "brightness(" + st.b + ") contrast(" + st.c + ") saturate(" + st.s + ")"; }
+    function draw() { paint(ctx, cv.width, cv.height); cv.style.filter = filterCss(); }
+    function applyFilters(c, W, H) {
+      if (st.b === 1 && st.c === 1 && st.s === 1) return;
+      const id = c.getImageData(0, 0, W, H), p = id.data;
+      for (let i = 0; i < p.length; i += 4) {
+        let r = p[i] * st.b, g = p[i + 1] * st.b, bl = p[i + 2] * st.b;
+        r = (r - 128) * st.c + 128; g = (g - 128) * st.c + 128; bl = (bl - 128) * st.c + 128;
+        const gray = 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+        r = gray + (r - gray) * st.s; g = gray + (g - gray) * st.s; bl = gray + (bl - gray) * st.s;
+        p[i] = r; p[i + 1] = g; p[i + 2] = bl;
+      }
+      c.putImageData(id, 0, 0);
+    }
+    function exportImage() {
+      const d = dims(), a = aspect();
+      // output size: keep detail but cap at 1800px on the long side
+      const visibleW = d.w / st.zoom * Math.min(1, (d.h * a) / d.w);
+      let W = Math.min(1800, Math.round(Math.max(visibleW, 600)));
+      let H = Math.round(W / a);
+      if (H > 1800) { H = 1800; W = Math.round(H * a); }
+      const c = document.createElement("canvas"); c.width = W; c.height = H;
+      const x = c.getContext("2d");
+      paint(x, W, H);
+      applyFilters(x, W, H);
+      return c.toDataURL("image/jpeg", 0.85);
+    }
+    function syncUi() {
+      zoomEl.value = st.zoom; bEl.value = st.b; cEl.value = st.c; sEl.value = st.s;
+      ov.querySelectorAll("[data-aspect]").forEach((b) => b.classList.toggle("is-on", b.dataset.aspect === st.aspectKey));
+    }
+    function open(img, opts, cb) {
+      st = Object.assign({ img, zoom: 1, panX: 0, panY: 0, rot: 0, b: 1, c: 1, s: 1, aspectKey: opts.aspect || "16:9" }, opts.state || {});
+      st.img = img;
+      done = cb;
+      $("cropTitle").textContent = opts.title || "Crop & adjust image";
+      ov.classList.add("is-active");
+      document.documentElement.style.overflow = "hidden";
+      syncUi();
+      requestAnimationFrame(layout);
+    }
+    function close() { ov.classList.remove("is-active"); document.documentElement.style.overflow = ""; done = null; }
+
+    cv.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY, px: st.panX, py: st.panY }; cv.setPointerCapture(e.pointerId); });
+    cv.addEventListener("pointermove", (e) => { if (!drag) return; st.panX = drag.px + (e.clientX - drag.x); st.panY = drag.py + (e.clientY - drag.y); clampPan(); draw(); });
+    const endDrag = () => { drag = null; };
+    cv.addEventListener("pointerup", endDrag); cv.addEventListener("pointercancel", endDrag);
+    cv.addEventListener("wheel", (e) => { e.preventDefault(); st.zoom = Math.max(1, Math.min(4, st.zoom * (e.deltaY < 0 ? 1.06 : 1 / 1.06))); zoomEl.value = st.zoom; clampPan(); draw(); }, { passive: false });
+    zoomEl.addEventListener("input", () => { st.zoom = +zoomEl.value; clampPan(); draw(); });
+    bEl.addEventListener("input", () => { st.b = +bEl.value; draw(); });
+    cEl.addEventListener("input", () => { st.c = +cEl.value; draw(); });
+    sEl.addEventListener("input", () => { st.s = +sEl.value; draw(); });
+    ov.querySelectorAll("[data-aspect]").forEach((b) => b.addEventListener("click", () => { st.aspectKey = b.dataset.aspect; st.panX = st.panY = 0; syncUi(); layout(); }));
+    $("cropRotate").addEventListener("click", () => { st.rot = (st.rot + 1) % 4; st.panX = st.panY = 0; layout(); });
+    $("cropReset").addEventListener("click", () => { Object.assign(st, { zoom: 1, panX: 0, panY: 0, rot: 0, b: 1, c: 1, s: 1 }); syncUi(); layout(); });
+    $("cropCancel").addEventListener("click", close);
+    $("cropApply").addEventListener("click", () => {
+      const btn = $("cropApply"); btn.disabled = true; btn.textContent = "Saving…";
+      setTimeout(() => {
+        try {
+          const data = exportImage();
+          const keep = { zoom: st.zoom, panX: st.panX, panY: st.panY, rot: st.rot, b: st.b, c: st.c, s: st.s, aspectKey: st.aspectKey };
+          if (done) done(data, keep);
+        } catch (err) { alert("Could not save this image: " + err.message); }
+        btn.disabled = false; btn.textContent = "Use this image";
+        close();
+      }, 20);
+    });
+    window.addEventListener("resize", () => { if (ov.classList.contains("is-active")) layout(); });
+    window.addEventListener("keydown", (e) => { if (e.key === "Escape" && ov.classList.contains("is-active")) close(); });
+    return { open };
+  })();
+
+  // An image slot = file input + preview + crop/adjust; keeps the original so it can be re-cropped
+  function bindDrop(drop, input, onChange, opts) {
+    const slot = { img: null, state: null };
+    const openCrop = () => {
+      if (!slot.img) return;
+      Crop.open(slot.img, { aspect: (slot.state && slot.state.aspectKey) || opts.aspect, state: slot.state, title: opts.title }, (data, state) => {
+        slot.state = state;
+        setDrop(drop, data, onChange, openCrop, () => { slot.img = null; slot.state = null; });
+        onChange(data);
+      });
+    };
     input.addEventListener("change", async () => {
       const f = input.files && input.files[0];
-      if (!f) return;
-      try {
-        const data = await compress(f);
-        setDrop(drop, data, onChange);
-        onChange(data);
-      } catch (err) { alert(err.message); }
       input.value = "";
+      if (!f) return;
+      try { slot.img = await loadFile(f); slot.state = null; openCrop(); }
+      catch (err) { alert(err.message); }
     });
   }
-  function setDrop(drop, data, onChange) {
+  function setDrop(drop, data, onChange, onEdit, onClear) {
     drop.classList.remove("is-invalid");
-    drop.querySelectorAll("img,.drop__clear").forEach((n) => n.remove());
+    drop.querySelectorAll("img,.drop__tools").forEach((n) => n.remove());
     if (!data) return;
     const im = document.createElement("img");
     im.src = data; im.alt = "";
-    const x = document.createElement("button");
-    x.type = "button"; x.className = "btn btn--sm drop__clear"; x.textContent = "Remove";
-    x.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); setDrop(drop, "", onChange); onChange(""); });
-    drop.append(im, x);
+    const tools = document.createElement("div");
+    tools.className = "drop__tools";
+    const mk = (label, fn) => { const b = document.createElement("button"); b.type = "button"; b.className = "btn btn--sm"; b.textContent = label; b.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); fn(); }); return b; };
+    tools.append(
+      mk("✂ Crop / Adjust", onEdit),
+      mk("Change", () => drop.querySelector("input[type=file]").click()),
+      mk("Remove", () => { setDrop(drop, ""); onChange(""); if (onClear) onClear(); })
+    );
+    drop.append(im, tools);
   }
-  bindDrop($("heroDrop"), $("heroFile"), (d) => { heroImage = d; });
+  bindDrop($("heroDrop"), $("heroFile"), (d) => { heroImage = d; }, { aspect: "16:9", title: "Main image · crop & adjust" });
 
   // ---------- Sections ----------
   const sectionsEl = $("sections");
@@ -377,7 +561,7 @@
     const node = $("sectionTpl").content.firstElementChild.cloneNode(true);
     node._image = "";
     const drop = node.querySelector(".drop");
-    bindDrop(drop, node.querySelector("[data-file]"), (d) => { node._image = d; });
+    bindDrop(drop, node.querySelector("[data-file]"), (d) => { node._image = d; }, { aspect: "16:9", title: "Paragraph image · crop & adjust" });
     node.querySelector("[data-remove]").addEventListener("click", () => {
       if (sectionsEl.children.length <= 1) { alert("At least one paragraph is required."); return; }
       node.remove(); renumber();
@@ -446,19 +630,31 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   // ---------- Preview ----------
+  const pv = $("pvOv");
+  function closePreview() { pv.classList.remove("is-active"); document.documentElement.style.overflow = ""; $("pvFrame").srcdoc = ""; }
   $("previewBtn").addEventListener("click", async () => {
     const b = collect();
     const errs = validate(b, false);
     if (errs.length) return showMsg("bad", "<strong>Please complete:</strong><br>" + errs.map(esc).join("<br>"));
-    const win = window.open("", "_blank");
-    if (win) win.document.write("<p style='font:16px Inter,sans-serif;padding:40px'>Building preview…</p>");
-    const r = await api("preview", { blog: b });
-    if (!r.success) { if (win) win.close(); return showMsg("bad", esc(r.error || "Preview failed.")); }
+    const btn = $("previewBtn");
+    btn.disabled = true; btn.textContent = "Building preview…";
+    let r;
+    try { r = await api("preview", { blog: b }); } catch (e) { r = { success: false, error: "Could not reach the server." }; }
+    btn.disabled = false; btn.textContent = "👁 Preview";
+    if (!r.success) return showMsg("bad", esc(r.error || "Preview failed."));
     let html = r.html.replace("<head>", '<head><base href="' + location.origin + '/blogs/">');
     if (b.heroImage) html = html.split("../" + r.heroPath).join(b.heroImage);
     Object.keys(r.sectionPaths || {}).forEach((i) => { const s = b.sections[i]; if (s && s.image) html = html.split("../" + r.sectionPaths[i]).join(s.image); });
-    if (win) { win.document.open(); win.document.write(html); win.document.close(); }
+    $("pvFrame").srcdoc = html;
+    pv.classList.remove("is-mobile");
+    pv.classList.add("is-active");
+    document.documentElement.style.overflow = "hidden";
   });
+  $("pvClose").addEventListener("click", closePreview);
+  $("pvDesktop").addEventListener("click", () => pv.classList.remove("is-mobile"));
+  $("pvMobile").addEventListener("click", () => pv.classList.add("is-mobile"));
+  $("pvPublish").addEventListener("click", () => { closePreview(); $("publishBtn").click(); });
+  window.addEventListener("keydown", (e) => { if (e.key === "Escape" && pv.classList.contains("is-active")) closePreview(); });
 
   // ---------- Publish ----------
   const ov = { el: $("overlay"), title: $("ovTitle"), text: $("ovText"), spin: $("ovSpin"), links: $("ovLinks") };

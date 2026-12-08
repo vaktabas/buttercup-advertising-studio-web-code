@@ -141,24 +141,28 @@ function decodeImage($dataUrl, $label) {
 }
 function cardHtml($b, $i) {
     $num  = str_pad((string)($i + 1), 2, '0', STR_PAD_LEFT);
-    $img  = '../../' . $b['image'];
+    $img  = e('../../' . $b['image']);
     $t    = e($b['title']);
+    $cat  = e($b['category']);
+    $rt   = e($b['read_time']);
+    $slug = e($b['slug']);
+    $load = $i < 3 ? 'eager' : 'lazy';
     return <<<HTML
 
 
         <!-- Card {$num} -->
-        <div class="em-card" data-index="{$i}" data-slug="{$b['slug']}" data-category="{$b['category_attr']}">
-          <a href="../../blogs/{$b['slug']}.html" class="em-card-link" aria-label="{$t}" draggable="false">
+        <div class="em-card" data-index="{$i}" data-slug="{$slug}" data-category="{$cat}">
+          <a href="../../blogs/{$slug}.html" class="em-card-link" aria-label="{$t}" draggable="false">
             <div class="em-card-inner">
               <div class="em-card-media">
-                <img src="{$img}" alt="{$t}" loading="lazy" class="em-card-img" draggable="false" />
+                <img src="{$img}" alt="{$t}" loading="{$load}" class="em-card-img" draggable="false" />
                 <div class="em-card-scanline"></div>
                 <div class="em-card-glitch-layer"></div>
                 <div class="em-card-vignette"></div>
               </div>
               <div class="em-card-badge">
-                <span class="em-tag">{$b['category_html']}</span>
-                <span class="em-time">{$b['read_time_html']}</span>
+                <span class="em-tag">{$cat}</span>
+                <span class="em-time">{$rt}</span>
               </div>
               <div class="em-card-info">
                 <div class="em-card-num">{$num}</div>
@@ -190,10 +194,11 @@ function relatedCardHtml($b) {
     $t = e($b['title']);
     $d = e($b['desc']);
     $img = '../' . e($b['image']);
+    $slug = e($b['slug']);
     return <<<HTML
 
         <div role="listitem" class="w-dyn-item">
-          <a href="../blogs/{$b['slug']}.html" class="cards w-inline-block">
+          <a href="../blogs/{$slug}.html" class="cards w-inline-block">
             <div class="thumbnail-wrapper">
               <img src="{$img}" alt="{$t}" class="thumbnail" loading="lazy" />
             </div>
@@ -376,34 +381,28 @@ HTML;
 }
 
 // -------------------------------------------------------------------------
-// Update the blog listing (3D carousel) page
+// Blog listing (3D carousel) page — regenerated from the blog data list
 // -------------------------------------------------------------------------
-function buildListing($html, $newBlog, &$allBlogs) {
+function readBlogData($html) {
     if (!preg_match('#window\.__BLOGS_DATA__ = (\[.*?\]);\s*\n#s', $html, $m)) throw new Exception('Template changed: blog data not found.');
     $data = json_decode($m[1], true);
     if (!is_array($data)) throw new Exception('Blog data could not be read.');
-    foreach ($data as $d) {
-        if (($d['slug'] ?? '') === $newBlog['slug']) throw new Exception('A blog with this URL already exists. Change the title or slug.');
-    }
-    $index = count($data);
-    $entry = [
-        'id' => $index + 1,
-        'slug' => $newBlog['slug'],
-        'title' => $newBlog['title'],
-        'category' => $newBlog['category'],
-        'date' => $newBlog['date_human'],
-        'read_time' => $newBlog['read_time'],
-        'desc' => $newBlog['desc'],
-        'image' => $newBlog['image'],
-    ];
-    $data[] = $entry;
-    $allBlogs = $data;
+    return [$data, $m[0]];
+}
+
+function renderListing($html, $data) {
+    [, $raw] = readBlogData($html);
     $total = count($data);
+    if ($total < 1) throw new Exception('At least one blog must remain.');
+    foreach ($data as $i => &$d) $d['id'] = $i + 1;
+    unset($d);
 
-    $html = str_replace($m[0], 'window.__BLOGS_DATA__ = ' . json_encode($data, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP) . ";\n", $html);
+    $html = str_replace($raw, 'window.__BLOGS_DATA__ = ' . json_encode($data, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP) . ";\n", $html);
 
-    $card = cardHtml($newBlog + ['category_attr' => e($newBlog['category'])], $index);
-    $html = mustReplace('#(\n    </div>\n\n    <!-- Drag / Swipe Hint -->)#', fn($mm) => $card . $mm[1], $html, 'carousel cards');
+    // Carousel cards
+    $cards = "\n      ";
+    foreach ($data as $i => $d) $cards .= cardHtml($d, $i);
+    $html = mustReplace('#(<div class="em-carousel-track" id="em-track">).*?(\n    </div>\n\n    <!-- Drag / Swipe Hint -->)#s', fn($mm) => $mm[1] . $cards . $mm[2], $html, 'carousel cards');
 
     // Filters
     $counts = [];
@@ -415,7 +414,7 @@ function buildListing($html, $newBlog, &$allBlogs) {
     }
     $html = mustReplace('#(<div class="em-filter-drawer" id="filter-drawer">).*?(\n      </div>)#s', fn($mm) => $mm[1] . $f . $mm[2], $html, 'filters');
 
-    // Scrubber ticks
+    // Scrubber ticks + counters
     $t = '';
     for ($i = 0; $i < $total; $i++) {
         $n = str_pad((string)($i + 1), 2, '0', STR_PAD_LEFT);
@@ -424,8 +423,33 @@ function buildListing($html, $newBlog, &$allBlogs) {
     $html = mustReplace('#(<div class="em-scrubber-ticks" id="scrubber-ticks">).*?(\n      </div>)#s', fn($mm) => $mm[1] . $t . $mm[2], $html, 'scrubber');
     $html = mustReplace('#(id="scrubber-wrap" role="slider" aria-valuemin="1" aria-valuemax=")\d+#', fn($mm) => $mm[1] . $total, $html, 'scrubber max');
     $html = mustReplace('#(id="scrubber-total">)\d+#', fn($mm) => $mm[1] . $total, $html, 'scrubber total');
-    $html = preg_replace('#(id="headline-meta">\d+ / )\d+#', '${1}' . $total, $html, 1);
+
+    // Headline panel shows the first article
+    $first = $data[0];
+    $html = preg_replace_callback('#(id="headline-meta">).*?(</div>)#s', fn($mm) => $mm[1] . '01 / ' . $total . ' • ' . e(mb_strtoupper($first['category'])) . $mm[2], $html, 1);
+    $html = preg_replace_callback('#(id="headline-title">).*?(</h2>)#s', fn($mm) => $mm[1] . e($first['title']) . $mm[2], $html, 1);
+    $html = preg_replace_callback('#(id="headline-desc">).*?(</p>)#s', fn($mm) => $mm[1] . e($first['desc']) . $mm[2], $html, 1);
+    $html = preg_replace_callback('#<a href="[^"]*"( class="em-headline-btn" id="headline-cta">)#', fn($mm) => '<a href="../../blogs/' . e($first['slug']) . '.html"' . $mm[1], $html, 1);
     return $html;
+}
+
+function buildListing($html, $newBlog, &$allBlogs) {
+    [$data] = readBlogData($html);
+    foreach ($data as $d) {
+        if (($d['slug'] ?? '') === $newBlog['slug']) throw new Exception('A blog with this URL already exists. Change the title or slug.');
+    }
+    $data[] = [
+        'id' => count($data) + 1,
+        'slug' => $newBlog['slug'],
+        'title' => $newBlog['title'],
+        'category' => $newBlog['category'],
+        'date' => $newBlog['date_human'],
+        'read_time' => $newBlog['read_time'],
+        'desc' => $newBlog['desc'],
+        'image' => $newBlog['image'],
+    ];
+    $allBlogs = $data;
+    return renderListing($html, $data);
 }
 
 function buildSitemap($xml, $b, $heroPath) {
@@ -434,6 +458,67 @@ function buildSitemap($xml, $b, $heroPath) {
     $pos = strrpos($xml, '</urlset>');
     if ($pos === false) throw new Exception('sitemap.xml is not valid.');
     return substr($xml, 0, $pos) . $entry . substr($xml, $pos);
+}
+
+function removeFromSitemap($xml, $slug) {
+    return preg_replace('#[ \t]*<url>\s*<loc>[^<]*/blogs/' . preg_quote($slug, '#') . '\.html</loc>.*?</url>\n?#s', '', $xml);
+}
+
+// Replace related-post cards that point at a deleted blog with another article
+function fixRelatedLinks($html, $deletedSlug, $data, $ownSlug) {
+    $pat = '#\n[ \t]*<div role="listitem" class="w-dyn-item">\s*<a href="\.\./blogs/' . preg_quote($deletedSlug, '#') . '\.html" class="cards w-inline-block">.*?</a>\s*</div>\n#s';
+    if (!preg_match($pat, $html)) return null;
+    preg_match_all('#<a href="\.\./blogs/([a-z0-9-]+)\.html" class="cards#', $html, $mm);
+    $used = array_merge($mm[1], [$ownSlug, $deletedSlug]);
+    $replacement = null;
+    foreach (array_reverse($data) as $d) {
+        if (!in_array($d['slug'], $used, true)) { $replacement = $d; break; }
+    }
+    return preg_replace($pat, $replacement ? "\n" . relatedCardHtml($replacement) : "\n", $html, 1);
+}
+
+// -------------------------------------------------------------------------
+// GitHub: one atomic commit (files to write + paths to delete)
+// -------------------------------------------------------------------------
+function commitFiles($files, $deletePaths, $message) {
+    $repo = '/repos/' . BTR_REPO;
+    [$c, $ref] = gh('GET', "$repo/git/ref/heads/" . BTR_BRANCH);
+    if ($c !== 200) throw new Exception("GitHub: could not read branch (HTTP $c).");
+    $baseSha = $ref['object']['sha'];
+    [$c, $commit] = gh('GET', "$repo/git/commits/$baseSha");
+    if ($c !== 200) throw new Exception("GitHub: could not read last commit (HTTP $c).");
+
+    $tree = [];
+    foreach ($files as $path => $f) {
+        $content = isset($f['bin']) ? base64_encode($f['bin']) : base64_encode($f['text']);
+        [$c, $blob] = gh('POST', "$repo/git/blobs", ['content' => $content, 'encoding' => 'base64']);
+        if ($c !== 201) throw new Exception("GitHub: upload failed for $path (HTTP $c).");
+        $tree[] = ['path' => $path, 'mode' => '100644', 'type' => 'blob', 'sha' => $blob['sha']];
+    }
+    foreach ($deletePaths as $path) {
+        $tree[] = ['path' => $path, 'mode' => '100644', 'type' => 'blob', 'sha' => null];
+    }
+    [$c, $newTree] = gh('POST', "$repo/git/trees", ['base_tree' => $commit['tree']['sha'], 'tree' => $tree]);
+    if ($c !== 201) throw new Exception("GitHub: could not build commit (HTTP $c).");
+    [$c, $newCommit] = gh('POST', "$repo/git/commits", ['message' => $message, 'tree' => $newTree['sha'], 'parents' => [$baseSha]]);
+    if ($c !== 201) throw new Exception("GitHub: could not create commit (HTTP $c).");
+    [$c] = gh('PATCH', "$repo/git/refs/heads/" . BTR_BRANCH, ['sha' => $newCommit['sha'], 'force' => false]);
+    if ($c !== 200) throw new Exception('GitHub: the site changed at the same moment. Please try again.');
+    return $newCommit['sha'];
+}
+
+// Template = any existing blog article (first one that can be read)
+function pickTemplate($data, $reader) {
+    foreach ($data as $d) {
+        $html = $reader('blogs/' . $d['slug'] . '.html');
+        if ($html && strpos($html, '<!-- ARTICLE HEADER -->') !== false && strpos($html, '<!-- RELATED POSTS -->') !== false) return $html;
+    }
+    throw new Exception('No blog template found.');
+}
+
+function localFile($path) {
+    $f = realpath(__DIR__ . '/..') . '/' . $path;
+    return is_file($f) ? file_get_contents($f) : null;
 }
 
 // -------------------------------------------------------------------------
@@ -473,6 +558,51 @@ try {
         out(200, ['success' => true, 'message' => 'GitHub connected. Publishing is ready.']);
     }
 
+    if ($action === 'list') {
+        $listing = loadToken() ? ghFile(BTR_LISTING) : localFile(BTR_LISTING);
+        if (!$listing) throw new Exception('Could not read the blog list.');
+        [$data] = readBlogData($listing);
+        out(200, ['success' => true, 'blogs' => $data]);
+    }
+
+    if ($action === 'delete') {
+        if (!loadToken()) throw new Exception('Publishing is not connected to GitHub yet.');
+        $slug = slugify($payload['slug'] ?? '');
+        if ($slug === '') throw new Exception('No blog selected.');
+        $listing = ghFile(BTR_LISTING);
+        $sitemap = ghFile(BTR_SITEMAP);
+        if (!$listing || !$sitemap) throw new Exception('Could not read site files from GitHub.');
+        [$data] = readBlogData($listing);
+        $target = null;
+        foreach ($data as $d) if ($d['slug'] === $slug) $target = $d;
+        if (!$target) throw new Exception('This blog was not found. It may already be deleted.');
+        $remaining = array_values(array_filter($data, fn($d) => $d['slug'] !== $slug));
+        if (!$remaining) throw new Exception('You cannot delete the last blog.');
+
+        $files = [
+            BTR_LISTING => ['text' => renderListing($listing, $remaining)],
+            BTR_SITEMAP => ['text' => removeFromSitemap($sitemap, $slug)],
+        ];
+        $delete = [];
+        if (ghFile('blogs/' . $slug . '.html') !== null) $delete[] = 'blogs/' . $slug . '.html';
+
+        // Images uploaded by the Blog Editor live in images/blogs/<slug>/
+        [$c, $dir] = gh('GET', '/repos/' . BTR_REPO . '/contents/images/blogs/' . $slug . '?ref=' . BTR_BRANCH);
+        if ($c === 200 && is_array($dir)) foreach ($dir as $item) if (($item['type'] ?? '') === 'file') $delete[] = $item['path'];
+
+        // Other articles that recommend the deleted blog get a different related article
+        foreach ($remaining as $d) {
+            $path = 'blogs/' . $d['slug'] . '.html';
+            $html = ghFile($path);
+            if (!$html) continue;
+            $fixed = fixRelatedLinks($html, $slug, $remaining, $d['slug']);
+            if ($fixed !== null && $fixed !== $html) $files[$path] = ['text' => $fixed];
+        }
+
+        $sha = commitFiles($files, $delete, 'Delete blog: ' . $target['title']);
+        out(200, ['success' => true, 'deleted' => $slug, 'title' => $target['title'], 'commit' => $sha, 'total' => count($remaining)]);
+    }
+
     if ($action === 'preview' || $action === 'publish') {
         $isPublish = $action === 'publish';
         $b = validateBlog($payload['blog'] ?? [], $isPublish);
@@ -498,68 +628,40 @@ try {
         }
         $b['image'] = $heroPath;
 
+        $useGitHub = (bool)loadToken();
+        $reader = $useGitHub ? 'ghFile' : 'localFile';
+        $listing = $reader(BTR_LISTING);
+        if (!$listing) throw new Exception('Could not read the blog list.');
+        [$data] = readBlogData($listing);
+        $tpl = pickTemplate($data, $reader);
+
         if (!$isPublish) {
-            // Preview uses the local copies of the template + listing
-            $root = realpath(__DIR__ . '/..');
-            $tpl  = file_get_contents($root . '/' . BTR_TEMPLATE);
-            $listing = file_get_contents($root . '/' . BTR_LISTING);
             $all = [];
-            try { buildListing($listing, $b, $all); } catch (Exception $ex) { if (strpos($ex->getMessage(), 'already exists') !== false) throw $ex; }
-            if (!$all) $all = [$b];
+            $newListing = buildListing($listing, $b, $all);
             $html = buildArticle($tpl, $b, $heroPath, $sectionPaths, $all);
             out(200, ['success' => true, 'html' => $html, 'slug' => $b['slug'], 'heroPath' => $heroPath, 'sectionPaths' => $sectionPaths]);
         }
 
-        if (!loadToken()) throw new Exception('Publishing is not connected to GitHub yet. Open "Publishing setup" and save the token once.');
-
-        // Read latest files from GitHub so parallel publishes never overwrite each other
+        if (!$useGitHub) throw new Exception('Publishing is not connected to GitHub yet. Open "Publishing setup" and save the token once.');
         if (ghFile('blogs/' . $b['slug'] . '.html') !== null) throw new Exception('A blog with this URL already exists. Change the title or slug.');
-        $tpl     = ghFile(BTR_TEMPLATE);
-        $listing = ghFile(BTR_LISTING);
         $sitemap = ghFile(BTR_SITEMAP);
-        if (!$tpl || !$listing || !$sitemap) throw new Exception('Could not read site files from GitHub.');
+        if (!$sitemap) throw new Exception('Could not read sitemap from GitHub.');
 
         $all = [];
         $newListing = buildListing($listing, $b, $all);
         $article    = buildArticle($tpl, $b, $heroPath, $sectionPaths, $all);
-        $newSitemap = buildSitemap($sitemap, $b, $heroPath);
 
         $files['blogs/' . $b['slug'] . '.html'] = ['text' => $article];
         $files[BTR_LISTING] = ['text' => $newListing];
-        $files[BTR_SITEMAP] = ['text' => $newSitemap];
+        $files[BTR_SITEMAP] = ['text' => buildSitemap($sitemap, $b, $heroPath)];
 
-        // One atomic commit via the Git Data API
-        $repo = '/repos/' . BTR_REPO;
-        [$c, $ref] = gh('GET', "$repo/git/ref/heads/" . BTR_BRANCH);
-        if ($c !== 200) throw new Exception("GitHub: could not read branch (HTTP $c).");
-        $baseSha = $ref['object']['sha'];
-        [$c, $commit] = gh('GET', "$repo/git/commits/$baseSha");
-        if ($c !== 200) throw new Exception("GitHub: could not read last commit (HTTP $c).");
-
-        $tree = [];
-        foreach ($files as $path => $f) {
-            $content = isset($f['bin']) ? base64_encode($f['bin']) : base64_encode($f['text']);
-            [$c, $blob] = gh('POST', "$repo/git/blobs", ['content' => $content, 'encoding' => 'base64']);
-            if ($c !== 201) throw new Exception("GitHub: upload failed for $path (HTTP $c).");
-            $tree[] = ['path' => $path, 'mode' => '100644', 'type' => 'blob', 'sha' => $blob['sha']];
-        }
-        [$c, $newTree] = gh('POST', "$repo/git/trees", ['base_tree' => $commit['tree']['sha'], 'tree' => $tree]);
-        if ($c !== 201) throw new Exception("GitHub: could not build commit (HTTP $c).");
-        [$c, $newCommit] = gh('POST', "$repo/git/commits", [
-            'message' => 'Publish blog: ' . $b['title'],
-            'tree' => $newTree['sha'],
-            'parents' => [$baseSha],
-        ]);
-        if ($c !== 201) throw new Exception("GitHub: could not create commit (HTTP $c).");
-        [$c, $upd] = gh('PATCH', "$repo/git/refs/heads/" . BTR_BRANCH, ['sha' => $newCommit['sha'], 'force' => false]);
-        if ($c !== 200) throw new Exception('GitHub: the site changed while publishing. Please click Publish again.');
-
+        $sha = commitFiles($files, [], 'Publish blog: ' . $b['title']);
         out(200, [
             'success' => true,
             'slug' => $b['slug'],
             'url' => BTR_SITE . '/blogs/' . $b['slug'] . '.html',
             'listing' => BTR_SITE . '/pages/blogs/?blog=' . $b['slug'],
-            'commit' => $newCommit['sha'],
+            'commit' => $sha,
             'total' => count($all),
         ]);
     }

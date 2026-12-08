@@ -1577,6 +1577,11 @@ document.addEventListener("DOMContentLoaded", () => {
               <span class="btr-portal-choice__body"><strong>Blog Editor</strong><small>Write &amp; publish a new blog</small></span>
               <span class="btr-portal-choice__arrow">&rarr;</span>
             </a>
+            <a href="/admin/blog-manager.html" class="btr-portal-choice" data-portal="blog-delete">
+              <span class="btr-portal-choice__icon">🗑️</span>
+              <span class="btr-portal-choice__body"><strong>Delete Blog</strong><small>See all blogs &amp; remove any of them</small></span>
+              <span class="btr-portal-choice__arrow">&rarr;</span>
+            </a>
           </div>
         </div>
       `;
@@ -1641,6 +1646,8 @@ document.addEventListener("DOMContentLoaded", () => {
           else window.location.href = '/index.html';
         } else if (kind === 'blog') {
           window.location.href = '/admin/blog-editor.html';
+        } else if (kind === 'blog-delete') {
+          window.location.href = '/admin/blog-manager.html';
         }
       });
     }
