@@ -608,14 +608,4 @@
     <changefreq>weekly</changefreq>
     <priority>0.60</priority>
   </url>
-  <url>
-    <loc>https://buttercup.in/blogs/the-modern-brand-positioning-playbook-winning-heart-share-in-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://buttercup.in/images/blogs/the-modern-brand-positioning-playbook-winning-heart-share-in-2026/hero.jpg</image:loc>
-      <image:title>The Modern Brand Positioning Playbook: Winning Heart Share in 2026</image:title>
-    </image:image>
-  </url>
 </urlset>
