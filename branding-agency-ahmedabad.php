@@ -75,10 +75,10 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Bareja, Ahmedabad-Kheda Highway",
+        "streetAddress": "404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge",
         "addressLocality": "Ahmedabad",
         "addressRegion": "Gujarat",
-        "postalCode": "382425",
+        "postalCode": "380006",
         "addressCountry": "IN"
       },
       "geo": {
@@ -175,7 +175,7 @@
           "name": "Where is Buttercup Advertising Studio located in Ahmedabad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our studio operates from Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425. We collaborate in-person across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and GIFT City Gandhinagar."
+            "text": "Our studio operates from 404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge, Ahmedabad, Gujarat 380006. We collaborate in-person across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and GIFT City Gandhinagar."
           }
         },
         {
@@ -1142,7 +1142,7 @@
           <div class="bcp-kicker">Geographic Footprint</div>
           <h2 class="bcp-h2">Serving Ahmedabad, Gujarat &amp; <em>Global Markets</em></h2>
           <div class="bcp-geo-3col" style="margin-top:38px;">
-            <div class="bcp-geo-col"><h3>Ahmedabad Commercial &amp; Industrial Corridors</h3><p>SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Navrangpura, C.G. Road, Bopal, Bareja, Sanand GIDC, Changodar, Naroda, Vatva & GIFT City Gandhinagar.</p></div>
+            <div class="bcp-geo-col"><h3>Ahmedabad Commercial &amp; Industrial Corridors</h3><p>SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Navrangpura, C.G. Road, Bopal, Sanand GIDC, Changodar, Naroda, Vatva & GIFT City Gandhinagar.</p></div>
             <div class="bcp-geo-col"><h3>Gujarat &amp; Pan-India Hubs</h3><p>Vadodara, Surat, Rajkot, Morbi Ceramic Belt, Vapi, Ankleshwar — alongside Mumbai, Delhi NCR, Bengaluru, Pune, Hyderabad, Jaipur & Chennai.</p></div>
             <div class="bcp-geo-col"><h3>International Export Brands</h3><p>Seamless remote branding sprints for founders across Dubai & Abu Dhabi (UAE), London (UK), New York & California (USA), Toronto & Singapore.</p></div>
           </div>
@@ -1168,7 +1168,7 @@
             </details>
             <details class="bcp-faq-item">
               <summary>Where is Buttercup Advertising Studio located in Ahmedabad?</summary>
-              <div class="bcp-faq-item__ans">Our studio operates from Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425. We collaborate in-person across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and GIFT City Gandhinagar.</div>
+              <div class="bcp-faq-item__ans">Our studio operates from 404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge, Ahmedabad, Gujarat 380006. We collaborate in-person across SG Highway, Prahlad Nagar, Sindhu Bhavan Road, Sanand GIDC, Changodar, and GIFT City Gandhinagar.</div>
             </details>
             <details class="bcp-faq-item">
               <summary>How long does a full branding sprint take in Ahmedabad?</summary>
@@ -1192,7 +1192,7 @@
             <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
               <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
               <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
-              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
+              <div><strong style="color:#141414;">Studio:</strong> 404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge, Ahmedabad, Gujarat 380006</div>
             </div>
           </div>
           <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Branding Agency Ahmedabad">

@@ -74,10 +74,10 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Bareja, Ahmedabad-Kheda Highway",
+        "streetAddress": "404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge",
         "addressLocality": "Ahmedabad",
         "addressRegion": "Gujarat",
-        "postalCode": "382425",
+        "postalCode": "380006",
         "addressCountry": "IN"
       },
       "geo": {

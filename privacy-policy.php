@@ -74,10 +74,10 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Bareja, Ahmedabad-Kheda Highway",
+        "streetAddress": "404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge",
         "addressLocality": "Ahmedabad",
         "addressRegion": "Gujarat",
-        "postalCode": "382425",
+        "postalCode": "380006",
         "addressCountry": "IN"
       },
       "sameAs": [
@@ -950,7 +950,7 @@
 
         <div class="bcp-legal-block">
           <h2>6. Your Data Rights &amp; Contact</h2>
-          <p>You may request access to, correction of, or deletion of any inquiry details previously submitted to our studio at any time. Reach us directly at <a href="mailto:info@buttercup.in" style="color:#0b7a57;font-weight:600;">info@buttercup.in</a> or call <a href="tel:+919925034404" style="color:#0b7a57;font-weight:600;">+91 99250 34404</a> (Bareja, Ahmedabad-Kheda Highway, Ahmedabad, Gujarat 382425).</p>
+          <p>You may request access to, correction of, or deletion of any inquiry details previously submitted to our studio at any time. Reach us directly at <a href="mailto:info@buttercup.in" style="color:#0b7a57;font-weight:600;">info@buttercup.in</a> or call <a href="tel:+919925034404" style="color:#0b7a57;font-weight:600;">+91 99250 34404</a> (404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge, Ahmedabad, Gujarat 380006).</p>
           <div class="bcp-btn-row" style="margin-top:26px;">
             <a href="terms-conditions.php" class="bcp-btn-outline">Read Terms &amp; Conditions →</a>
             <a href="contact-us.php" class="bcp-btn-emerald">Contact Studio</a>

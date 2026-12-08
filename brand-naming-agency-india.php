@@ -75,10 +75,10 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Bareja, Ahmedabad-Kheda Highway",
+        "streetAddress": "404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge",
         "addressLocality": "Ahmedabad",
         "addressRegion": "Gujarat",
-        "postalCode": "382425",
+        "postalCode": "380006",
         "addressCountry": "IN"
       },
       "geo": {
@@ -1206,7 +1206,7 @@
             <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(20,20,20,0.09);font-size:14.5px;color:#4b5563;line-height:1.9;">
               <div><strong style="color:#141414;">Direct Email:</strong> <a href="mailto:info@buttercup.in" style="color:#0b7a57;text-decoration:none;">info@buttercup.in</a></div>
               <div><strong style="color:#141414;">Phone / WhatsApp:</strong> <a href="tel:+919925034404" style="color:#0b7a57;text-decoration:none;">+91 99250 34404</a></div>
-              <div><strong style="color:#141414;">Studio:</strong> Bareja, Ahmedabad-Kheda Highway, Gujarat 382425</div>
+              <div><strong style="color:#141414;">Studio:</strong> 404, 4th Floor, 6th Avenue Building, Above State Bank of India, Opp. Textile Traders, Maharashtra Society, Ellisbridge, Ahmedabad, Gujarat 380006</div>
             </div>
           </div>
           <form class="bcp-form-grid" id="bcpBriefForm" data-page-context="Branding Name Creation">
