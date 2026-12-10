@@ -1068,16 +1068,16 @@ document.addEventListener("DOMContentLoaded", () => {
     // STEP 2: ASYNC CLIENT GEO ENRICHMENT (Enriches with City/ISP in background)
     (async function enrichGeoTelemetry() {
       try {
-        const res = await fetch('https://freeipapi.com/api/json', { signal: AbortSignal.timeout(3000) });
+        const res = await fetch('https://ipwho.is/', { signal: AbortSignal.timeout(4000) });
         if (res.ok) {
           const data = await res.json();
-          if (data && data.cityName) {
-            window.__btrDetectedCity = data.cityName + (data.regionName ? ', ' + data.regionName : '');
-            window.__btrDetectedRegion = data.regionName || '';
-            window.__btrDetectedCountry = data.countryName || 'India';
+          if (data && data.success !== false && data.city) {
+            window.__btrDetectedCity = data.city + (data.region ? ', ' + data.region : '');
+            window.__btrDetectedRegion = data.region || '';
+            window.__btrDetectedCountry = data.country || 'India';
             window.__btrDetectedLat = data.latitude || '';
             window.__btrDetectedLon = data.longitude || '';
-            window.__btrDetectedIsp = data.asnOrganization || '';
+            window.__btrDetectedIsp = (data.connection && (data.connection.isp || data.connection.org)) || '';
           }
         }
       } catch (err) {}

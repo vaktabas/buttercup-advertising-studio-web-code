@@ -1358,7 +1358,7 @@
   <script src="js/vendor/locomotive-scroll.min.js" defer></script>
   <script src="js/seo-motion.js?v=2" defer></script>
   <script src="js/newhome-top.js?v=6" defer></script>
-  <script src="js/main.js?v=165" defer></script>
+  <script src="js/main.js?v=166" defer></script>
   <script src="js/ai-assistant.js?v=129" defer></script>
   <script src="js/loader.js?v=6" defer></script>
   <script>
